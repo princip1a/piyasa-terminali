@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:14:50.083288+00:00",
+ "generated": "2026-11-29T07:33:31.587986+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -89,125 +89,85 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 59290,
-   "c": -1.08,
+   "p": 59552,
+   "c": -0.16,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1645.23,
-   "c": -1.15,
+   "p": 1653.32,
+   "c": -0.04,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 70.37,
-   "c": -1.9,
+   "p": 71.05,
+   "c": -0.1,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.938949,
-   "c": -0.99,
+   "p": 0.934313,
+   "c": -1.04,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 551.45,
-   "c": -0.63,
+   "p": 552.51,
+   "c": 0.34,
    "k": "usd"
   }
  ],
  "fred": null,
  "events": [
   {
-   "title": "Flash Manufacturing PMI",
-   "impact": "Medium",
+   "title": "Chicago PMI",
+   "impact": "Low",
+   "forecast": "54.2",
+   "previous": "55.3",
+   "actual": "",
+   "ts": 1796049900000,
+   "tr": "Pzt 30.11 17:45",
+   "reading": null
+  },
+  {
+   "title": "Final Manufacturing PMI",
+   "impact": "Low",
    "forecast": "54.5",
-   "previous": "56.0",
+   "previous": "54.5",
    "actual": "",
-   "ts": 1795445100000,
-   "tr": "Pzt 23.11 17:45",
+   "ts": 1796136300000,
+   "tr": "Sal 01.12 17:45",
    "reading": null
   },
   {
-   "title": "Flash Services PMI",
+   "title": "ISM Manufacturing PMI",
    "impact": "Medium",
-   "forecast": "55.6",
-   "previous": "57.9",
+   "forecast": "55.2",
+   "previous": "55.5",
    "actual": "",
-   "ts": 1795445100000,
-   "tr": "Pzt 23.11 17:45",
+   "ts": 1796137200000,
+   "tr": "Sal 01.12 18:00",
    "reading": null
   },
   {
-   "title": "FOMC Member Williams Speaks",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "ts": 1795467600000,
-   "tr": "Sal 24.11 00:00",
-   "reading": null
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "23.8K",
-   "actual": "",
-   "ts": 1795526100000,
-   "tr": "Sal 24.11 16:15",
-   "reading": null
-  },
-  {
-   "title": "HPI m/m",
-   "impact": "Low",
-   "forecast": "0.2%",
-   "previous": "0.3%",
-   "actual": "",
-   "ts": 1795528800000,
-   "tr": "Sal 24.11 17:00",
-   "reading": null
-  },
-  {
-   "title": "S&P/CS Composite-20 HPI y/y",
-   "impact": "Low",
-   "forecast": "2.7%",
-   "previous": "2.7%",
-   "actual": "",
-   "ts": 1795528800000,
-   "tr": "Sal 24.11 17:00",
-   "reading": null
-  },
-  {
-   "title": "CB Consumer Confidence",
+   "title": "JOLTS Job Openings",
    "impact": "Medium",
-   "forecast": "92.4",
-   "previous": "91.7",
+   "forecast": "7.49M",
+   "previous": "7.52M",
    "actual": "",
-   "ts": 1795532400000,
-   "tr": "Sal 24.11 18:00",
+   "ts": 1796137200000,
+   "tr": "Sal 01.12 18:00",
    "reading": null
   },
   {
-   "title": "Richmond Manufacturing Index",
+   "title": "Construction Spending m/m",
    "impact": "Low",
-   "forecast": "-2",
-   "previous": "-2",
+   "forecast": "0.8%",
+   "previous": "-1.9%",
    "actual": "",
-   "ts": 1795532400000,
-   "tr": "Sal 24.11 18:00",
-   "reading": null
-  },
-  {
-   "title": "API Weekly Statistical Bulletin",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "ts": 1795555800000,
-   "tr": "Çar 25.11 00:30",
+   "ts": 1796137200000,
+   "tr": "Sal 01.12 18:00",
    "reading": null
   },
   {
@@ -216,163 +176,237 @@
    "forecast": "",
    "previous": "",
    "actual": "",
-   "ts": 1795609500000,
-   "tr": "Çar 25.11 15:25",
+   "ts": 1796137200000,
+   "tr": "Sal 01.12 18:00",
    "reading": null
   },
   {
-   "title": "Core PCE Price Index m/m",
-   "impact": "High",
-   "forecast": "0.3%",
-   "previous": "0.3%",
-   "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
-   "reading": null
-  },
-  {
-   "title": "Prelim GDP q/q",
-   "impact": "High",
-   "forecast": "3.5%",
-   "previous": "3.4%",
-   "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
-   "reading": null
-  },
-  {
-   "title": "Prelim GDP Price Index q/q",
-   "impact": "Medium",
-   "forecast": "2.3%",
-   "previous": "2.3%",
-   "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
-   "reading": null
-  },
-  {
-   "title": "Core Durable Goods Orders m/m",
+   "title": "ISM Manufacturing Prices",
    "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.5%",
+   "forecast": "71.1",
+   "previous": "75.2",
    "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
+   "ts": 1796137200000,
+   "tr": "Sal 01.12 18:00",
    "reading": null
   },
   {
-   "title": "Durable Goods Orders m/m",
+   "title": "RCM/TIPP Economic Optimism",
    "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "1.8%",
+   "forecast": "49.3",
+   "previous": "48.5",
    "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
+   "ts": 1796137800000,
+   "tr": "Sal 01.12 18:10",
    "reading": null
   },
   {
-   "title": "Personal Income m/m",
+   "title": "Omdia Total Vehicle Sales",
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.2%",
+   "forecast": "15.7M",
+   "previous": "15.5M",
    "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
+   "ts": 1796138100000,
+   "tr": "Sal 01.12 18:15",
    "reading": null
   },
   {
-   "title": "Personal Spending m/m",
+   "title": "API Weekly Statistical Bulletin",
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.5%",
+   "forecast": "",
+   "previous": "",
    "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
+   "ts": 1796160600000,
+   "tr": "Çar 02.12 00:30",
    "reading": null
   },
   {
-   "title": "Unemployment Claims",
+   "title": "ADP Non-Farm Employment Change",
    "impact": "Low",
-   "forecast": "201K",
-   "previous": "203K",
+   "forecast": "80K",
+   "previous": "86K",
    "actual": "",
-   "ts": 1795613400000,
-   "tr": "Çar 25.11 16:30",
-   "reading": null
-  },
-  {
-   "title": "New Home Sales",
-   "impact": "Low",
-   "forecast": "650K",
-   "previous": "676K",
-   "actual": "",
-   "ts": 1795618800000,
-   "tr": "Çar 25.11 18:00",
+   "ts": 1796217300000,
+   "tr": "Çar 02.12 16:15",
    "reading": null
   },
   {
    "title": "Crude Oil Inventories",
    "impact": "Low",
-   "forecast": "2.0M",
-   "previous": "3.4M",
+   "forecast": "",
+   "previous": "1.1M",
    "actual": "",
-   "ts": 1795620600000,
-   "tr": "Çar 25.11 18:30",
+   "ts": 1796225400000,
+   "tr": "Çar 02.12 18:30",
+   "reading": null
+  },
+  {
+   "title": "Challenger Job Cuts y/y",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-71.3%",
+   "actual": "",
+   "ts": 1796293800000,
+   "tr": "Per 03.12 13:30",
+   "reading": null
+  },
+  {
+   "title": "Unemployment Claims",
+   "impact": "Low",
+   "forecast": "188K",
+   "previous": "189K",
+   "actual": "",
+   "ts": 1796304600000,
+   "tr": "Per 03.12 16:30",
+   "reading": null
+  },
+  {
+   "title": "Final Services PMI",
+   "impact": "Low",
+   "forecast": "54.7",
+   "previous": "54.7",
+   "actual": "",
+   "ts": 1796309100000,
+   "tr": "Per 03.12 17:45",
+   "reading": null
+  },
+  {
+   "title": "ISM Services PMI",
+   "impact": "Medium",
+   "forecast": "54.6",
+   "previous": "54.5",
+   "actual": "",
+   "ts": 1796310000000,
+   "tr": "Per 03.12 18:00",
+   "reading": null
+  },
+  {
+   "title": "Factory Orders m/m",
+   "impact": "Low",
+   "forecast": "0.4%",
+   "previous": "1.8%",
+   "actual": "",
+   "ts": 1796310000000,
+   "tr": "Per 03.12 18:00",
    "reading": null
   },
   {
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "-19B",
-   "previous": "20B",
-   "actual": "",
-   "ts": 1795626000000,
-   "tr": "Çar 25.11 20:00",
-   "reading": null
-  },
-  {
-   "title": "Beige Book",
-   "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-24B",
    "actual": "",
-   "ts": 1795633200000,
-   "tr": "Çar 25.11 22:00",
+   "ts": 1796311800000,
+   "tr": "Per 03.12 18:30",
    "reading": null
   },
   {
-   "title": "Bank Holiday",
-   "impact": "Holiday",
+   "title": "Average Hourly Earnings m/m",
+   "impact": "High",
+   "forecast": "0.3%",
+   "previous": "0.4%",
+   "actual": "",
+   "ts": 1796391000000,
+   "tr": "Cum 04.12 16:30",
+   "reading": null
+  },
+  {
+   "title": "Non-Farm Employment Change",
+   "impact": "High",
+   "forecast": "92K",
+   "previous": "165K",
+   "actual": "",
+   "ts": 1796391000000,
+   "tr": "Cum 04.12 16:30",
+   "reading": null
+  },
+  {
+   "title": "Unemployment Rate",
+   "impact": "High",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "actual": "",
+   "ts": 1796391000000,
+   "tr": "Cum 04.12 16:30",
+   "reading": null
+  },
+  {
+   "title": "Prelim UoM Consumer Sentiment",
+   "impact": "Medium",
+   "forecast": "53.1",
+   "previous": "51.0",
+   "actual": "",
+   "ts": 1796396400000,
+   "tr": "Cum 04.12 18:00",
+   "reading": null
+  },
+  {
+   "title": "Prelim UoM Inflation Expectations",
+   "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "4.3%",
    "actual": "",
-   "ts": 1795698000000,
-   "tr": "Per 26.11 16:00",
-   "reading": null
-  },
-  {
-   "title": "Goods Trade Balance",
-   "impact": "Low",
-   "forecast": "-135.9B",
-   "previous": "-134.9B",
-   "actual": "",
-   "ts": 1795786200000,
-   "tr": "Cum 27.11 16:30",
-   "reading": null
-  },
-  {
-   "title": "Prelim Wholesale Inventories m/m",
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.6%",
-   "actual": "",
-   "ts": 1795786200000,
-   "tr": "Cum 27.11 16:30",
+   "ts": 1796396400000,
+   "tr": "Cum 04.12 18:00",
    "reading": null
   }
  ],
  "news": {
   "Bloomberg": [
+   {
+    "t": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+    "tt": "Güney Kore Stok Kurtarma Fonu, Müzakerelerin Başlayacağı Söylenirken İki Katına Çıkabilir",
+    "s": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
+    "ss": "Yerel basında çıkan haberlere göre, Güney Kore'nin hisse kurtarma fonu, finans sektörünün taahhütlerini artırmaya ağırlık vermesi ve mali düzenleyicilerle görüşmelere hazırlanmasıyla birlikte kabaca ikiye katlanarak 20 trilyon won'a (15 milyar dolar) ulaşabilir.",
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+    "ts": 1795934473000,
+    "tags": []
+   },
+   {
+    "t": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
+    "tt": "Ruanda Motor Sporları Akademisini Planlıyor, İşler İçin F1'e Bahis Yapıyor",
+    "s": "Rwanda is planning a motorsport academy alongside its Formula 1 circuit, with Sports Minister Nelly Mukazayire pointing to potential jobs in engineering, technology and hospitality. She says partners and designs are in place, with funding to be assembled as the project advances. Speaking with Jennif",
+    "ss": "Ruanda, Formula 1 pistinin yanında bir motor sporları akademisi planlıyor ve Spor Bakanı Nelly Mukazayire mühendislik, teknoloji ve konaklama alanlarındaki potansiyel işlere işaret ediyor. Ortakların ve tasarımların mevcut olduğunu ve proje ilerledikçe finansmanın bir araya getirileceğini söylüyor. Jennif'le konuşmak",
+    "u": "https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video",
+    "ts": 1795928614000,
+    "tags": []
+   },
+   {
+    "t": "Scheckter Urges Government Backing for South African F1 Race",
+    "tt": "Scheckter, Güney Afrika F1 Yarışı İçin Hükümete Destek Çağrısında Bulundu",
+    "s": "Jody Scheckter says it is \"madness\" that South Africa is missing out on Formula 1’s return to Africa after Rwanda was chosen to host. The 1979 F1 world champion says Johannesburg and Kyalami could accommodate a Grand Prix with upgrades and argues that government backing is needed to bring the race b",
+    "ss": "Jody Scheckter, Ruanda'nın ev sahipliği yapmasının ardından Güney Afrika'nın Formula 1'in Afrika'ya dönüşünü kaçırmasının \"çılgınlık\" olduğunu söyledi. 1979 F1 dünya şampiyonu, Johannesburg ve Kyalami'nin Grand Prix'e yükseltmelerle uyum sağlayabileceğini söylüyor ve yarışı daha iyi hale getirmek için hükümetin desteğine ihtiyaç olduğunu savunuyor.",
+    "u": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+    "ts": 1795928580000,
+    "tags": []
+   },
+   {
+    "t": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+    "tt": "Avustralya'nın Ev Açık Artırma Onay Oranı Altı Yılın En Düşük Seviyesine Düştü",
+    "s": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.",
+    "ss": "Avustralya'nın ev açık artırma onay oranı, ülkenin bir zamanlar hızla büyüyen konut piyasasındaki çöküşün devam etmesiyle altı yıldan fazla bir sürenin en düşük seviyesine geriledi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+    "ts": 1795927719000,
+    "tags": []
+   },
+   {
+    "t": "Binance Widens Stock Trading in Push Into Traditional Finance",
+    "tt": "Binance, Geleneksel Finansa Yönelik Hisse Senedi Alım Satımını Genişletiyor",
+    "s": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+    "ss": "Binance, Hong Kong'da listelenen hisse senetleri ve borsada işlem gören fonlarda alım satım sunmayı planlıyor ve dünyanın en büyük kripto para borsası dijital varlıkların ötesine geçme arayışındayken geleneksel finansa yönelik hamlesini derinleştiriyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+    "ts": 1795925417000,
+    "tags": []
+   },
+   {
+    "t": "Options Show Skepticism in World’s Best Stock Market This Month",
+    "tt": "Seçenekler Bu Ay Dünyanın En İyi Borsasında Şüpheciliği Gösteriyor",
+    "s": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+    "ss": "Hindistan borsası yeniden yükselişe geçiyor. Ancak yüzeyin altında tüccarlar ihtiyatlı işaretler gösteriyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+    "ts": 1795914000000,
+    "tags": []
+   },
    {
     "t": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
     "tt": "Kore Hisse Senetlerinin %116'lık Artışı Az Paralelliklerle Bir Büste Yol Açtı",
@@ -407,60 +441,6 @@
     "ss": "Piyasalar kapanınca haberler bitmiyor. Sunucular David Gura, Christina Ruffini ve Lisa Mateo, hafta sonunun en büyük manşetleri olan New York'tan CANLI yayına netlik, bağlam ve biraz mizah getiriyor. Walmart Baş Tüccar Julie Barber, \"Votka Politikaları\" Yazarı Mark Lawrence Schrad, The Metropolitan'ın katılımıyla",
     "u": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
     "ts": 1795882618000,
-    "tags": []
-   },
-   {
-    "t": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-    "tt": "Nijerya Merkez Bankası 2027 Yılında Repo ve Swap Piyasalarının Açılmasını Planlıyor",
-    "s": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
-    "ss": "Nijerya merkez bankası, likidite yönetimini güçlendirmeyi ve politika kararlarının aktarımını iyileştirmeyi amaçladığı için 2027 yılının ilk çeyreğinde bir repo ve gecelik endeks takas piyasasının başlatılmasını hedefliyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-    "ts": 1795876776000,
-    "tags": []
-   },
-   {
-    "t": "Travel Demand Holds Despite Higher Prices",
-    "tt": "Yüksek Fiyatlara Rağmen Seyahat Talebi Tutuyor",
-    "s": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Kat",
-    "ss": "Güçlü talebin gemi seyahatlerini artırması ve değişen seyahat kalıplarının tema parkları üzerinde baskı oluşturması nedeniyle gezginler 2027'ye daha yüksek uçak biletleri ve otel fiyatlarıyla girecek. Bu Hafta Sonu Bloomberg'de, Bloomberg Intelligence'ın kıdemli kredi analisti Jody Lurie ve Flighty Kat'ın havacılık ve seyahat muhabiri",
-    "u": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-    "ts": 1795874939000,
-    "tags": []
-   },
-   {
-    "t": "Higher Prices Test Holiday Shoppers",
-    "tt": "Yüksek Fiyatlar Yılbaşı Alışverişi Yapanları Test Ediyor",
-    "s": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts David Gura and Christin",
-    "ss": "Tatil satışlarının bu sezon artması bekleniyor, ancak enflasyon, alışveriş yapanların eve daha fazla ürün getirmeden daha fazla harcama yapabileceği anlamına gelirken, değer ve kolaylık da temel faktörler olmaya devam ediyor. Bloomberg Intelligence Kıdemli Perakende Analisti Poonam Goyal, Bu Hafta Sonu Bloomberg'de sunuculara David Gura ve Christin'e anlatıyor",
-    "u": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-    "ts": 1795871098000,
-    "tags": []
-   },
-   {
-    "t": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-    "tt": "Hindistan'ın SEBI Halka Arz Öncesi Hisseler İçin Borsa Platformunu Tartıyor",
-    "s": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-    "ss": "Hindistan piyasa düzenleyicisi, ilk halka arzlara yönelen şirketlerin hisseleri için gri piyasayı dizginleme çabalarının bir parçası olarak özel bir ticaret platformunu değerlendiriyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-    "ts": 1795866998000,
-    "tags": []
-   },
-   {
-    "t": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-    "tt": "Modi, Hindistan'ın Parlamentodaki Koltuklarını Artırmak İçin Gerekli Çoğunluğa Yakın",
-    "s": "Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.",
-    "ss": "Başbakan Narendra Modi'nin hükümeti, bölgesel bir muhalefet partisinin yasayı desteklediğini açıklamasının ardından Hindistan parlamentosunun boyutunu genişletmeye yönelik tartışmalı bir yasayı onaylamaya yaklaştı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-    "ts": 1795861059000,
-    "tags": []
-   },
-   {
-    "t": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-    "tt": "Norveç Varlık Fonu Musk'un Tesla Ödeme Paketine Bir Kez Daha Hayır Oy Verdi",
-    "s": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-    "ss": "Norveç'in 2,2 trilyon dolarlık egemen servet fonu, Tesla Inc.'in önümüzdeki hafta yapılacak yıllık toplantısında Elon Musk'un 2025 maaş paketine karşı oy kullanacağını söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-    "ts": 1795860953000,
     "tags": []
    }
   ],
@@ -650,97 +630,124 @@
   ],
   "ZeroHedge": [
    {
-    "t": "\"Sick To My F**king Stomach\": Whistleblower Nurse Says Liberal Colleague Delayed Pain Meds For Trump Supporter With Compound Fractures",
-    "tt": "\"Kahrolası Midem Hasta\": Muhbir Hemşire, Liberal Meslektaşının Bileşik Kırıklı Trump Destekçisine Ağrı İlaçlarını Ertelediğini Söyledi",
-    "s": "\"Sick To My F**king Stomach\": Whistleblower Nurse Says Liberal Colleague Delayed Pain Meds For Trump Supporter With Compound Fractures Authored by Steve Watson via Modernity , A nurse has gone public with a detailed account of watching a colleague deliberately delay ordered pain medication and other",
-    "ss": "\"Kahrolası Midem Hasta\": Muhbir Hemşire, Liberal Meslektaşının Bileşik Kırıklı Trump Destekçisi İçin Ağrı İlaçlarını Ertelediğini Söyledi Steve Watson tarafından Modernity aracılığıyla yazılmıştır.",
-    "u": "https://www.zerohedge.com/political/sick-my-fking-stomach-whistleblower-nurse-says-liberal-colleague-delayed-pain-meds-trump",
-    "ts": 1795910700000,
+    "t": "Female UK Cops Told To Dress Modestly, Think Twice Before Speaking To Muslim Men",
+    "tt": "Birleşik Krallık'ta Kadın Polislere Mütevazı Giyinmeleri ve Müslüman Erkeklerle Konuşmadan Önce İki Kez Düşünmeleri Söylendi",
+    "s": "Female UK Cops Told To Dress Modestly, Think Twice Before Speaking To Muslim Men Authored by Steve Watson via Modernity , Female officers in British policing are being advised to consider \"cultural factors\" before speaking to Muslim men, dress modestly when entering Muslim homes or mosques, avoid do",
+    "ss": "Birleşik Krallık'taki Kadın Polislere Mütevazı Giyinmeleri, Müslüman Erkeklerle Konuşmadan Önce İki Kez Düşünmeleri Söylendi Steve Watson via Modernity tarafından yazılan İngiliz polis teşkilatındaki kadın polis memurlarına, Müslüman erkeklerle konuşmadan önce \"kültürel faktörleri\" dikkate almaları, Müslüman evlerine veya camilere girerken mütevazı giyinmeleri, Müslüman erkeklerle konuşmadan önce \"kültürel faktörleri\" dikkate almaları tavsiye ediliyor.",
+    "u": "https://www.zerohedge.com/political/female-uk-cops-told-dress-modestly-think-twice-speaking-muslim-men",
+    "ts": 1795935600000,
     "tags": []
    },
    {
-    "t": "Watch: Rogan Tells GOP Broken Promises And \"F*cking Chaos\" Are Why It Lost",
-    "tt": "İzle: Rogan, GOP'a Tutulmayan Sözlerini ve \"Lanet Kaos\"un Kaybolmasının Nedeni Olduğunu Anlattı",
-    "s": "Watch: Rogan Tells GOP Broken Promises And \"F*cking Chaos\" Are Why It Lost Joe Rogan has a message for Republicans still reeling from this month's midterm wipeout: this is what happens when your party goes crazy . Read on... On Wednesday's episode of The Joe Rogan Experience with retired Navy SEAL J",
-    "ss": "İzleyin: Rogan, GOP'a Tutulmayan Sözlerini ve \"Lanet Kaos\"un Neden Kaybettiğini Anlatıyor Joe Rogan'ın, bu ayki ara sınavdan hâlâ sersemlemiş olan Cumhuriyetçilere bir mesajı var: partiniz çıldırdığında olan şey budur. Okumaya devam edin... Emekli Navy SEAL J ile The Joe Rogan Experience'ın Çarşamba günkü bölümünde",
-    "u": "https://www.zerohedge.com/political/watch-rogan-tells-gop-broken-promises-and-fcking-chaos-are-why-it-lost",
-    "ts": 1795907700000,
+    "t": "Ayatollah Warns Iraq Not To Become 'Tool Of Trump' After Border Crossing Closures",
+    "tt": "Ayetullah, Sınır Geçişlerinin Kapatılmasından Sonra Irak'ın 'Trump'ın Aracı' Olmaması Uyarısında Bulundu",
+    "s": "Ayatollah Warns Iraq Not To Become 'Tool Of Trump' After Border Crossing Closures The United States is currently trying to pressure Iran's neighboring countries to close all land borders to business and trade, as part of efforts to further isolate the Islamic Republic amid a far-reaching sanctions c",
+    "ss": "Ayetullah, Sınır Geçişlerinin Kapatılmasından Sonra Irak'ın \"Trump'ın Aracı\" Olmaması Uyarısında Bulundu ABD şu anda İran'ın komşu ülkelerine, İslam Cumhuriyeti'ni geniş kapsamlı yaptırımların ortasında daha da izole etme çabalarının bir parçası olarak tüm kara sınırlarını iş ve ticarete kapatmaları için baskı yapmaya çalışıyor.",
+    "u": "https://www.zerohedge.com/geopolitical/ayatollah-warns-iraq-not-become-tool-trump-after-border-crossing-closures",
+    "ts": 1795932000000,
     "tags": []
    },
    {
-    "t": "Cuck Simulator Update: Gamers Are Using Claude To Port Leaked GTA VI To PC As Take-Two Nukes 3,007 Repos",
-    "tt": "Cuck Simulator Güncellemesi: Oyuncular Sızan GTA VI'yı Take-Two Nukes 3.007 Repos Olarak PC'ye Taşımak İçin Claude Kullanıyor",
-    "s": "Cuck Simulator Update: Gamers Are Using Claude To Port Leaked GTA VI To PC As Take-Two Nukes 3,007 Repos A week after Rockstar's console-only launch of the game critics scored a 99 and players dubbed a \" Cuck Simulator ,\" hobbyists armed with AI coding agents have a leaked Xbox build of Grand Theft ",
-    "ss": "Cuck Simulator Güncellemesi: Oyuncular, Sızan GTA VI'yı PC'ye Take-Two Nukes Olarak Taşımak İçin Claude Kullanıyor 3.007 Repos Rockstar'ın oyun eleştirmenlerinin yalnızca konsolda piyasaya sürülmesinden 99 puan almasından ve oyuncuların \"Cuck Simülatörü\" olarak adlandırılmasından bir hafta sonra, yapay zeka kodlama ajanlarıyla donanmış hobiciler Grand Theft'in Xbox sürümünü sızdırdı",
-    "u": "https://www.zerohedge.com/ai/cuck-simulator-update-gamers-are-using-claude-port-leaked-gta-vi-pc-take-two-nukes-3007-repos",
-    "ts": 1795906200000,
+    "t": "How Much Cash You Really Need When The Grid Goes Down",
+    "tt": "Şebeke Çöktüğünde Gerçekten Ne Kadar Paraya İhtiyacınız Var?",
+    "s": "How Much Cash You Really Need When The Grid Goes Down Authored by Milan Adams via Preppgroup , This piece began with a simple question: what happens when people can no longer rely on cards, ATMs, or online payments? Looking through past disruptions revealed how quickly an ordinary inconvenience can ",
+    "ss": "Şebeke Çöktüğünde Gerçekten Ne Kadar Paraya İhtiyacınız Var? Milan Adams tarafından Preppgroup aracılığıyla yazılmıştır. Bu yazı basit bir soruyla başlıyor: İnsanlar artık kartlara, ATM'lere veya çevrimiçi ödemelere güvenemez hale gelirse ne olur? Geçmişteki aksaklıklara bakıldığında sıradan bir rahatsızlığın ne kadar çabuk ortaya çıkabileceği ortaya çıktı.",
+    "u": "https://www.zerohedge.com/personal-finance/how-much-cash-you-really-need-when-grid-goes-down",
+    "ts": 1795928400000,
     "tags": []
    },
    {
-    "t": "Migrant Caravan Headed For US Falls Apart Despite Democrat Midterm Blitz",
-    "tt": "Göçmen Kervanı Demokratların Ara Sınav Blitzine Rağmen ABD'ye Doğru Yoldaydı",
-    "s": "Migrant Caravan Headed For US Falls Apart Despite Democrat Midterm Blitz Why is it that millions of illegal migrants forming vast travel caravans across South America, Central America and Mexico were able to enter the US so easily during the Biden Administration? &nbsp;Meanwhile, the invasions have ",
-    "ss": "Göçmen Kervanı ABD'ye Doğru Demokratların Ara Sınav Blitzine Rağmen Dağıldı Güney Amerika, Orta Amerika ve Meksika'da devasa seyahat kervanları oluşturan milyonlarca kaçak göçmen Biden Yönetimi döneminde neden ABD'ye bu kadar kolay girebildi?  Bu arada işgaller",
-    "u": "https://www.zerohedge.com/political/migrant-caravan-headed-us-falls-apart-despite-democrat-midterm-blitz",
-    "ts": 1795904700000,
+    "t": "Listen: We're At The 'Uncontrollability Point', AI's Already Showing 'Sci-Fi Behaviors That Always End Bad'",
+    "tt": "Dinleyin: 'Kontrol Edilemezlik Noktasındayız', Yapay Zeka Zaten 'Her Zaman Kötüyle Sonlanan Bilim Kurgu Davranışları' Gösteriyor",
+    "s": "Listen: We're At The 'Uncontrollability Point', AI's Already Showing 'Sci-Fi Behaviors That Always End Bad' AI lab insiders believe machines could start building smarter machines on their own within three to 12 months , according to Tristan Harris, co-founder of the Center for Humane Technology and ",
+    "ss": "Dinleyin: 'Kontrol Edilemezlik Noktasındayız', Yapay Zeka Zaten 'Her Zaman Kötü Sonlandıran Bilim Kurgu Davranışları' Gösteriyor İnsani Teknoloji Merkezi'nin kurucu ortağı Tristan Harris'e göre yapay zeka laboratuvarı çalışanları, makinelerin üç ila 12 ay içinde kendi başlarına daha akıllı makineler üretmeye başlayabileceğine inanıyor ve",
+    "u": "https://www.zerohedge.com/ai/watch-ai-already-demonstrating-sci-fi-behaviors-always-end-bad-warns-tristan-harris",
+    "ts": 1795926600000,
     "tags": []
    },
    {
-    "t": "Black Smoke Billows Above LA After Strongest Quake In 12 Years Triggers Safety Measures",
-    "tt": "12 Yılın En Güçlü Depreminin Ardından Los Angeles Üzerinden Siyah Duman Yükseliyor Güvenlik Önlemlerini Tetikliyor",
-    "s": "Black Smoke Billows Above LA After Strongest Quake In 12 Years Triggers Safety Measures A magnitude 5.0 earthquake struck just off the coast of Manhattan Beach at 9:30 a.m. Saturday, the strongest to hit the Los Angeles area since 2014 , and set off a dozen aftershocks within the hour, according to ",
-    "ss": "Los Angeles'ta Son 12 Yılın En Güçlü Depreminin Ardından Siyah Duman Yükseliyor Güvenlik Önlemlerini Tetikliyor Cumartesi günü sabah 9.30'da Manhattan Beach sahilinin hemen açıklarında meydana gelen 5.0 büyüklüğündeki deprem, Los Angeles bölgesini 2014'ten bu yana en güçlü şekilde vurdu ve bir saat içinde bir düzine artçı sarsıntıya yol açtı.",
-    "u": "https://www.zerohedge.com/weather/watch-strongest-quake-12-years-rocks-los-angeles-thousands-feel-shaking",
-    "ts": 1795903200000,
+    "t": "Larry Johnson: Ships Are Blowing Up In Hormuz And Washington Has Gone Strangely Quiet",
+    "tt": "Larry Johnson: Hürmüz'de Gemiler Patlıyor ve Washington Tuhaf Bir Şekilde Sessizleşti",
+    "s": "Larry Johnson: Ships Are Blowing Up In Hormuz And Washington Has Gone Strangely Quiet Authored by Larry C. Johnson via Sonar21 , Something odd is happening in the Strait of Hormuz, and it is not the explosions. Those have become as routine as a CENTCOM press release. Every few days the IRGC Navy ann",
+    "ss": "Larry Johnson: Hürmüz'de Gemiler Patlıyor ve Washington Tuhaf Bir Şekilde Sessizleşti Larry C. Johnson tarafından Sonar21 aracılığıyla yazıldı. Hürmüz Boğazı'nda tuhaf bir şeyler oluyor ve bu patlamalar değil. Bunlar CENTCOM'un basın bülteni kadar rutin hale geldi. Birkaç günde bir IRGC Donanması ann",
+    "u": "https://www.zerohedge.com/geopolitical/larry-johnson-ships-are-blowing-hormuz-and-washington-has-gone-strangely-quiet",
+    "ts": 1795924800000,
     "tags": []
    },
    {
-    "t": "Argentina Loses Bid To Halt British-Israeli Oil Drilling Off Falkland Islands",
-    "tt": "Arjantin, İngiliz-İsrail'in Falkland Adaları Açıklarındaki Petrol Sondajını Durdurma Teklifini Kaybetti",
-    "s": "Argentina Loses Bid To Halt British-Israeli Oil Drilling Off Falkland Islands Via The Cradle Argentina's bid to temporarily block oil drilling off what it considers to be the British-occupied Malvinas Islands (Falkland Islands) was rejected on Saturday by the International Tribunal for the Law of th",
-    "ss": "Arjantin, Beşik Yoluyla İngiliz-İsrail'in Falkland Adaları Açıklarında Petrol Sondajını Durdurma Teklifini Kaybetti Arjantin'in, İngiliz işgali altındaki Malvinas Adaları (Falkland Adaları) olarak kabul ettiği yerde petrol sondajını geçici olarak engelleme teklifi, Cumartesi günü Uluslararası Hukuk Mahkemesi tarafından reddedildi.",
-    "u": "https://www.zerohedge.com/geopolitical/argentina-loses-bid-halt-british-israeli-oil-drilling-falkland-islands",
-    "ts": 1795900800000,
+    "t": "US Uranium Output Craters 78% Just As Washington And Korea Come Shopping",
+    "tt": "Washington ve Kore'nin Alışverişe Gelmesiyle ABD'nin Uranyum Çıkışı Yüzde 78'e Çıktı",
+    "s": "US Uranium Output Craters 78% Just As Washington And Korea Come Shopping US uranium production fell off a cliff in Q3. The EIA's quarterly Domestic Uranium Production Report , shows US facilities produced 243,673 pounds of U3O8 in the third quarter, down 78% from 1,087,504 in the second . For perspe",
+    "ss": "ABD Uranyum Üretimi Kraterleri %78 Washington ve Kore Alışverişe Gelirken ABD'nin uranyum üretimi üçüncü çeyrekte uçurumdan düştü. EIA'nın üç aylık Yerli Uranyum Üretim Raporu, ABD tesislerinin üçüncü çeyrekte 243.673 pound U3O8 ürettiğini gösteriyor; bu, ikinci çeyrekteki 1.087.504 pounddan %78 düşüş. Perspe için",
+    "u": "https://www.zerohedge.com/energy/us-uranium-output-craters-78-just-washington-and-korea-come-shopping",
+    "ts": 1795923000000,
     "tags": []
    },
    {
-    "t": "Biden's $10 Million Memoir Sells Just 21,000 Copies In Its First Week",
-    "tt": "Biden'ın 10 Milyon Dolarlık Anıları İlk Haftasında Sadece 21.000 Sattı",
-    "s": "Biden's $10 Million Memoir Sells Just 21,000 Copies In Its First Week Former President Joe Biden's memoir sold roughly 21,000 copies in its first week on shelves , according to the sales tracker Circana, despite topping the New York Times bestseller list. Those numbers are extremely low given the $1",
-    "ss": "Biden'ın 10 Milyon Dolarlık Anıtı İlk Haftasında Sadece 21.000 Satıldı Eski Başkan Joe Biden'ın anı kitabı, New York Times'ın en çok satanlar listesinin başında yer almasına rağmen, satış takipçisi Circana'ya göre raflardaki ilk haftasında yaklaşık 21.000 kopya sattı. 1 dolar göz önüne alındığında bu rakamlar son derece düşük",
-    "u": "https://www.zerohedge.com/political/bidens-10-million-memoir-sells-just-21000-copies-its-first-week",
-    "ts": 1795899600000,
+    "t": "China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper",
+    "tt": "ABD Firmaları 30 Kat Daha Ucuz Modellere Akın Ederken Çin Açık Ağırlık Yapay Zeka Savaşını Kazanıyor",
+    "s": "China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper Authored by Tom Uren via Lawfare , Instead of just throwing sand in the gears of China's open-weight model ecosystem, the U.S. should kickstart its own. Without a good domestic alternative, American firms will keep",
+    "ss": "ABD Firmaları 30 Kat Daha Ucuz Modellere Akarken Çin Açık Ağırlık Yapay Zeka Savaşını Kazanıyor Tom Uren tarafından Lawfare aracılığıyla yazılmıştır. ABD, Çin'in açık ağırlık model ekosisteminin dişlilerine kum atmak yerine kendi sistemini başlatmalı. İyi bir yerli alternatif olmadan Amerikan firmaları ayakta kalacak.",
+    "u": "https://www.zerohedge.com/ai/china-winning-open-weight-ai-war-us-firms-flock-models-30x-cheaper",
+    "ts": 1795921200000,
     "tags": []
    },
    {
-    "t": "Wild West Train Heists: Gang Forced Emergency Stops, Looted $22.5 Million From 36 Trains",
-    "tt": "Vahşi Batı Tren Soygunları: Çete Zorunlu Acil Durdurma Yaptı, 36 Trenden 22,5 Milyon Dolar Yağmalandı",
-    "s": "Wild West Train Heists: Gang Forced Emergency Stops, Looted $22.5 Million From 36 Trains Authored by AG News Staff via American Greatness , Federal prosecutors have unsealed an indictment charging 14 people with running an organized cargo theft operation that stole more than $22.5 million worth of c",
-    "ss": "Vahşi Batı Tren Soygunları: Çete Zorunlu Acil Durum Durdurmaları, 36 Trenden 22,5 Milyon Dolar Yağmalandı AG Haber Personeli tarafından American Greatness aracılığıyla yazılan Federal savcılar, 14 kişiyi 22,5 milyon dolardan fazla değerde mal çalan organize bir kargo hırsızlığı operasyonu yürütmekle suçlayan bir iddianameyi açıkladı.",
-    "u": "https://www.zerohedge.com/personal-finance/wild-west-train-heists-gang-forced-emergency-stops-looted-225-million-36-trains",
-    "ts": 1795898400000,
+    "t": "Desperate Netanyahu Offers Eisenkot First Turn As PM, Gets 24 Hours To Prove It's Real",
+    "tt": "Çaresiz Netanyahu, Eisenkot'a Başbakan Olmayı Teklif Ediyor, Gerçek Olduğunu Kanıtlamak İçin 24 Saat Veriyor",
+    "s": "Desperate Netanyahu Offers Eisenkot First Turn As PM, Gets 24 Hours To Prove It's Real Benjamin Netanyahu on Saturday offered to let his chief rival, Gadi Eisenkot, serve first as Israel's prime minister in a rotating unity government , with Netanyahu taking the post of alternate prime minister \"at ",
+    "ss": "Çaresiz Netanyahu, Eisenkot'a Başbakan Olarak İlk Sırayı Teklif Ediyor, Gerçek Olduğunu Kanıtlamak İçin 24 Saati Var Benjamin Netanyahu Cumartesi günü, baş rakibi Gadi Eisenkot'un dönüşümlü birlik hükümetinde ilk olarak İsrail başbakanı olarak görev yapmasına izin vermeyi teklif etti;",
+    "u": "https://www.zerohedge.com/geopolitical/desperate-netanyahu-offers-eisenkot-first-turn-pm-gets-24-hours-prove-its-real",
+    "ts": 1795919700000,
     "tags": []
    },
    {
-    "t": "FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years",
-    "tt": "FDIC, İki Yılın En Büyük Banka Başarısızlığında 6 Milyar Dolarlık Indiana Kredi Kuruluşunu Kapattı",
-    "s": "FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years The Federal Deposit Insurance Corp. announced late Friday that regulators had closed Indiana-based United Fidelity Bank , marking the largest US bank failure since Republic First Bank in 2024. The closure brings this year's tally",
-    "ss": "FDIC, İki Yıl İçinde En Büyük Banka Başarısızlığında 6 Milyar Dolarlık Indiana Kredi Kuruluşunu Kapattı Federal Mevduat Sigorta Şirketi Cuma günü geç saatlerde, düzenleyicilerin Indiana merkezli United Fidelity Bank'ı kapattığını duyurdu; bu, 2024'teki Republic First Bank'tan bu yana en büyük ABD banka iflasına işaret ediyor. Kapanış, bu yılın çetelesini getiriyor",
-    "u": "https://www.zerohedge.com/markets/united-fidelity-bank-biggest-failure-two-years",
-    "ts": 1795897200000,
+    "t": "\"They've Got Her On Two Fronts\": Comer Says Ilhan Omar Indictment Is Coming",
+    "tt": "\"Onu İki Cephede Tutmuşlar\": Comer, İlhan Omar'a İddianamenin Geldiğini Söyledi",
+    "s": "\"They've Got Her On Two Fronts\": Comer Says Ilhan Omar Indictment Is Coming House Oversight Chairman James Comer says federal prosecutors are going to indict Rep. Ilhan Omar , telling Newsmax on Wednesday night that the Justice Department has the Minnesota Democrat \"on two fronts\": immigration fraud",
+    "ss": "\"Onu İki Cephede Tutmuşlar\": Comer, İlhan Omar'a İddianamenin Geldiğini Söyledi Meclis Denetim Başkanı James Comer, federal savcıların Temsilci İlhan Omar'ı suçlayacaklarını söyledi ve Çarşamba gecesi Newsmax'e Adalet Bakanlığı'nın Minnesota Demokratı'nın \"iki cephede\" olduğunu söyledi: göçmen dolandırıcılığı",
+    "u": "https://www.zerohedge.com/political/theyve-got-her-two-fronts-comer-says-ilhan-omar-indictment-coming",
+    "ts": 1795918200000,
     "tags": []
    },
    {
-    "t": "No Santa, No Trees, No Menorahs: Cape Cod Principal Declares December \"Holiday-Free\"",
-    "tt": "Noel Baba Yok, Ağaç Yok, Menora Yok: Cape Cod Müdürü Aralık Ayının \"Tatilsiz\" Olduğunu Açıkladı",
-    "s": "No Santa, No Trees, No Menorahs: Cape Cod Principal Declares December \"Holiday-Free\" Authored by Steve Watson via Modernity , A Cape Cod elementary school has instructed staff to strip classrooms of all Christmas related decorations and items throughout December. The goal, according to the memo, is ",
-    "ss": "Noel Baba Yok, Ağaç Yok, Menora Yok: Cape Cod Müdürü Aralık Ayının \"Tatilsiz\" Olduğunu Bildirdi Steve Watson tarafından Modernity aracılığıyla yazılmıştır, Cape Cod'daki bir ilkokul, personele Aralık ayı boyunca sınıflardaki Noel ile ilgili tüm dekorasyon ve eşyaların kaldırılması talimatını verdi. Nota göre amaç şu:",
-    "u": "https://www.zerohedge.com/political/no-santa-no-trees-no-menorahs-cape-cod-principal-declares-december-holiday-free",
-    "ts": 1795896000000,
+    "t": "Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump",
+    "tt": "Obama'nın AG'si 'DEI ile aşılanmış bir ulus' ve Trump'a 'diz çöken' herkesten intikam talep ediyor",
+    "s": "Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump Former Attorney General Eric Holder says no Democrat can win the party's 2028 presidential nomination without promising to get the country \"back to, you know, a DEI infused nation\" and to hold accountable th",
+    "ss": "Obama'nın AG'si, 'DEI ile aşılanmış bir ulus' ve Trump'a 'diz çöken' herkesten intikam talep ediyor Eski Başsavcı Eric Holder, hiçbir Demokratın, ülkeyi \"DEI ile aşılanmış bir ulusa geri döndürme\" ve bu konuda hesap verme sözü vermeden partinin 2028 başkanlık adaylığını kazanamayacağını söylüyor.",
+    "u": "https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-revenge-anyone-who-bent-knee-trump",
+    "ts": 1795915200000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "APEC görüşmelerinin otomotiv sektörüne etkisi",
+    "tt": null,
+    "s": "2026 APEC görüşmelerinden çıkan en önemli ekonomik mesaj, küresel otomotiv sektöründe elektrikli araçlara geçişle birlikte üretim ve ticaret coğrafyasının da yeniden şekillendiği yönünde.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/apec-gorusmelerinin-otomotiv-sektorune-etkisi-3796005",
+    "ts": 1795934699000,
+    "tags": []
+   },
+   {
+    "t": "Google, SpaceX'ten daha fazla işlem kapasitesi kiralayabilir",
+    "tt": null,
+    "s": "SpaceX'in Üst Yöneticisi (CEO) Elon Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini bildirdi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/google-spacex-ten-daha-fazla-islem-kapasitesi-kiralayabilir-3796004",
+    "ts": 1795933405000,
+    "tags": []
+   },
+   {
+    "t": "Ekonomi ve siyaset gündemi- 29 Kasım 2026",
+    "tt": null,
+    "s": "Ekonomi ve siyaset gündeminde öne çıkanlar...",
+    "ss": null,
+    "u": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
+    "ts": 1795931770000,
+    "tags": []
+   },
    {
     "t": "Resmi Gazete'de bugün (29.11.2026)",
     "tt": null,
@@ -753,9 +760,9 @@
    {
     "t": "TCMB Başkanı Karahan'dan Londra'da dezenflasyon mesajı",
     "tt": null,
-    "s": "TCMB Başkanı Fatih Karahan \"Bu yıl jeopolitik gelişmeler enerji fiyatlarında sert bir artışa yol açtı ve biz buna hızlı bir şekilde karşılık verdik. Bu şok, fiyatlar üzerinde yukarı yönlü baskı oluşturdu\" dedi.",
+    "s": "TCMB Başkanı Fatih Karahan, Londra'da yaptığı konuşmada, jeopolitik gelişmelerin enflasyon üzerinde yukarı yönlü baskı oluşturduğunu ancak sıkı para politikasının etkisiyle enflasyonun ana eğiliminde gerileme kaydedildiğini belirtti.",
     "ss": null,
-    "u": "https://www.bloomberght.com/tcmb-baskani-karahandan-londrada-dezenflasyon-mesaji-3796001",
+    "u": "https://www.bloomberght.com/tcmb-baskani-karahan-dan-londra-da-dezenflasyon-mesaji-3796001",
     "ts": 1795898945000,
     "tags": []
    },
@@ -802,33 +809,6 @@
     "ss": null,
     "u": "https://www.bloomberght.com/almanya-210-4-milyar-euro-yeni-borc-ongoren-2027-butcesini-onayladi-3795996",
     "ts": 1795853130000,
-    "tags": []
-   },
-   {
-    "t": "Fiyatlar düştü, getiri potansiyeli arttı",
-    "tt": null,
-    "s": "Borsa İstanbul fon kriziyle birlikte son bir yılın en düşük seviyelerine geriledi. Hisse senetlerinde iki ayda yaşanan yüzde 27'lik gerileme, analistlerin üçüncü çeyrek bilançolarından hesapladığı hedef fiyatlara göre getiri potansiyellerinin önemli ölçüde yükselmesini sağladı.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/fiyatlar-dustu-getiri-potansiyeli-artti-3795995",
-    "ts": 1795850244000,
-    "tags": []
-   },
-   {
-    "t": "S&P Global, Fransa'nın kredi notu görünümünü revize etti",
-    "tt": null,
-    "s": "Uluslararası kredi derecelendirme kuruluşu S&amp;P Global, Fransa'ya ilişkin kredi notu görünümünü \"durağan\"dan \"negatif\"e revize etti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/s-p-global-fransa-nin-kredi-notu-gorunumunu-negatife-cevirdi-3795994",
-    "ts": 1795847974000,
-    "tags": []
-   },
-   {
-    "t": "IMF'den Türkiye değerlendirmesi",
-    "tt": null,
-    "s": "Uluslararası Para Fonu (IMF), Türkiye'nin Orta Doğu'daki çatışma ve yatırım fonu stresi nedeniyle 2026'da zorlu bir yılla karşı karşıya kaldığını belirterek, yetkililerin kararlı politika adımlarının enerji fiyat şokunun enflasyon üzerindeki etkisini sınırlamaya ve finansal istikrarı korumaya yardım",
-    "ss": null,
-    "u": "https://www.bloomberght.com/imf-den-turkiye-degerlendirmesi-3795993",
-    "ts": 1795846333000,
     "tags": []
    }
   ]
