@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:28:40.597045+00:00",
+ "generated": "2026-11-29T22:51:17.480913+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -60,8 +60,8 @@
   {
    "n": "DXY",
    "p": 104.035,
-   "c": 0.35,
-   "d": 0.365,
+   "c": 0.02,
+   "d": 0.025,
    "k": "idx"
   },
   {
@@ -73,9 +73,9 @@
   },
   {
    "n": "USD/TRY",
-   "p": 50.745,
-   "c": -0.06,
-   "d": -0.029,
+   "p": 50.7639,
+   "c": -0.02,
+   "d": -0.01,
    "k": "idx"
   },
   {
@@ -89,32 +89,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 59552,
-   "c": -0.16,
+   "p": 59293,
+   "c": -0.08,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1653.32,
-   "c": -0.04,
+   "p": 1633.24,
+   "c": -0.71,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 71.05,
-   "c": -0.1,
+   "p": 70.22,
+   "c": -0.38,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.934313,
-   "c": -1.04,
+   "p": 0.92736,
+   "c": -1.31,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 552.51,
-   "c": 0.34,
+   "p": 548.37,
+   "c": -0.54,
    "k": "usd"
   }
  ],
@@ -354,6 +354,60 @@
  "news": {
   "Bloomberg": [
    {
+    "t": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+    "tt": null,
+    "s": "Stocks in Asia were poised to climb, tracking Friday’s moves on Wall Street as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+    "ts": 1795989780000,
+    "tags": []
+   },
+   {
+    "t": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+    "tt": null,
+    "s": "Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+    "ts": 1795989683000,
+    "tags": []
+   },
+   {
+    "t": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+    "tt": null,
+    "s": "BlackRock Inc.’s Japan team sees higher Japanese government bond yields drawing greater global investor interest in one of the world’s largest sovereign debt markets.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+    "ts": 1795986000000,
+    "tags": []
+   },
+   {
+    "t": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+    "tt": null,
+    "s": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+    "ts": 1795982400000,
+    "tags": []
+   },
+   {
+    "t": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+    "tt": null,
+    "s": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+    "ts": 1795982400000,
+    "tags": []
+   },
+   {
+    "t": "Holiday Box Office, Leadership In Time of AI",
+    "tt": null,
+    "s": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Investopedia Editor-in-Chief & People, Inc. Chief Business Editor Caleb Silver, General Catalyst Ch",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+    "ts": 1795973803000,
+    "tags": []
+   },
+   {
     "t": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps",
     "tt": "Eisenkot ve Netanyahu Büyük Boşluklara İlişkin Birlik Hükümeti Anlaşmasını Durdurdu",
     "s": "Gadi Eisenkot and Benjamin Netanyahu halted talks on forming a unity government due to substantial policy differences following a two-hour meeting on Sunday, according to people familiar with the matter.",
@@ -387,60 +441,6 @@
     "ss": "Hisse senetleri zayıfladığında genellikle en çok kaybedenler arasında yer alan gelişen piyasa tahvilleri, yapay zekanın küresel piyasaları bozguna uğratması nedeniyle beklenmedik bir istikrar taşı oldu.",
     "u": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
     "ts": 1795957200000,
-    "tags": []
-   },
-   {
-    "t": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
-    "tt": "Çek Cumhurbaşkanı Savunma Bakanının Eylemlerini 'Yıkıcı' Olarak Tanımladı",
-    "s": "Czech President Petr Pavel said he views Defense Minister Jaromir Zuna’s actions as “destructive” and damaging to the country.",
-    "ss": "Çek Cumhuriyeti Cumhurbaşkanı Petr Pavel, Savunma Bakanı Jaromir Zuna'nın eylemlerini \"yıkıcı\" ve ülkeye zarar veren olarak gördüğünü söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
-    "ts": 1795957146000,
-    "tags": []
-   },
-   {
-    "t": "Entertainment Giants Double Down on Scale",
-    "tt": "Eğlence Devleri Ölçeği İkiye Katladı",
-    "s": "Caleb Silver, chief business editor at People Inc. and editor in chief of Investopedia, is on Bloomberg This Weekend to discuss Hollywood’s push toward bigger budgets, blockbuster franchises and live streaming, alongside renewed interest in independent films and human-made entertainment. Silver tell",
-    "ss": "People Inc.'in baş iş editörü ve Investopedia'nın baş editörü Caleb Silver, Hollywood'un daha büyük bütçelere, gişe rekorları kıran serilere ve canlı yayına yönelik çabalarının yanı sıra bağımsız filmlere ve insan yapımı eğlenceye olan yenilenen ilgiyi tartışmak üzere Bu Hafta Sonu Bloomberg'de. Gümüş söyle",
-    "u": "https://www.bloomberg.com/news/videos/2026-11-29/entertainment-giants-double-down-on-scale-video",
-    "ts": 1795957064000,
-    "tags": []
-   },
-   {
-    "t": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
-    "tt": "IEA Başkanı, Rosebank'ın Birleşik Krallık Enerjisi İçin 'Oyun Değiştirici' Olmadığını Söyledi",
-    "s": "The head of the International Energy Agency waded into the debate about the controversial Rosebank oil field in the UK, saying that developing the reserves wouldn’t be a “gamechanger” for the country’s energy needs.",
-    "ss": "Uluslararası Enerji Ajansı başkanı, Birleşik Krallık'taki tartışmalı Rosebank petrol sahasıyla ilgili tartışmaya dahil oldu ve rezervleri geliştirmenin ülkenin enerji ihtiyaçları için \"oyunun kurallarını değiştiren\" olmayacağını söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
-    "ts": 1795954167000,
-    "tags": []
-   },
-   {
-    "t": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
-    "tt": "OPEC+, Denetim Mücadelesi Sürerken Kotaları Sabit Tutacak",
-    "s": "OPEC+ has an agreement in principle to keep oil production quotas unchanged in the first quarter, according to two delegates, while the group continues to wrangle a long-term review that is testing its unity.",
-    "ss": "İki delegeye göre OPEC+, petrol üretim kotalarını ilk çeyrekte değiştirmemek konusunda prensipte bir anlaşmaya varırken, grup kendi birliğini test eden uzun vadeli bir incelemeyle boğuşmaya devam ediyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-    "ts": 1795945428000,
-    "tags": []
-   },
-   {
-    "t": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
-    "tt": "Güney Kore Stok Kurtarma Fonu, Müzakerelerin Başlayacağı Söylenirken İki Katına Çıkabilir",
-    "s": "South Korean President Lee Jae Myung said there is a need to respond to abnormal market volatility as financial firms are reported to consider nearly doubling the country’s stock rescue fund to 20 trillion won ($15 billion).",
-    "ss": "Yerel basında çıkan haberlere göre, Güney Kore'nin hisse kurtarma fonu, finans sektörünün taahhütlerini artırmaya ağırlık vermesi ve mali düzenleyicilerle görüşmelere hazırlanmasıyla birlikte kabaca ikiye katlanarak 20 trilyon won'a (15 milyar dolar) ulaşabilir.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
-    "ts": 1795934473000,
-    "tags": []
-   },
-   {
-    "t": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
-    "tt": "Merz, Plug-in Hibrit Araçlar için Daha Katı CO2 Kuralları Konusunda AB'nin Gecikmesini Memnuniyetle Karşıladı",
-    "s": "German Chancellor Friedrich Merz said the European Union’s move to suspend stricter emissions rules for certain plug-in hybrids gives carmakers more clarity as they rebalance their fleets to comply.",
-    "ss": "Almanya Başbakanı Friedrich Merz, Avrupa Birliği'nin belirli plug-in hibritler için daha sıkı emisyon kurallarını askıya alma hareketinin, otomobil üreticilerine filolarını uyum sağlayacak şekilde yeniden dengelerken daha fazla netlik sağladığını söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
-    "ts": 1795950363000,
     "tags": []
    }
   ],
@@ -538,6 +538,24 @@
   ],
   "MarketWatch": [
    {
+    "t": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+    "tt": null,
+    "s": "“My wife stopped working outside the home in 1970.”",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "ts": 1795979700000,
+    "tags": []
+   },
+   {
+    "t": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+    "tt": "Jensen Huang'ın Nvidia'ya geri dönmesinden nefret ediyorum ama bunun 401(k) için yaptıklarını seviyorum. Ben ikiyüzlü müyüm?",
+    "s": "Doing nothing and maintaining an even temperament is often the work of gods.",
+    "ss": "Hiçbir şey yapmamak ve dengeli bir mizaca sahip olmak çoğu zaman tanrıların işidir.",
+    "u": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "ts": 1795978800000,
+    "tags": []
+   },
+   {
     "t": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
     "tt": "70'li yaşlarımdayım ve yeni bir BMW X1 satın alıyorum. Unvana tek oğlumu koymalı mıyım?",
     "s": "“Given my age, I never make a major new purchase without thinking about the future.”",
@@ -562,15 +580,6 @@
     "ss": "\"Ödemeyi saklamaya çalışmadığını ancak eski karısının bir tıbbi faturalandırma şirketindeki işini kaybettiğini açıkladı.\"",
     "u": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
     "ts": 1795965300000,
-    "tags": []
-   },
-   {
-    "t": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-    "tt": "Jensen Huang'ın Nvidia'ya geri dönmesinden nefret ediyorum ama bunun 401(k) için yaptıklarını seviyorum. Ben ikiyüzlü müyüm?",
-    "s": "Doing nothing and maintaining an even temperament is often the work of gods.",
-    "ss": "Hiçbir şey yapmamak ve dengeli bir mizaca sahip olmak çoğu zaman tanrıların işidir.",
-    "u": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-    "ts": 1795964400000,
     "tags": []
    },
    {
@@ -617,112 +626,128 @@
     "u": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
     "ts": 1795955160000,
     "tags": []
-   },
-   {
-    "t": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-    "tt": "'Evde oturan bir anneyim': 50 yaşındayım ve kronik bir hastalığım var. Kocam işini kaybetti. 401(k)'sine baskın yapmalı mı?",
-    "s": "“Our financial and healthcare situation has become increasingly concerning.”",
-    "ss": "“Finansal ve sağlık durumumuz giderek endişe verici hale geldi.”",
-    "u": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-    "ts": 1795905000000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "'Everything About Ro Is Fraudulent': Khanna Admits Doctoring Game Day Pic With Dad After Blistering Community Note",
-    "tt": "'Ro Hakkında Her Şey Sahtekar': Khanna, Topluluk Notunda Kabaran Sonra Babasıyla Doktorluk Maçı Günü Fotoğrafını Kabul Etti",
-    "s": "'Everything About Ro Is Fraudulent': Khanna Admits Doctoring Game Day Pic With Dad After Blistering Community Note Rep. Ro Khanna (D-CA) got slapped with a Community Note over an AI-doctored photo of himself watching Michigan-Ohio State with his father , an awkward look for a Silicon Valley Democrat",
-    "ss": "'Ro Hakkında Her Şey Sahtekar': Khanna, Kabaran Topluluk Notu Sonrası Babasıyla Doktorluk Maçı Günü Fotoğrafını İtiraf Etti Temsilci Ro Khanna (D-CA), Michigan-Ohio Eyaletini babasıyla birlikte izlerken yapay zekayla değiştirilmiş bir fotoğrafı üzerine Topluluk Notu ile tokatlandı; bu, bir Silikon Vadisi Demokratı için garip bir görünüm",
-    "u": "https://www.zerohedge.com/political/everything-about-ro-fraudulent-khanna-admits-doctoring-game-day-pic-dad-after-blistering",
-    "ts": 1795969200000,
+    "t": "Fury As LA Olympics Execs Pocket Near-$1M Paychecks While Deficit Explodes To $595M",
+    "tt": null,
+    "s": "Fury As LA Olympics Execs Pocket Near-$1M Paychecks While Deficit Explodes To $595M The private nonprofit organizing the 2028 Los Angeles Olympics ran up a $233 million loss in 2025, pushing its accumulated deficit to $595 million while its chief executive took home $965,226 , according to the group",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/fury-la-olympics-execs-pocket-near-1m-paychecks-while-deficit-explodes-595m",
+    "ts": 1795991700000,
     "tags": []
    },
    {
-    "t": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
-    "tt": "Yapay Zeka Baloncuk Patlaması Başlıkta Ama Temelde Değil",
-    "s": "AI Bubble Burst Is The Headline, But Not In The Fundamentals Authored by Lance Roberts via Real Investment Advice , Key Insights The “AI Bubble Burst” narrative selloff ran on headlines. The S&amp;P 500 fell 11.6% from its October 6 record to its November 20 low on a CEO exit, a probe report, and IP",
-    "ss": "Yapay Zeka Balonu Patlaması Manşettir, Ancak Temel Bilgilerde Değil Lance Roberts tarafından Gerçek Yatırım Tavsiyesi aracılığıyla Yazan, Önemli Görüşler \"Yapay Zeka Balonu Patlaması\" anlatısı satışları manşetlerde yer aldı. S&P 500 CEO'nun ayrılması, soruşturma raporu ve IP'nin ardından 6 Ekim'deki rekorundan %11,6 düşerek 20 Kasım'ın en düşük seviyesine geriledi",
-    "u": "https://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
-    "ts": 1795967700000,
+    "t": "Joy Reid Demands Reparations For All Black People Around The World",
+    "tt": null,
+    "s": "Joy Reid Demands Reparations For All Black People Around The World The concept of reparations is an entirely Marxist affair designed to weaponize historic grievances with the aim of tearing down the western world . &nbsp;If it was based in logic and fairness, then it would take into account the fact",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/joy-reid-demands-reparations-all-black-people-around-globe",
+    "ts": 1795988700000,
     "tags": []
    },
    {
-    "t": "Musk Enraged As Iran Reportedly Used Starlink To Steer Drone Attacks On US Troops",
-    "tt": "Musk, İran'ın ABD Askerlerine Yönelik Drone Saldırılarını Yönlendirmek İçin Starlink Kullandığının Bildirilmesine Öfkelendi",
-    "s": "Musk Enraged As Iran Reportedly Used Starlink To Steer Drone Attacks On US Troops Iran used SpaceX's Starlink to help run drone attacks on US forces early in the war, and at least two SpaceX executives have been fired over the misuse, The Washington Post reported Saturday, citing people familiar wit",
-    "ss": "İran'ın ABD Askerlerine Yönelik Drone Saldırılarını Yönlendirmek İçin Starlink'i Kullandığı Bildirildiğine Göre Musk Öfkelendi İran, savaşın başlarında ABD kuvvetlerine drone saldırıları düzenlemek için SpaceX'in Starlink'ini kullandı ve en az iki SpaceX yöneticisinin bu kötüye kullanım nedeniyle işten atıldığı bildirildi.",
-    "u": "https://www.zerohedge.com/geopolitical/musk-enraged-iran-reportedly-used-starlink-steer-drone-attacks-us-troops",
-    "ts": 1795966200000,
+    "t": "Brock Purdy & The Charity Police: The NFL Needs A Free Speech Encroachment Rule",
+    "tt": null,
+    "s": "Brock Purdy &amp; The Charity Police: The NFL Needs A Free Speech Encroachment Rule Authored by Jonathan Turley via JonathanTurley.org , In the National Football League, it is time for a new encroachment rule to protect free speech. The NFL has long been keen on compelling speech and decidedly weak ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/brock-purdy-charity-police-nfl-needs-free-speech-encroachment-rule",
+    "ts": 1795987200000,
     "tags": []
    },
    {
-    "t": "Britain's Benefits System Goes Dark After Hackers Hit The Welfare Department",
-    "tt": "Hackerlar Sosyal Yardım Bakanlığını Saldırdıktan Sonra Britanya'nın Sosyal Yardım Sistemi Karardı",
-    "s": "Britain's Benefits System Goes Dark After Hackers Hit The Welfare Department Britain's Department for Work and Pensions, the government's biggest-spending department and the one that runs Universal Credit and the state pension, has confirmed that the \"cyber incident\" that knocked its online services",
-    "ss": "Britanya'nın sosyal yardım sistemi, bilgisayar korsanlarının sosyal yardım bakanlığını vurmasının ardından karardı Hükümetin en büyük harcama yapan bakanlığı ve Universal Credit ile devlet emekliliğini yöneten Britanya Çalışma ve Emeklilik Bakanlığı, çevrimiçi hizmetlerini çökerten \"siber olay\"ın gerçekleştiğini doğruladı.",
-    "u": "https://www.zerohedge.com/technology/britains-benefits-system-goes-dark-after-hackers-hit-welfare-department",
-    "ts": 1795963200000,
+    "t": "Ghost Town: Mamdani's New York Now Has 16,000 Empty Storefronts",
+    "tt": null,
+    "s": "Ghost Town: Mamdani's New York Now Has 16,000 Empty Storefronts New York City ended September with 16,047 of its 141,744 street-level storefronts sitting empty, a vacancy rate of 11.32% , according to a new dashboard City Comptroller Mark Levine's office launched the day before Thanksgiving. As stor",
+    "ss": null,
+    "u": "https://www.zerohedge.com/economics/ghost-town-mamdanis-new-york-now-has-16000-empty-storefronts",
+    "ts": 1795985700000,
     "tags": []
    },
    {
-    "t": "Italy's Most Famous Porn Star, Now 75, Runs For Mayor Of Rome",
-    "tt": "İtalya'nın 75 Yaşındaki En Ünlü Porno Yıldızı Roma Belediye Başkanlığına Aday",
-    "s": "Italy's Most Famous Porn Star, Now 75, Runs For Mayor Of Rome Ilona Staller, the Hungarian-born porn star who sat in Italy's parliament as Cicciolina, marked her 75th birthday this week by announcing that she wants to run for mayor of Rome. \"I'm aiming to do something important now,\" Staller told Ra",
-    "ss": "İtalya'nın En Ünlü Porno Yıldızı Şimdi 75 Yaşında, Roma Belediye Başkanlığına Aday Oluyor İtalya parlamentosunda Cicciolina adıyla yer alan Macaristan doğumlu porno yıldızı Ilona Staller, bu hafta Roma belediye başkanlığına aday olmak istediğini açıklayarak 75. yaş gününü kutladı. Staller Ra'ya \"Şu anda önemli bir şey yapmayı hedefliyorum\" dedi",
-    "u": "https://www.zerohedge.com/political/italys-most-famous-porn-star-now-75-runs-mayor-rome",
-    "ts": 1795961700000,
+    "t": "Watch: Vance Tells Immigrants To Assimilate... After Trump Floated A \"Deal\" For Those Already Here",
+    "tt": null,
+    "s": "Watch: Vance Tells Immigrants To Assimilate... After Trump Floated A \"Deal\" For Those Already Here Vice President JD Vance told would-be Americans on Friday that assimilation is \"the bare minimum,\" posting a 16-second clip on the VP account the day after Thanksgiving: \"Becoming an American means you",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/watch-vance-tells-immigrants-assimilate-after-trump-floated-deal-those-already-here",
+    "ts": 1795983000000,
     "tags": []
    },
    {
-    "t": "AI Usage Is Exploding, But Nobody's Paying More: The Jevons Paradox Is Breaking Down",
-    "tt": "Yapay Zeka Kullanımı Artıyor Ama Kimse Daha Fazla Ödemiyor: Jevons Paradoksu Çöküyor",
-    "s": "AI Usage Is Exploding, But Nobody's Paying More: The Jevons Paradox Is Breaking Down Authored by Jose Antonio Lanz via Decrypt , OpenRouter users are consuming more AI tokens than ever, but their spending has barely increased since early October , according to research published Thursday by the comp",
-    "ss": "AI Kullanımı Artıyor, Ama Kimse Daha Fazla Ödemiyor: Jevons Paradoksu Çöküyor Jose Antonio Lanz tarafından Decrypt aracılığıyla yazılmıştır. Comp tarafından Perşembe günü yayınlanan araştırmaya göre, OpenRouter kullanıcıları her zamankinden daha fazla AI tokeni tüketiyor, ancak harcamaları Ekim başından bu yana çok az arttı.",
-    "u": "https://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down",
-    "ts": 1795960200000,
+    "t": "Amid Record Voter Turnout, Spanish Conservatives On Track To Win Election As Another EU Socialist Falls",
+    "tt": null,
+    "s": "Amid Record Voter Turnout, Spanish Conservatives On Track To Win Election As Another EU Socialist Falls Update (1400ET) : With polls officially closed, a right-wing bloc is poised to win a narrow majority of seats in Spain’s snap election , according to an initial poll re leased Sunday, indicating a",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/spains-far-right-one-vote-power-and-socialist-sanchez-betting-it-all-women",
+    "ts": 1795982400000,
     "tags": []
    },
    {
-    "t": "First Estonia, Now Latvia: Kremlin Accuses Another NATO Member Of Seeking \"Open Conflict\"",
-    "tt": "Önce Estonya, Şimdi Letonya: Kremlin Bir NATO Üyesini Daha \"Açık Çatışma\" Aramakla Suçladı",
-    "s": "First Estonia, Now Latvia: Kremlin Accuses Another NATO Member Of Seeking \"Open Conflict\" Moscow has continued to accuse Baltic NATO countries of seeking to escalate tensions and provoke war, after they have constantly accused Russia of sabotage operations and breaches of European airspace. This als",
-    "ss": "Önce Estonya, Şimdi Letonya: Kremlin Bir NATO Üyesini Daha \"Açık Çatışma\" Aramakla Suçladı Moskova, Rusya'yı sürekli sabotaj operasyonları ve Avrupa hava sahasını ihlal etmekle suçladıktan sonra, Baltık NATO ülkelerini gerilimi tırmandırmak ve savaşı kışkırtmak istemekle suçlamaya devam etti. bu da",
-    "u": "https://www.zerohedge.com/geopolitical/first-estonia-now-latvia-kremlin-accuses-another-nato-member-seeking-open-conflict",
-    "ts": 1795958700000,
+    "t": "Watch: Hillary Clinton Gives The Most Mega-Karen Answer Ever On Orbiting Data Centers",
+    "tt": null,
+    "s": "Watch: Hillary Clinton Gives The Most Mega-Karen Answer Ever On Orbiting Data Centers Hillary Clinton says the plan to put AI data centers in orbit is \"crazy talk,\" because the hardware could end up \"being hit by, you know, asteroids or meteors.\" \"They're also talking about data centers on, you know",
+    "ss": null,
+    "u": "https://www.zerohedge.com/ai/watch-hillary-clinton-gives-most-mega-karen-answer-ever-orbiting-data-centers",
+    "ts": 1795981800000,
     "tags": []
    },
    {
-    "t": "The Biggest Money In The World Is Quietly Buying The Gold Crash",
-    "tt": "Dünyanın En Büyük Parası Sessizce Altın Çöküşünü Satın Alıyor",
-    "s": "The Biggest Money In The World Is Quietly Buying The Gold Crash Submitted by QTR's Fringe Finance One of the things I am constantly looking for in this market is the spot where precious metals are going to bottom as part of a broader equity market selloff and begin to sniff out the inevitable moneta",
-    "ss": "Dünyanın En Büyük Parası, QTR'nin Sınır Finansmanı Tarafından Sunulan Altın Çöküşünü Sessizce Alıyor Bu piyasada sürekli olarak aradığım şeylerden biri, değerli metallerin daha geniş bir hisse senedi piyasasındaki satış dalgasının bir parçası olarak dibe gittiği ve kaçınılmaz parasal getiriyi koklamaya başladığı noktadır.",
-    "u": "https://www.zerohedge.com/markets/biggest-money-world-quietly-buying-gold-crash",
-    "ts": 1795957200000,
-    "tags": [
-     "Altın ▼"
-    ]
-   },
-   {
-    "t": "\"We've Lost A Whole Generation\": UK Net Migration Crashes To Lowest Since 1997 As Brits Flee",
-    "tt": "\"Bütün Bir Nesli Kaybettik\": Britanyalılar Kaçarken Birleşik Krallık'ta Net Göç 1997'den Bu Yana En Düşük Seviyeye Düştü",
-    "s": "\"We've Lost A Whole Generation\": UK Net Migration Crashes To Lowest Since 1997 As Brits Flee Net migration to the UK fell to 77,000 in the year to June 2026, the Office for National Statistics said on Thursday. That is the lowest figure since 1997, leaving aside the pandemic, and down from 204,000 a",
-    "ss": "Ulusal İstatistik Ofisi Perşembe günü yaptığı açıklamada, \"Bütün Bir Nesli Kaybettik\": Birleşik Krallık'ta Net Göç 1997'den Bu Yana En Düşük Seviyeye Düştü İngilizler Kaçarken Birleşik Krallık'a net göç Haziran 2026'ya kadar yılda 77.000'e düştü. Bu, salgını bir kenara bırakırsak 1997'den bu yana en düşük rakam ve yılda 204.000'den düşük.",
-    "u": "https://www.zerohedge.com/geopolitical/weve-lost-whole-generation-uk-net-migration-crashes-lowest-1997-brits-flee",
-    "ts": 1795955400000,
+    "t": "Black Friday Spending Surges As Shopify CEO Touts \"Big\" Day, Wall Street Sees Resilient Consumer",
+    "tt": null,
+    "s": "Black Friday Spending Surges As Shopify CEO Touts \"Big\" Day, Wall Street Sees Resilient Consumer With Black Friday complete and promotions continuing through the weekend ahead of Cyber Monday's midnight kickoff, preliminary sales data suggest shoppers remained resilient and willing to spend , offeri",
+    "ss": null,
+    "u": "https://www.zerohedge.com/personal-finance/black-friday-spending-surges-shopify-ceo-touts-big-day-wall-street-sees-resilient",
+    "ts": 1795981800000,
     "tags": []
    },
    {
-    "t": "Ukraine's Drones Are Now Hunting Russian Ships And Plants Across Five Seas, And Europe Is Getting Nervous",
-    "tt": "Ukrayna'nın Drone'ları Artık Beş Denizde Rus Gemilerini ve Bitkilerini Avlıyor ve Avrupa Sinirleniyor",
-    "s": "Ukraine's Drones Are Now Hunting Russian Ships And Plants Across Five Seas, And Europe Is Getting Nervous In a little over two weeks, Ukrainian drones have gone after an oil terminal on the White Sea, a Kremlin-linked freighter in the Gulf of Finland, and a Russian warship in a Libyan harbor, as Kie",
-    "ss": "Ukrayna'nın Drone'ları Artık Beş Denizde Rus Gemilerini ve Bitkilerini Avlıyor ve Avrupa Sinirleniyor İki haftadan biraz fazla bir süre içinde Ukrayna drone'ları, Kie gibi, Beyaz Deniz'deki bir petrol terminalinin, Finlandiya Körfezi'ndeki Kremlin bağlantılı bir yük gemisinin ve Libya limanındaki bir Rus savaş gemisinin peşine düştü.",
-    "u": "https://www.zerohedge.com/geopolitical/ukraines-drones-are-now-hunting-russian-ships-and-plants-across-five-seas-and-europe",
-    "ts": 1795953300000,
+    "t": "Leftist Mayor Tells Needy Families: Don't Take Charity From Conservatives",
+    "tt": null,
+    "s": "Leftist Mayor Tells Needy Families: Don't Take Charity From Conservatives Authored by Steve Watson via Modernity , A Democrat mayor in California has told struggling families to think twice before accepting free Thanksgiving turkeys and toys paid for by a private citizen. Mayor Cynthia Gonzalez of C",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/leftist-mayor-tells-needy-families-dont-take-charity-conservatives",
+    "ts": 1795980600000,
+    "tags": []
+   },
+   {
+    "t": "Trading Or Trade Policy?",
+    "tt": null,
+    "s": "Trading Or Trade Policy? Submitted by Peter Tchir of Academy Securities&nbsp; I really, really wanted to focus on Trade Policy this weekend. I figured it would be the end of a “boring” holiday week of trading, and a good time to put out more of a “thought” piece than an “action item” report. The tim",
+    "ss": null,
+    "u": "https://www.zerohedge.com/markets/trading-or-trade-policy",
+    "ts": 1795979400000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Resmi Gazete'de bugün (30.11.2026)",
+    "tt": null,
+    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+    "ss": null,
+    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-30112026-3796016",
+    "ts": 1795986033000,
+    "tags": []
+   },
+   {
+    "t": "İspanya'da ilk verilere göre sağ blok kazanıyor",
+    "tt": null,
+    "s": "İspanya'da bugün yapılan erken genel seçimde, bir saat geride olan Kanarya Adaları dışında tüm ülkede oy kullanma işlemi yerel saatle 20.00'de (TSİ 22.00) sona erdi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/ispanya-da-secimlere-yuksek-katilim-3796015",
+    "ts": 1795981470000,
+    "tags": []
+   },
+   {
+    "t": "OPEC+ kilit konularda anlaşmaya varamadı",
+    "tt": null,
+    "s": "OPEC+, bugünkü toplantıda kilit konularda anlaşmaya varamadı. İran savaşı ve Washington'dan gelen baskıların ittifak içinde bölünmelere yol açması nedeniyle grubun 2027 üretim politikası konusunda netlik sağlanamadı.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/opec-kilit-konularda-anlasmaya-varamadi-3796014",
+    "ts": 1795980572000,
+    "tags": []
+   },
    {
     "t": "Ertaş: İngiltere ile STA'da hedef 2027 sonu",
     "tt": null,
@@ -785,38 +810,10 @@
     "u": "https://www.bloomberght.com/iran-da-dolar-300-bin-tumen-sinirina-ulasti-3796007",
     "ts": 1795940801000,
     "tags": []
-   },
-   {
-    "t": "Pakistan, Suudi Arabistan'a asker gönderdi",
-    "tt": null,
-    "s": "Pakistan, Suudi Arabistan'ın güvenliğini korumaya yönelik taahhütleri kapsamında ülkeye asker gönderdiğini bildirdi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/pakistan-suudi-arabistan-a-asker-gonderdi-3796006",
-    "ts": 1795940311000,
-    "tags": []
-   },
-   {
-    "t": "APEC görüşmelerinin otomotiv sektörüne etkisi",
-    "tt": null,
-    "s": "2026 APEC görüşmelerinden çıkan en önemli ekonomik mesaj, küresel otomotiv sektöründe elektrikli araçlara geçişle birlikte üretim ve ticaret coğrafyasının da yeniden şekillendiği yönünde.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/apec-gorusmelerinin-otomotiv-sektorune-etkisi-3796005",
-    "ts": 1795934699000,
-    "tags": []
-   },
-   {
-    "t": "Google, SpaceX'ten daha fazla işlem kapasitesi kiralayabilir",
-    "tt": null,
-    "s": "SpaceX'in Üst Yöneticisi (CEO) Elon Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini bildirdi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/google-spacex-ten-daha-fazla-islem-kapasitesi-kiralayabilir-3796004",
-    "ts": 1795933405000,
-    "tags": []
    }
   ]
  },
  "errors": {
-  "crypto": "429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana%2Cripple%2Cbinanc",
   "fred:DFF": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:DGS2": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:DGS10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
@@ -828,6 +825,7 @@
   "fred:ICSA": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:UMCSENT": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred": "boş sonuç",
+  "çeviri": "429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?cli",
   "haber:FXStreet": "403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
  }
 }
