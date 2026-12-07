@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:37:30.302949+00:00",
+ "generated": "2026-12-07T04:34:54.437568+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -31,37 +31,37 @@
   },
   {
    "n": "Altın",
-   "p": 3828.1,
-   "c": 1.18,
-   "d": 44.8,
+   "p": 3790.0,
+   "c": 0.18,
+   "d": 6.7,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 46.94,
-   "c": 2.75,
-   "d": 1.257,
+   "p": 45.92,
+   "c": 0.52,
+   "d": 0.237,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 83.07,
-   "c": -0.1,
-   "d": -0.08,
+   "p": 84.38,
+   "c": 1.48,
+   "d": 1.23,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 91.52,
-   "c": -0.12,
-   "d": -0.11,
+   "p": 92.96,
+   "c": 1.45,
+   "d": 1.33,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 104.984,
-   "c": 0.08,
-   "d": 0.084,
+   "p": 105.004,
+   "c": 0.1,
+   "d": 0.104,
    "k": "idx"
   },
   {
@@ -73,9 +73,9 @@
   },
   {
    "n": "USD/TRY",
-   "p": 50.9837,
-   "c": -0.0,
-   "d": -0.0,
+   "p": 51.016,
+   "c": 0.06,
+   "d": 0.032,
    "k": "idx"
   },
   {
@@ -89,32 +89,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 46245,
-   "c": 8.39,
+   "p": 47375,
+   "c": 7.12,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1432.44,
-   "c": 8.85,
+   "p": 1473.79,
+   "c": 5.6,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 60.87,
-   "c": 8.74,
+   "p": 61.56,
+   "c": 4.57,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.767024,
-   "c": 5.45,
+   "p": 0.779662,
+   "c": 5.16,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 457.24,
-   "c": 8.61,
+   "p": 460.12,
+   "c": 4.65,
    "k": "usd"
   }
  ],
@@ -404,66 +404,93 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap",
+    "t": "India Puts Revamped Stock Closing Auction Rules to the Test",
+    "tt": "Hindistan, Yenilenen Hisse Senedi Kapanış Müzayede Kurallarını Test Ediyor",
+    "s": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initial rollout in August triggered a backlash.",
+    "ss": "Hindistan'ın hisse senedi işlemlerinin son dakikalarındaki ani fiyat dalgalanmalarını engellemeyi amaçlayan yenilenen kuralları Pazartesi günü yürürlüğe girdi ve yatırımcıların Ağustos ayındaki ilk uygulamaya koymanın ardından değiştirilmiş kapanış müzayedesi sistemine olan güveni sınandı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+    "ts": 1796605200000,
+    "tags": []
+   },
+   {
+    "t": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+    "tt": "Buğday, Güçlü Arz Görünümüyle İki Haftanın En Düşük Seviyesine Düştü",
+    "s": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
+    "ss": "Buğday, Kanada ve Arjantin'de daha yüksek mahsul beklentisinin ABD ihracatının çekiciliğini zayıflatması nedeniyle yaklaşık iki haftanın en düşük seviyesine geriledi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
+    "ts": 1796615975000,
+    "tags": []
+   },
+   {
+    "t": "Stocks Slip as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
     "tt": "ABD Hisse Senedi Vadeli İşlemleri Yükseliyor, Bitcoin Dalgalanıyor: Piyasalar Sarılıyor",
-    "s": "US equity-index futures edged higher in early Asian trading, suggesting a steadier start for stocks after renewed concerns about the artificial intelligence trade triggered a selloff on Wall Street Friday. Bitcoin fluctuated over the weekend.",
+    "s": "Asian stocks slipped as traders struggled to regain confidence in the artificial intelligence trade amid a deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitcoin steadied following its recent plunge.",
     "ss": "ABD hisse senedi endeksi vadeli kontratları, Asya ticaretinde erken saatlerde yükseldi; bu, yapay zeka ticaretine ilişkin yenilenen endişelerin Cuma günü Wall Street'te satışları tetiklemesinin ardından hisse senetleri için daha istikrarlı bir başlangıca işaret ediyor. Bitcoin hafta sonu dalgalandı.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
     "ts": 1796595163000,
-    "tags": [
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
-   },
-   {
-    "t": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
-    "tt": "Tayland'da Elektrikli Araç Vergisindeki Artış, Fiyatlar Artmadan Satın Alma Hızını Teşvik Ediyor",
-    "s": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
-    "ss": "Tayland'da elektrikli araç satışları, gelecek yılın başında yürürlüğe girecek vergi değişiklikleri öncesinde tüketicilerin içten yanmalı motor modellerini yükseltme veya takas etme arayışına girmesiyle artış gösteriyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
-    "ts": 1796598468000,
     "tags": []
    },
    {
-    "t": "Latest Oil Market News and Analysis for Dec. 7",
-    "tt": "7 Aralık Petrol Piyasası Son Haberleri ve Analizleri",
-    "s": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
-    "ss": "Petrol fiyatları, Orta Doğu'da devam eden düşmanlığın arzı kesintiye uğratabilecek bir tırmanışa ilişkin endişeleri artırmasıyla iki günlük düşüşünün ardından sakinleşti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
-    "ts": 1796598182000,
+    "t": "ChinaAMC and iFAST CEOs on New Singapore-Listed ETFs",
+    "tt": "ChinaAMC ve iFAST CEO'ları Singapur'da Listelenen Yeni ETF'lerde",
+    "s": "Yimei Li, CEO of ChinaAMC, and Lim Chung Chun, Group CEO of iFAST Corporation, discuss their strategic partnership following the launch of two thematic ETFs on the Singapore Exchange. They speak exclusively to \"Bloomberg: The China Show.\" (Source: Bloomberg)",
+    "ss": "ChinaAMC CEO'su Yimei Li ve iFAST Corporation Grup CEO'su Lim Chung Chun, Singapur Borsasında iki tematik ETF'nin başlatılmasının ardından stratejik ortaklıklarını tartışıyorlar. Sadece \"Bloomberg: The China Show\" için konuşuyorlar. (Kaynak: Bloomberg)",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-07/chinaamc-and-ifast-ceos-on-new-singapore-listed-etfs-video",
+    "ts": 1796615563000,
     "tags": []
    },
    {
-    "t": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
-    "tt": "Hedge Fonları 2025'ten Bu Yana İlk Kez Avustralya'da Düşüşe Döndü",
-    "s": "Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.",
-    "ss": "Yapay zeka ticaretine ilişkin endişeler ve faiz indirimi beklentilerinin para birimindeki düşüşü derinleştirme tehdidi oluşturmasıyla hedge fonları Avustralya doları karşısında bir yıl içinde ilk kez düşüşe geçti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
-    "ts": 1796598149000,
-    "tags": [
-     "DXY ▼",
-     "Altın ▲",
-     "Gümüş ▲",
-     "BTC ▲",
-     "Altcoin ▲"
-    ]
-   },
-   {
-    "t": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+    "t": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
     "tt": "Asya'da Wall Street'in Yeni Ticaret Günü Pazartesi Sabahı Başlıyor",
-    "s": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
+    "s": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.",
     "ss": "ABD'nin önde gelen borsaları haftanın beş günü 23 saatlik ticarete geçiyor ve bölge genelindeki piyasaların tüm hızıyla devam ettiği Asya'da Pazartesi sabahı işleme açılıyor.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
     "ts": 1796598000000,
     "tags": []
    },
    {
-    "t": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
-    "tt": "Ralli Tersine Dönme Riskiyle Karşı Karşıyayken Offshore Yuan Yatırımcıları Riskten Korunmayı Artırıyor",
-    "s": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains.",
-    "ss": "Yurt dışındaki tüccarlar, ABD'nin faiz artırımına ilişkin artan beklentileri ve Çin'in para biriminin kazanımlarını yavaşlatma çabalarını yansıtarak, yuanın dolar karşısında daha fazla değer kaybetmesinden kendilerini korumak için giderek daha fazla harekete geçiyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
-    "ts": 1796598000000,
+    "t": "NYSE President on 23-Hour Trading Day",
+    "tt": "NYSE Başkanı 23 Saatlik İşlem Gününde",
+    "s": "Lynn Martin, President of NYSE Group, discusses Wall Street’s new overnight trading session as it launches Monday in Asia, giving investors in the region their first opportunity to trade US shares on major American exchanges during regular Asian business hours. She speaks with David Ingles and Yvonn",
+    "ss": "NYSE Group Başkanı Lynn Martin, Wall Street'in Pazartesi günü Asya'da başlayacak olan ve bölgedeki yatırımcılara ABD hisselerini büyük Amerikan borsalarında normal Asya mesai saatleri içerisinde ABD hisselerini alıp satma fırsatı veren yeni gecelik ticaret seansını tartışıyor. David Ingles ve Yvonn ile konuşuyor",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+    "ts": 1796615383000,
+    "tags": []
+   },
+   {
+    "t": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+    "tt": "Malezya, 2014'ten Beri Kayıp MH370 Uçuşunu Aramaya Devam Ediyor",
+    "s": "Malaysia has resumed its search for Malaysia Airlines Flight MH370, more than 12 years after the aircraft vanished in one of aviation’s biggest mysteries.",
+    "ss": "Malezya, havacılığın en büyük gizemlerinden birinde uçağın ortadan kaybolmasının üzerinden 12 yılı aşkın bir süre geçtikten sonra Malezya Havayolları'nın MH370 sefer sayılı uçuşunu aramaya yeniden başladı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+    "ts": 1796613656000,
+    "tags": []
+   },
+   {
+    "t": "Latest Oil Market News and Analysis for Dec. 7",
+    "tt": "7 Aralık Petrol Piyasası Son Haberleri ve Analizleri",
+    "s": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+    "ss": "Petrol fiyatları, Orta Doğu'da devam eden düşmanlığın arzı kesintiye uğratabilecek bir tırmanışa ilişkin endişeleri artırmasıyla iki günlük düşüşünün ardından sakinleşti.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+    "ts": 1796598182000,
+    "tags": []
+   },
+   {
+    "t": "Wall Street Starts 23-hour trading, 5 Days a Week",
+    "tt": "Wall Street Haftanın 5 Günü 23 Saat Ticarete Başlıyor",
+    "s": "Wall Street’s new overnight session gives investors in Asia more avenues to buy and sell US stocks during their working day. The expansion brings the weight of established exchanges to an overnight US market served until now by alternative trading systems, where Asian investors have become increasin",
+    "ss": "Wall Street'in yeni gecelik seansı, Asya'daki yatırımcılara çalışma günleri boyunca ABD hisse senetleri alıp satmaları için daha fazla alan sağlıyor. Genişleme, yerleşik borsaların ağırlığını, şu ana kadar alternatif ticaret sistemleri tarafından hizmet verilen ve Asyalı yatırımcıların arttığı bir gecede ABD pazarına getiriyor.",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-starts-23-hour-trading-5-days-a-week-video",
+    "ts": 1796612366000,
+    "tags": []
+   },
+   {
+    "t": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+    "tt": "Hindistan Hisse Senedi Piyasası Boğaları Faiz Artışından Sonra Üstünlüğünü Korudu",
+    "s": "Indian stock market took the RBI’s jumbo rate hike in its stride on Friday, choosing to focus on the sharper upgrade to its full-year growth forecast rather than the more modest increase in its inflation estimate. Here's what Bloomberg's Anthony Stephens is watching out for this week. (Source: Bloom",
+    "ss": "Hindistan borsası, Cuma günü RBI'nin devasa faiz artırımını hızlandırdı ve enflasyon tahminindeki daha mütevazı artış yerine tüm yıl büyüme tahminindeki daha keskin yükseltmeye odaklanmayı seçti. İşte Bloomberg'den Anthony Stephens'ın bu hafta dikkat ettiği şey. (Kaynak: Bloom",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
+    "ts": 1796612070000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
@@ -471,45 +498,18 @@
      "BTC ▼",
      "Altcoin ▼"
     ]
-   },
-   {
-    "t": "Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains",
-    "tt": "Warburg Pincus, AVID Teklifi Kaldığı İçin Ingenia Devralmasından Çekildi",
-    "s": "Ingenia Communities Group said Warburg Pincus decided not to progress its earlier takeover bid, leaving a A$2.3 billion ($1.5 billion) offer from AVID Property Group Holdings on the table.",
-    "ss": "Ingenia Communities Group, Warburg Pincus'un önceki satın alma teklifini ilerletmemeye karar verdiğini ve AVID Property Group Holdings'in 2,3 milyar A$'lık (1,5 milyar $) teklifini masada bıraktığını söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
-    "ts": 1796597168000,
-    "tags": []
-   },
-   {
-    "t": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
-    "tt": "Slovenyalılar En Zenginlerin Vergi Yükünü Hafifletme Planına Karşı Oy Verdi",
-    "s": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
-    "ss": "Slovenyalılar, daha varlıklı vatandaşların vergi ve sosyal katkılarda daha az ödeme yapmasına izin veren ve Başbakan Janez Jansa'nın ana gündemine darbe indiren bir planı reddetti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-    "ts": 1796585174000,
-    "tags": []
-   },
-   {
-    "t": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-    "tt": "Fed'in 2027'de İzleyeceği Yolu Tahmin Eden Tahvil Yatırımcıları Geniş Bir Netlik Oluşturuyor",
-    "s": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
-    "ss": "Tahvil yatırımcıları, 2023'ten bu yana yeni yıla girerken ABD faiz oranlarının yönü konusunda en fazla bölünmüş durumdalar; bu da Fed'in ekonomiyi rayından çıkarmadan enflasyonu düşürüp düşüremeyeceğine dair artan şüpheleri yansıtıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-    "ts": 1796586787000,
-    "tags": []
-   },
-   {
-    "t": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
-    "tt": "24 Saat Ticarete Hazırlık, Nvidia Skandalı CIA Direktörü",
-    "s": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian CEO Chris Power, Sen.",
-    "ss": "Piyasalar kapanınca haberler bitmiyor. Sunucular David Gura, Christina Ruffini ve Lisa Mateo, hafta sonunun en büyük manşetleri olan New York'tan CANLI yayına netlik, bağlam ve biraz mizah getiriyor. Katılımcılara ABD Deniz Kuvvetleri Sekreter Vekili Hung Cao, Northrop Grumman CEO'su Kathy Warden, Hadrian CEO'su Chris Power, Senatör katıldı.",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
-    "ts": 1796575425000,
-    "tags": []
    }
   ],
   "CNBC": [
+   {
+    "t": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "tt": "Çin'in Pekin'in 'ortak refahı' için 3 trilyon dolarlık veraset planlaması testi",
+    "s": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "ss": "Modern Çin'in ilk nesil girişimcileri bir iş geçiş sınavıyla karşı karşıya.",
+    "u": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "ts": 1796604774000,
+    "tags": []
+   },
    {
     "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
     "tt": "Trump az önce enerji projelerini hızlandırmak için bir yasa imzaladı. Tüketiciler ve işletmeler için ne anlama geliyor?",
@@ -590,18 +590,18 @@
     "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "ts": 1796173827000,
     "tags": []
-   },
-   {
-    "t": "Gen Z is more likely to bet on sports than invest, poll finds",
-    "tt": "Anket bulguları, Z kuşağının yatırım yapmaktan ziyade spora bahis oynama olasılığının daha yüksek olduğunu gösteriyor",
-    "s": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
-    "ss": "Dub tarafından yaptırılan bir Harris anketi, Z kuşağı katılımcılarının %44'ünün geçen yıl spor bahisleri oynadığını, yalnızca %29'unun yatırım yaptığını ortaya çıkardı.",
-    "u": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-    "ts": 1796144984000,
-    "tags": []
    }
   ],
   "MarketWatch": [
+   {
+    "t": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+    "tt": "Bernstein'ın hafıza çipi avantajının tersine dönebileceği konusunda uyarmasıyla Micron'un hisseleri düşmeye hazırlanıyor",
+    "s": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+    "ss": "Micron'un geleneksel dinamik rastgele erişim belleğine nispeten yüksek oranda maruz kalması onun lehine çalıştı. Ancak bir analiste göre bu durum yakında bir dezavantaj haline gelebilir.",
+    "u": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+    "ts": 1796611020000,
+    "tags": []
+   },
    {
     "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
     "tt": "Warren Buffett servetinizi artıracak 3 'sihirli fasulye' buldu. Onları çok değerli buluyorum.",
@@ -682,18 +682,81 @@
     "u": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
     "ts": 1796578320000,
     "tags": []
-   },
-   {
-    "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "tt": "'Dehşete düştüm': Adına sadece 500 dolar olan 66 yaşındaki hemşireye neden insanlar bu kadar kötü davrandı?",
-    "s": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "ss": "\"Kişisel ayrıntılarının azlığı yargılamayı imkansız kılıyor.\"",
-    "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "ts": 1796575500000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
+   {
+    "t": "US Stocks Now Trade 23 Hours A Day: Everything You Need To Know About The Stock Market's New Night Shift",
+    "tt": "ABD Hisse Senetleri Artık Günün 23 Saatinde İşlem Görüyor: Borsanın Yeni Gece Vardiyası Hakkında Bilmeniz Gereken Her Şey",
+    "s": "US Stocks Now Trade 23 Hours A Day: Everything You Need To Know About The Stock Market's New Night Shift At 9pm ET on Sunday, the US stock market stopped closing. Well, almost. Starting tonight, five exchanges (Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X) will trade US stocks and ETFs 23 hours a day,",
+    "ss": "ABD Hisse Senetleri Artık Günün 23 Saatinde İşlem Görüyor: Hisse Senedi Piyasasının Yeni Gece Vardiyası Hakkında Bilmeniz Gereken Her Şey Pazar günü saat 21:00 ET'de ABD borsası kapanışı durdurdu. Neredeyse. Bu geceden itibaren beş borsa (Nasdaq, NYSE Arca, Cboe EDGX, MEMX ve 24X) ABD hisse senetleri ve ETF'lerinde günün 23 saati işlem yapacak.",
+    "u": "https://www.zerohedge.com/markets/us-stocks-now-trade-23-hours-day-everything-you-need-know-about-stock-markets-new-night",
+    "ts": 1796616919000,
+    "tags": []
+   },
+   {
+    "t": "No More Compromising At The Supreme Court!",
+    "tt": "Artık Yargıtay'da taviz yok!",
+    "s": "No More Compromising At The Supreme Court! Via Gun Owners of America , This past Wednesday, December 2, the U.S. Supreme Court heard oral argument in Khaya v. Cook County , the most consequential Second Amendment case in years. The question presented is whether Cook County, Illinois, and the State o",
+    "ss": "Artık Yargıtay'da taviz yok! Amerika Silah Sahipleri aracılığıyla, Geçtiğimiz 2 Aralık Çarşamba günü, ABD Yüksek Mahkemesi, yıllardır görülen en önemli İkinci Değişiklik davası olan Khaya - Cook İlçesi davasındaki sözlü tartışmayı dinledi. Sunulan soru Cook County, Illinois ve Eyalet'in",
+    "u": "https://www.zerohedge.com/political/no-more-compromising-supreme-court",
+    "ts": 1796616000000,
+    "tags": []
+   },
+   {
+    "t": "\"You Have 24 Hours\": Tech Founder Gives ABC An Ultimatum Over Murdered Brooklyn Chef",
+    "tt": "\"24 Saatiniz Var\": Teknoloji Kurucusu ABC'ye Öldürülen Brooklyn Şefi Konusunda Ültimatom Verdi",
+    "s": "\"You Have 24 Hours\": Tech Founder Gives ABC An Ultimatum Over Murdered Brooklyn Chef Update (1730ET): &nbsp; Tech founder Xiaoyin Qu gave ABC News 24 hours to delete a post saying the Chinese immigrant chef beaten on a Brooklyn subway platform \"succumbed to his injuries,\" and to apologize , or she w",
+    "ss": "\"24 Saatiniz Var\": Teknoloji Kurucusu, ABC'ye Öldürülen Brooklyn Şefi Konusunda Ültimatom Verdi Güncelleme (1730ET):   Teknoloji kurucusu Xiaoyin Qu, Çinli göçmen şefin Brooklyn metro platformunda dövüldüğünü söyleyen bir gönderiyi silmesi ve özür dilemesi için ABC News'e 24 saat verdi.",
+    "u": "https://www.zerohedge.com/political/10000-march-asian-lives-matter-after-12yo-thug-curb-stomps-brooklyn-chef-death-sparking",
+    "ts": 1796616000000,
+    "tags": []
+   },
+   {
+    "t": "Blue States Are Telling Big Tech To Get Lost. Red States Should Grab The $10 Trillion",
+    "tt": "Mavi Eyaletler Büyük Teknolojiye Kaybolmasını Söylüyor. Kızıl Devletler 10 Trilyon Doları Almalı",
+    "s": "Blue States Are Telling Big Tech To Get Lost. Red States Should Grab The $10 Trillion Authored by Stephen Moore via The Epoch Times , Last month Google announced it was opening a $15 billion data center \"campus\" in Malaysia. That seemed to be bad news for America's tech dominance. One reason for the",
+    "ss": "Mavi Eyaletler Büyük Teknolojiye Kaybolmasını Söylüyor. Kızıl Devletler 10 Trilyon Doları Yakalamalı Stephen Moore tarafından The Epoch Times aracılığıyla yazılmıştır, Geçtiğimiz ay Google, Malezya'da 15 milyar dolarlık bir veri merkezi \"kampüsü\" açacağını duyurdu. Bu Amerika'nın teknoloji hakimiyeti için kötü bir haber gibi görünüyordu. Bunun bir nedeni",
+    "u": "https://www.zerohedge.com/political/blue-states-are-telling-big-tech-get-lost-red-states-should-grab-10-trillion",
+    "ts": 1796612400000,
+    "tags": []
+   },
+   {
+    "t": "\"We Are On The Eve Of The Singularity\": Watch As Altman Talks Data Center Crunch, Nanobots, And The Shocking Encryption Panic",
+    "tt": "\"Tekilliğin Arifesindeyiz\": Altman'ın Veri Merkezi Çöküşü, Nanobotlar ve Şok Şifreleme Paniğini Anlatmasını İzleyin",
+    "s": "\"We Are On The Eve Of The Singularity\": Watch As Altman Talks Data Center Crunch, Nanobots, And The Shocking Encryption Panic OpenAI CEO Sam Altman says the squeeze on data center capacity is going to ease, because \"the world has built a lot\" and things continue to become hyper-efficient. He made th",
+    "ss": "\"Tekilliğin Arifesindeyiz\": Altman'ın Veri Merkezi Çöküşü, Nanobotlar ve Şok edici Şifreleme Paniği Hakkında Konuşmasını İzleyin OpenAI CEO'su Sam Altman, \"dünya çok şey inşa ettiği\" ve işlerin hiper-verimli olmaya devam ettiği için veri merkezi kapasitesi üzerindeki baskının hafifleyeceğini söylüyor. O bunu yaptı",
+    "u": "https://www.zerohedge.com/markets/we-are-eve-singularity-watch-altman-talks-data-center-crunch-nanobots-and-shocking",
+    "ts": 1796608800000,
+    "tags": []
+   },
+   {
+    "t": "Could America's Demographic Winter Turn Aging Boomers Into Next Big Demand-Driver For Robotaxis",
+    "tt": "Amerika'nın Demografik Kışı, Yaşlanan Boomers'ı Robotaxis İçin Bir Sonraki Büyük Talep Etkenine Dönüştürebilir mi?",
+    "s": "Could America's Demographic Winter Turn Aging Boomers Into Next Big Demand-Driver For Robotaxis Age alone does not determine when someone becomes \"too old\" to drive. Vision, health, and cognitive ability matter a whole lot more than the birth date on a driver's license. Still, anyone who has watched",
+    "ss": "Amerika'nın Demografik Kışı, Yaşlanan Boomers'ı Robotaxis İçin Bir Sonraki Büyük Talep Etkenine Dönüştürebilir mi? Yaş, tek başına birinin araba kullanamayacak kadar \"yaşlı\" olacağını belirlemez. Vizyon, sağlık ve bilişsel yetenek, ehliyetteki doğum tarihinden çok daha önemlidir. Yine de izleyen herkes",
+    "u": "https://www.zerohedge.com/technology/americas-demographic-winter-could-turn-aging-boomers-next-big-demand-driver-robotaxis",
+    "ts": 1796607000000,
+    "tags": []
+   },
+   {
+    "t": "\"We're Going After Those Businesses, Too\": Feds Turn CDL Crackdown On The Trucking Companies",
+    "tt": "\"Biz de Bu İşletmelerin Peşinden Gidiyoruz\": Federaller Kamyon Taşımacılığı Şirketlerine CDL Baskısını Yönlendiriyor",
+    "s": "\"We're Going After Those Businesses, Too\": Feds Turn CDL Crackdown On The Trucking Companies Federal regulators are investigating trucking companies that put unqualified and illegally licensed drivers behind the wheel , FMCSA Administrator Derek Barrs and Homeland Security Secretary Markwayne Mullin",
+    "ss": "\"Biz de Bu İşletmelerin Peşinden Gidiyoruz\": Federaller, Kamyon Taşımacılığı Şirketlerine CDL Baskısını Yönlendiriyor Federal düzenleyiciler, vasıfsız ve yasadışı lisanslı sürücüleri direksiyon başına geçiren kamyon taşımacılığı şirketlerini, FMCSA Yöneticisi Derek Barrs ve İç Güvenlik Bakanı Markwayne Mullin'i araştırıyor",
+    "u": "https://www.zerohedge.com/political/were-going-after-those-businesses-too-feds-turn-cdl-crackdown-trucking-companies",
+    "ts": 1796605200000,
+    "tags": []
+   },
+   {
+    "t": "Bibi's Final Gambit: Outgoing Israeli PM Posts Nick Fuentes Video Just Before Eisenkot Announces New Govt",
+    "tt": "Bibi'nin Son Gambiti: Giden İsrail Başbakanı, Eisenkot'un Yeni Hükümeti Duyurmasından Hemen Önce Nick Fuentes'in Videosunu Yayınladı",
+    "s": "Bibi's Final Gambit: Outgoing Israeli PM Posts Nick Fuentes Video Just Before Eisenkot Announces New Govt Is long-running Israeli Prime Minister Benjamin Netanyahu finally gone? It looks that way... Israeli media reports Sunday, \"Yashar chairman Gadi Eisenkot informs President Isaac Herzog that he h",
+    "ss": "Bibi'nin Son Gambiti: Giden İsrail Başbakanı, Eisenkot Yeni Hükümeti Açıklamadan Hemen Önce Nick Fuentes'in Videosunu Yayınladı Uzun süredir görevde olan İsrail Başbakanı Benjamin Netanyahu sonunda gitti mi? Öyle görünüyor... İsrail medyası Pazar günü şöyle bildiriyor: \"Yaşar başkanı Gadi Eisenkot, Başkan Isaac Herzog'a şunları söyledi:",
+    "u": "https://www.zerohedge.com/geopolitical/bibis-final-gambit-outgoing-israeli-pm-posts-nick-fuentes-video-just-eisenkot",
+    "ts": 1796601600000,
+    "tags": []
+   },
    {
     "t": "Rogan Guest: 16,000 MKUltra Files Were Hidden As Financial Records, And The CIA's Psychic Spies \"Appeared To Work\"",
     "tt": "Rogan Guest: 16.000 MKUltra Dosyası Mali Kayıt Olarak Gizlendi ve CIA'nın Psişik Casusları \"Çalışıyor Göründü\"",
@@ -710,78 +773,6 @@
     "ss": "Yapay Zeka Çağındaki En Kıt Şey: Byron King'in Günlük Hesaplama Aracılığıyla Yazdığı İşi Yaptığınızın Kanıtı Ağustos 1945'te Kodak mühendislerinin kafası karışmıştı. Fabrikadan yeni çıkan film ruloları sisli çıktı. İşçiler kimyalarını kontrol ettiler ve hiçbir şey değişmedi. Sorun bir anda ortaya çıktı",
     "u": "https://www.zerohedge.com/ai/scarcest-thing-age-ai-proof-you-did-work",
     "ts": 1796598000000,
-    "tags": []
-   },
-   {
-    "t": "Amid Encryption Panic, Trump's NSA Mulls Lockdown For AI Labs' Code-Breaking; Wants First Look At Major Developments",
-    "tt": "Şifreleme Paniğinin Ortasında, Trump'ın NSA'sı Yapay Zeka Laboratuvarlarının Kod Kırılması İçin Kilitlemeyi Düşünüyor; Önemli Gelişmelere İlk Bakış İstiyor",
-    "s": "Amid Encryption Panic, Trump's NSA Mulls Lockdown For AI Labs' Code-Breaking; Wants First Look At Major Developments Update (3:02 p.m. ET): The NSA is weighing security clearances for AI-industry researchers doing sensitive code-breaking work, and a first look for the spy agency at any major finding",
-    "ss": "Şifreleme Paniğinin Ortasında, Trump'ın NSA'sı Yapay Zeka Laboratuvarlarının Kod Kırılması İçin Kilitlemeyi Düşünüyor; Büyük Gelişmeler Güncellemesine İlk Bakış İstiyor (15:02 ET): NSA, hassas kod kırma çalışmaları yapan yapay zeka endüstrisi araştırmacılarının güvenlik izinlerini tartıyor ve herhangi bir önemli bulguda casus teşkilata ilk bakışı yapıyor",
-    "u": "https://www.zerohedge.com/markets/its-about-keeping-it-you-massie-warns-ai-will-expose-nsas-secret-encryption-backdoors-labs",
-    "ts": 1796595646000,
-    "tags": []
-   },
-   {
-    "t": "The Tail-Risk Wagging The Dog",
-    "tt": "Köpeği Sallayan Kuyruk Riski",
-    "s": "The Tail-Risk Wagging The Dog Submitted by Peter Tchir, Academy Securities While NVDA Killed The Crypto Czar would have been a catchier title, it doesn’t quite fit how we’re looking at markets. But damn, the song is good and the title does pop out. Last weekend in the Twix Degrees of Computation , w",
-    "ss": "The Tail-Risk Wagging The Dog (Köpeği Sallayan Kuyruk Riski) Peter Tchir, Academy Securities While NVDA Killed The Crypto Czar (NVDA Kripto Çarını Öldürürken) daha akılda kalıcı bir başlık olurdu, piyasalara bakış açımıza pek uymuyor. Ama kahretsin, şarkı güzel ve başlık ortaya çıkıyor. Twix Hesaplama Derecelerinde geçen hafta sonu, w",
-    "u": "https://www.zerohedge.com/markets/tail-risk-wagging-dog",
-    "ts": 1796594400000,
-    "tags": []
-   },
-   {
-    "t": "Trump Signed The Permitting Law, So Now Who Pays For Data Center Power?",
-    "tt": "Trump İzin Yasasını İmzaladı, Peki Şimdi Veri Merkezi Gücünün Parasını Kim Ödüyor?",
-    "s": "Trump Signed The Permitting Law, So Now Who Pays For Data Center Power? Authored by David Manney via PJ Media , A utility can build a substation for a data center and spend years paying for it. The company that asked for the power can leave before the utility has recovered its costs. Then comes the ",
-    "ss": "Trump İzin Yasasını İmzaladı, Peki Şimdi Veri Merkezi Gücünün Parasını Kim Ödüyor? David Manney tarafından PJ Media tarafından yazılmıştır. Bir hizmet sağlayıcı, bir veri merkezi için bir trafo merkezi inşa edebilir ve bunun için yıllar harcayabilir. Elektrik talebinde bulunan şirket, kamu hizmeti masrafları karşılanmadan ayrılabilecek. Sonra gelir",
-    "u": "https://www.zerohedge.com/political/trump-signed-permitting-law-so-now-who-pays-data-center-power",
-    "ts": 1796590800000,
-    "tags": []
-   },
-   {
-    "t": "\"You Have 24 Hours\": Tech Founder Gives ABC An Ultimatum Over Murdered Brooklyn Chef",
-    "tt": "\"24 Saatiniz Var\": Teknoloji Kurucusu ABC'ye Öldürülen Brooklyn Şefi Konusunda Ültimatom Verdi",
-    "s": "\"You Have 24 Hours\": Tech Founder Gives ABC An Ultimatum Over Murdered Brooklyn Chef Update (1730ET): &nbsp; Tech founder Xiaoyin Qu gave ABC News 24 hours to delete a post saying the Chinese immigrant chef beaten on a Brooklyn subway platform \"succumbed to his injuries,\" and to apologize , or she w",
-    "ss": "\"24 Saatiniz Var\": Teknoloji Kurucusu, ABC'ye Öldürülen Brooklyn Şefi Konusunda Ültimatom Verdi Güncelleme (1730ET):   Teknoloji kurucusu Xiaoyin Qu, Çinli göçmen şefin Brooklyn metro platformunda dövüldüğünü söyleyen bir gönderiyi silmesi ve özür dilemesi için ABC News'e 24 saat verdi.",
-    "u": "https://www.zerohedge.com/political/10000-march-asian-lives-matter-after-12yo-thug-curb-stomps-brooklyn-chef-death-sparking",
-    "ts": 1796587200000,
-    "tags": []
-   },
-   {
-    "t": "Amazon Could Scrap New NYC Warehouses Over Mamdani-Backed Delivery Bill",
-    "tt": "Amazon, Mamdani Destekli Teslimat Faturası Nedeniyle Yeni NYC Depolarını Hurdaya Çıkarabilir",
-    "s": "Amazon Could Scrap New NYC Warehouses Over Mamdani-Backed Delivery Bill Authored by AG News Staff via American Greatness , Amazon may walk away from two new last-mile distribution warehouses it had planned for Queens and the Bronx if the Delivery Protection Act championed by Mayor Zohran Mamdani pas",
-    "ss": "Amazon, Mamdani Destekli Teslimat Yasa Tasarısı Üzerinden Yeni NYC Depolarını Hurdaya Çıkarabilir AG Haber Personeli tarafından American Greatness aracılığıyla yazılmıştır. Belediye Başkanı Zohran Mamdani tarafından desteklenen Teslimat Koruma Yasası'nın desteklenmesi durumunda Amazon, Queens ve Bronx için planladığı iki yeni son mil dağıtım deposundan uzaklaşabilir.",
-    "u": "https://www.zerohedge.com/political/amazon-could-scrap-new-nyc-warehouses-over-mamdani-backed-delivery-bill",
-    "ts": 1796585400000,
-    "tags": []
-   },
-   {
-    "t": "Walls Shaking At Night: New Jersey Residents Sue Microsoft After AI Data Center Runs 62 Gas Generators Around The Clock",
-    "tt": "Geceleri Duvarlar Sallanıyor: New Jersey Sakinleri, Yapay Zeka Veri Merkezinin 62 Gaz Jeneratörünü 24 Saat Çalıştırmasının Ardından Microsoft'a Dava Açtı",
-    "s": "Walls Shaking At Night: New Jersey Residents Sue Microsoft After AI Data Center Runs 62 Gas Generators Around The Clock For over a year we have been banging the table that the only way to keep the AI buildout from blowing up everyone's electric bill is to make hyperscalers bring their own power. Bac",
-    "ss": "Geceleri Duvarlar Sallanıyor: New Jersey Sakinleri, Yapay Zeka Veri Merkezi 62 ​​Gaz Jeneratörünü 24 Saat Çalıştırdıktan Sonra Microsoft'a Dava Açtı Bir yılı aşkın bir süredir, yapay zeka yapısının herkesin elektrik faturasını şişirmesini önlemenin tek yolunun hiper ölçekleyicilerin kendi gücünü getirmesini sağlamak olduğunu masaya vuruyoruz. Bak",
-    "u": "https://www.zerohedge.com/markets/walls-shaking-night-new-jersey-residents-sue-microsoft-after-ai-data-center-runs-62-gas",
-    "ts": 1796583600000,
-    "tags": []
-   },
-   {
-    "t": "The Ruling Class Has Become A Punchline, And That's A Warning Sign",
-    "tt": "Egemen Sınıf Önemli Bir Nokta Haline Geldi ve Bu Bir Uyarı İşareti",
-    "s": "The Ruling Class Has Become A Punchline, And That's A Warning Sign Authored by Chris MacIntosh via International Man , Before a population revolts, it laughs at its rulers. Fear curdles into contempt, and contempt shows up as jokes and caricatures long before it shows up at the ballot box or in the ",
-    "ss": "Egemen Sınıf Önemli Bir Nokta Haline Geldi Ve Bu Bir Uyarı İşaretidir Chris MacIntosh tarafından International Man aracılığıyla yazılmıştır. Bir nüfus isyan etmeden önce, yöneticilerine güler. Korku, küçümsemeye dönüşüyor ve küçümseme, sandıkta veya sandıkta ortaya çıkmadan çok önce şakalar ve karikatürler olarak ortaya çıkıyor.",
-    "u": "https://www.zerohedge.com/political/ruling-class-has-become-punchline-and-thats-warning-sign",
-    "ts": 1796581800000,
-    "tags": []
-   },
-   {
-    "t": "Six Israelis Including Soldier Detained In Latest Iranian Espionage Case",
-    "tt": "İran'daki Son Casusluk Davasında Asker Dahil Altı İsrailli Gözaltına Alındı",
-    "s": "Six Israelis Including Soldier Detained In Latest Iranian Espionage Case Via The Cradle Six Israelis including a soldier in the military have been arrested for carrying out espionage on behalf of Iranian intelligence in exchange for cryptocurrency , the Israeli police and Shin Bet security service a",
-    "ss": "Beşik Üzerinden Son İran Casusluk Davasında Asker Dahil Altı İsrailli Gözaltına Alındı ​​Ordudan bir askerin de aralarında bulunduğu altı İsrailli, kripto para birimi, İsrail polisi ve Shin Bet güvenlik servisi karşılığında İran istihbaratı adına casusluk yapmaktan tutuklandı.",
-    "u": "https://www.zerohedge.com/geopolitical/six-israelis-including-soldier-detained-latest-iranian-espionage-case",
-    "ts": 1796578800000,
     "tags": []
    }
   ],
