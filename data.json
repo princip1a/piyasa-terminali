@@ -1,120 +1,120 @@
 {
- "generated": "2026-12-10T05:27:32.252276+00:00",
+ "generated": "2026-12-10T21:17:14.238292+00:00",
  "prices": [
   {
    "n": "S&P 500",
-   "p": 7258.07,
-   "c": 0.01,
-   "d": 0.99,
+   "p": 7046.57,
+   "c": -2.91,
+   "d": -211.5,
    "k": "idx"
   },
   {
    "n": "Nasdaq",
-   "p": 24063.383,
-   "c": 0.16,
-   "d": 37.274,
+   "p": 23334.34,
+   "c": -3.03,
+   "d": -729.041,
    "k": "idx"
   },
   {
    "n": "Dow",
-   "p": 50735.17,
-   "c": -0.01,
-   "d": -3.631,
+   "p": 49148.59,
+   "c": -3.13,
+   "d": -1586.582,
    "k": "idx"
   },
   {
    "n": "VIX",
-   "p": 20.73,
-   "c": -5.04,
-   "d": -1.1,
+   "p": 26.35,
+   "c": 27.11,
+   "d": 5.62,
    "k": "idx"
   },
   {
    "n": "Altın",
-   "p": 3822.6,
-   "c": 0.55,
-   "d": 20.8,
+   "p": 3716.9,
+   "c": -2.23,
+   "d": -84.9,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 46.02,
-   "c": 1.22,
-   "d": 0.553,
+   "p": 43.695,
+   "c": -3.9,
+   "d": -1.772,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 82.06,
-   "c": 0.06,
-   "d": 0.05,
+   "p": 81.41,
+   "c": -0.73,
+   "d": -0.6,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 87.86,
-   "c": -2.05,
-   "d": -1.84,
+   "p": 89.65,
+   "c": -0.06,
+   "d": -0.05,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 104.61,
-   "c": -0.04,
-   "d": -0.04,
+   "p": 105.752,
+   "c": 1.05,
+   "d": 1.102,
    "k": "idx"
   },
   {
    "n": "ABD 10Y",
-   "p": 4.937,
-   "c": -1.34,
-   "d": -0.067,
+   "p": 4.929,
+   "c": -0.16,
+   "d": -0.008,
    "k": "yield"
   },
   {
    "n": "USD/TRY",
-   "p": 51.0794,
-   "c": 0.03,
-   "d": 0.015,
+   "p": 51.0917,
+   "c": 0.05,
+   "d": 0.027,
    "k": "idx"
   },
   {
    "n": "BIST 100",
-   "p": 10812.17,
-   "c": 1.38,
-   "d": 146.87,
+   "p": 10839.46,
+   "c": 1.63,
+   "d": 174.16,
    "k": "idx"
   }
  ],
  "crypto": [
   {
    "n": "BTC",
-   "p": 48783,
-   "c": 2.48,
+   "p": 47392,
+   "c": -5.71,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1480.23,
-   "c": 4.15,
+   "p": 1462.71,
+   "c": -3.18,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 60.85,
-   "c": 2.21,
+   "p": 58.81,
+   "c": -5.15,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.815903,
-   "c": 3.68,
+   "p": 0.788268,
+   "c": -3.2,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 449.9,
-   "c": 0.91,
+   "p": 443.05,
+   "c": -2.98,
    "k": "usd"
   }
  ],
@@ -366,8 +366,8 @@
    "forecast": "-264.7B",
    "previous": "-404.1B",
    "actual": "",
-   "ts": 1796929200000,
-   "tr": "Per 10.12 22:00",
+   "ts": 1796929080000,
+   "tr": "Per 10.12 21:58",
    "reading": null
   },
   {
@@ -414,12 +414,30 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-    "tt": "Müdahale endişeleri artarken BOJ, Yen'in zayıflığını artırma riskiyle karşı karşıya",
-    "s": "The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency intervention.",
-    "ss": "Japonya Merkez Bankası'nın önümüzdeki hafta şahin bir görünüm sunamaması halinde yen, dolar karşısında daha da zayıflama riskiyle karşı karşıya kalacak ve bu da dövize yeniden müdahale ihtimalini artıracak.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
-    "ts": 1796867626000,
+    "t": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
+    "tt": "Nasdaq 100 Endeksi, TÜFE Çevresindeki Endişeyle Düştü ve Fed Yolu Geriye Döndü",
+    "s": "US stocks retreated Thursday as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
+    "ss": "ABD borsaları Perşembe günü yapay zekâya ilişkin endişelerin yeniden ortaya çıkması ve enflasyon raporunun Federal Rezerv'in faiz oranlarını artırmaya devam edeceği beklentilerini güçlendirmesiyle geriledi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+    "ts": 1796890017000,
+    "tags": []
+   },
+   {
+    "t": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
+    "tt": "Nvidia, Huang Bounce'u Silmek İçin Yakın Kuruşlarını Paylaşıyor",
+    "s": "Nvidia Corp. shares came inches from wiping out the $952 billion rally that followed the chipmaker’s shocking decision to reinstate Jensen Huang as chief executive officer a few weeks ago.",
+    "ss": "Nvidia Corp. hisseleri, çip üreticisinin birkaç hafta önce Jensen Huang'ı yeniden icra kurulu başkanı olarak görevlendirme yönündeki şok edici kararının ardından gelen 952 milyar dolarlık ralliyi silmenin üzerinden birkaç adım attı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+    "ts": 1796928463000,
+    "tags": []
+   },
+   {
+    "t": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
+    "tt": "Hazine Tahvilleri, Fed Görünümünün Hisse Senetlerine Vuruşuyla TÜFE Sonrası Kayıpları Sildi",
+    "s": "Treasuries rose as stock-market declines underscored the risk to the US economy of Federal Reserve interest-rate hikes aimed at quelling inflation.",
+    "ss": "Hisse senedi piyasalarındaki düşüşlerin, Fed'in enflasyonu bastırma amaçlı faiz artırımına yönelik ABD ekonomisine yönelik riskleri vurgulaması üzerine hazine tahvilleri yükseldi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes",
+    "ts": 1796910298000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
@@ -429,66 +447,65 @@
     ]
    },
    {
-    "t": "India Stock Fund Inflows Sink to Multi-Year Low in November",
-    "tt": "Hindistan Hisse Senedi Fonu Girişleri Kasım'da Çok Yılın En Düşük Seviyesine Düştü",
-    "s": "Indian investors sharply curtailed investments in equity mutual funds in November, driving net inflows to their lowest since July 2023 as a stock-market rally spurred profit-taking.",
-    "ss": "Hintli yatırımcılar Kasım ayında hisse senedi yatırım fonlarına yapılan yatırımları keskin bir şekilde kıstı ve borsadaki yükselişin kar alımlarını teşvik etmesiyle net girişler Temmuz 2023'ten bu yana en düşük seviyesine geriledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/india-stock-fund-inflows-sink-to-multi-year-low-in-november",
-    "ts": 1796879475000,
-    "tags": []
+    "t": "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
+    "tt": "Fed'in Artışları Yaklaşırken ABD'nin Büyük Banka Hisseleri Ayı Piyasasına Düştü",
+    "s": "Shares of large US lenders entered a bear market after inflation data reinforced expectations for more Federal Reserve interest-rate hikes and tighter financial conditions.",
+    "ss": "Enflasyon verilerinin Fed'in daha fazla faiz artırımına ve daha sıkı finansal koşullara ilişkin beklentileri güçlendirmesinin ardından ABD'li büyük borç verenlerin hisseleri ayı piyasasına girdi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
+    "ts": 1796917143000,
+    "tags": [
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
    },
    {
-    "t": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+    "t": "Stocks Hit by AI Funding Fears on Fed-Hike Wagers: Markets Wrap",
     "tt": "Yatırımcılar Fed'in Zamını Ağırlaştırırken ve Tahviller Kazanırken Hisse Senetleri Dalgalanıyor: Piyasalar İyileşiyor",
-    "s": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes would undermine economic growth. Bonds rose.",
+    "s": "Wall Street was rattled by a rout in technology stocks as worries about financing the artificial-intelligence buildout emerged with the Federal Reserve expected to keep boosting borrowing costs.",
     "ss": "Hisse senetleri, tüccarların Fed'in faiz oranı görünümünün sonuçlarını tartışırken, enflasyonu kontrol altına alma ihtimalini daha fazla faiz artırımının ekonomik büyümeyi zayıflatacağı riskine karşı tartarken dalgalandı. Tahviller yükseldi.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
     "ts": 1796857536000,
     "tags": []
    },
    {
+    "t": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
+    "tt": "Dolar, Fed Oran Bahisleri ve Haven Talebinde 2026'nın En Büyük Atılımını Yayınladı",
+    "s": "The dollar posted its biggest one-day jump since May 2025 as investors bet the currency stands to benefit from a mix of haven demand and higher US interest rates.",
+    "ss": "Dolar, yatırımcıların, güvenli liman talebi ve ABD'deki yüksek faiz oranlarının bir karışımından yararlanacağına dair para biriminin ayakta durduğuna dair iddiaları ile Mayıs 2025'ten bu yana en büyük bir günlük yükselişini gerçekleştirdi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+    "ts": 1796917001000,
+    "tags": [
+     "DXY ▲"
+    ]
+   },
+   {
+    "t": "Markets Rattled By Fed, CPI; Credit Fears Worsen",
+    "tt": "Piyasalar Fed ve TÜFE'den Sarsıldı; Kredi Korkuları Kötüleşiyor",
+    "s": "\"Bloomberg Real Yield\" highlights the market-moving news you need to know. Today's guests: JPMorgan Asset Management Head of Market Strategy, Alternative Fixed Income Oksana Aronov, RBC Global Asset Management head of Bluebay US Fixed Income Andrzej Skiba, and DoubleLine Capital Director of Corporat",
+    "ss": "\"Bloomberg Gerçek Getirisi\" bilmeniz gereken piyasayı harekete geçiren haberleri öne çıkarıyor. Bugünün konukları: JPMorgan Varlık Yönetimi Piyasa Stratejisi Başkanı, Alternatif Sabit Gelir Oksana Aronov, Bluebay ABD Sabit Gelirli RBC Küresel Varlık Yönetimi başkanı Andrzej Skiba ve DoubleLine Capital Corporat Direktörü",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-10/real-yield-12-10-2026-video",
+    "ts": 1796935539000,
+    "tags": []
+   },
+   {
     "t": "Latest Oil Market News and Analysis for Dec. 10",
     "tt": "10 Aralık Ayı Son Petrol Piyasası Haberleri ve Analizleri",
-    "s": "Oil steadied after declining Wednesday as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+    "s": "Oil fluctuated in thin trading as a robust supply outlook and a stronger dollar tempered investor concerns that escalating attacks in the Middle East would disrupt flows further.",
     "ss": "Petrol fiyatları, güçlü arz görünümünün Orta Doğu'da tankerlere yönelik artan saldırılara ağır basması nedeniyle Çarşamba günkü düşüşünün ardından sakinleşti.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
     "ts": 1796857338000,
     "tags": []
    },
    {
-    "t": "Wheat Jumps Most in a Week on Dip-Buying Ahead of USDA Report",
-    "tt": "Buğday, USDA Raporu Öncesinde Dip Alımlarında Bir Haftanın En Fazla Yükselişini Gerçekleştirdi",
-    "s": "Wheat futures rebounded as traders snapped up bargains after prices hit a nine-month low ahead of the release of the US Department of Agriculture’s global supply and demand report.",
-    "ss": "Buğday vadeli işlemleri, ABD Tarım Bakanlığı'nın küresel arz ve talep raporu öncesinde fiyatların dokuz ayın en düşük seviyesini görmesinin ardından tüccarların pazarlıkları bırakmasıyla toparlandı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
-    "ts": 1796878365000,
-    "tags": []
-   },
-   {
-    "t": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
-    "tt": "Çin Çipte Kendi Kendine Yeterliliği Hedefliyor: Goldman'ın Si Fu'su",
-    "s": "Goldman Sachs Senior China Equity Strategist Si Fu says persistent US-China friction is accelerating China’s push for technological self-sufficiency, creating opportunities in domestic semiconductor stocks. (Source: Bloomberg)",
-    "ss": "Goldman Sachs Kıdemli Çin Hisse Stratejisti Si Fu, ABD-Çin arasındaki sürekli sürtüşmenin Çin'in teknolojik olarak kendi kendine yeterlilik çabasını hızlandırdığını ve yerli yarı iletken stoklarında fırsatlar yarattığını söyledi. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
-    "ts": 1796878001000,
-    "tags": []
-   },
-   {
-    "t": "Longer Tokyo Trading May Thin Liquidity, Strategists Say",
-    "tt": "Stratejistler, Tokyo'da Daha Uzun Ticaretin Likiditeyi Azaltabileceğini Söyledi",
-    "s": "Japanese stocks will likely face thinner liquidity and increased volatility should the Tokyo Stock Exchange extend its trading hours, strategists warn, ahead of the bourse’s reported plans to establish a working group next year to discuss the potential lengthening.",
-    "ss": "Stratejistler, borsanın potansiyel uzatmayı tartışmak üzere gelecek yıl bir çalışma grubu kurma planlarının öncesinde, Tokyo Menkul Kıymetler Borsası'nın işlem saatlerini uzatması durumunda Japon hisse senetlerinin muhtemelen daha zayıf likidite ve artan volatiliteyle karşılaşacağı konusunda uyarıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/extended-tokyo-stock-trading-may-thin-liquidity-strategists-say",
-    "ts": 1796865664000,
-    "tags": []
-   },
-   {
-    "t": "Hong Kong Follows Fed Rate Hike, Testing Property Rebound",
-    "tt": "Hong Kong, Fed'in Faiz Artışını Takip Ediyor ve Mülkiyetteki Artışı Test Ediyor",
-    "s": "The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.",
-    "ss": "Hong Kong Para Otoritesi, ABD Merkez Bankası'nın faiz oranlarını üç ay içinde ikinci kez artırmasını takip etti; bu hamle, bankalar ve emlak piyasasının toparlanması üzerindeki baskıyı artırdı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-    "ts": 1796860118000,
+    "t": "Gold Falls as US Inflation Fuels Bets on Higher Rates for Longer",
+    "tt": "Altın, ABD Enflasyonunun Daha Uzun Süre Yüksek Faiz Oranlarına Yönelik Bahisleri Artırmasıyla Düşüyor",
+    "s": "Gold tumbled the most in two weeks as the latest US inflation print fueled bets that interest rates will remain higher for longer as the Federal Reserve continues to face sticky price pressures.",
+    "ss": "Altın, ABD'deki son enflasyon verilerinin, Fed'in yapışkan fiyat baskılarıyla karşı karşıya kalmaya devam etmesi nedeniyle faiz oranlarının daha uzun süre yüksek kalacağı yönündeki bahisleri alevlendirmesiyle iki haftanın en sert düşüşünü yaşadı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+    "ts": 1796859191000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
@@ -498,25 +515,34 @@
     ]
    },
    {
-    "t": "Copper Declines as Fed Tightening Pressures Demand Outlook",
-    "tt": "Bakır, Fed'in Sıkılaştırma Baskıları ve Talep Görünümüyle Düştü",
-    "s": "Copper dropped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
-    "ss": "Bakır, Federal Rezerv'in faiz oranlarını çeyrek puan artırması ve gelecek yıl daha fazla artış öngörmesinin ardından düştü ve bu da metal talebinin görünümüne ilişkin belirsizliğin artmasına neden oldu.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
-    "ts": 1796869216000,
-    "tags": []
-   },
-   {
-    "t": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
-    "tt": "Sinopec, İran Savaşı Sonrası Çin'in Petrol Talebinde Rekor Düşüş Gördü",
-    "s": "China has seen its biggest-ever drop in oil demand, after the Iran war disrupted imports and the economy accelerated its shift to alternative fuel sources, according to a researcher at the country’s largest refiner.",
-    "ss": "Ülkenin en büyük rafinerisindeki bir araştırmacıya göre, Çin, İran savaşının ithalatı sekteye uğratması ve ekonominin alternatif yakıt kaynaklarına geçişini hızlandırmasının ardından petrol talebinde şimdiye kadarki en büyük düşüşü gördü.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
-    "ts": 1796876296000,
+    "t": "What Wall Street Is Saying About the US Stocks Rout",
+    "tt": "Wall Street ABD Hisse Senetlerinin Düşüşü Hakkında Ne Diyor?",
+    "s": "US stocks tumbled Thursday as sticky inflation reinforced expectations the Federal Reserve will keep raising interest rates while fears about artificial intelligence financing weighed on technology high-flyers.",
+    "ss": "Yapışkan enflasyonun Fed'in faiz oranlarını artırmaya devam edeceği beklentilerini güçlendirmesi ve yapay zeka finansmanına ilişkin korkuların teknoloji alanında yüksek uçanlar üzerinde ağırlık oluşturmasıyla ABD hisse senetleri Perşembe günü düşüş yaşadı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
+    "ts": 1796932195000,
     "tags": []
    }
   ],
   "CNBC": [
+   {
+    "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "tt": "Tahmin piyasaları, Dario Amodei'nin kazananı olarak açıklanmasının ardından Time'ın 'Yılın Kişisi' kokusunu alıyor",
+    "s": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+    "ss": "Anthropic CEO'su Dario Amodei'nin bu onuru alma şansı sadece %1'di. New York Belediye Başkanı Zohran Mamdani'nin şansı %90'ın üzerindeydi.",
+    "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+    "ts": 1796937167000,
+    "tags": []
+   },
+   {
+    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "tt": "ABD'li rakiplerin performansa hakim olması ve maliyet açığının üstesinden gelmesi nedeniyle Çin yapay zeka modelleri zemin kaybediyor",
+    "s": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "ss": "Perşembe günü itibarıyla hiçbir Çin yapay zeka modeli, endüstri istihbaratı kıyaslamasını yürüten Yapay Analiz sıralamasında ilk 10 listesine girmedi.",
+    "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "ts": 1796887491000,
+    "tags": []
+   },
    {
     "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "tt": "İşte Fed'in faiz kararı ve Warsh'un basın toplantısından çıkan beş önemli sonuç:",
@@ -594,183 +620,16 @@
     "u": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
     "ts": 1796604774000,
     "tags": []
-   },
-   {
-    "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "tt": "Trump az önce enerji projelerini hızlandırmak için bir yasa imzaladı. Tüketiciler ve işletmeler için ne anlama geliyor?",
-    "s": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-    "ss": "Başkan Donald Trump tarafından yasalaştırılan yeni bir tedbir, federal izinlerin zaman çizelgesini hızlandırabilir. Bu grupların bundan faydalanması muhtemeldir.",
-    "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "ts": 1796489913000,
-    "tags": []
-   },
-   {
-    "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-    "tt": "Jensen Huang'ın Kongre'deki ifadesinden sonra Nvidia'dan ayrılma ihtimali yeniden yükseldi",
-    "s": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-    "ss": "Huang, eski Megaspeed yöneticisi Alice Huang ile olan ilişkisi konusunda koridorun her iki tarafından da zorlu sorularla karşılaştı.",
-    "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-    "ts": 1796424558000,
-    "tags": []
    }
   ],
   "MarketWatch": [
    {
-    "t": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "tt": "55 yaşındayım, 850.000 dolarlık bir IRA miras aldım ve evime %5,5 faizle 300.000 dolar borcum var. İpotekimi ödemeli miyim?",
-    "s": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-    "ss": "\"Bunun lüks bir sorun olduğunu biliyorum ama bu fırsatı kaçırmak istemiyorum.\"",
-    "u": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "ts": 1796868000000,
-    "tags": []
-   },
-   {
-    "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-    "tt": "68 yaşındayım, emekliyim ve yılda 98.000 dolarla yaşıyorum. 400.000 dolarlık toplu ödeme beni vergi açısından öldürür mü?",
-    "s": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-    "ss": "\"Vergiyi ödemeye yardımcı olabilecek birikimlerim olmasına rağmen geleneksel IRA'mı Roth IRA'ya dönüştürmedim.\"",
-    "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-    "ts": 1796867100000,
-    "tags": []
-   },
-   {
-    "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-    "tt": "Nvidia nihayet 10-Q raporunu sunarken hisse senedi oynaklığı ve yatırımcı davaları konusunda uyardı",
-    "s": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-    "ss": "Nvidia, uzatılan son tarihe kadar merakla beklenen başvuruyu yapmayı başardı.",
-    "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-    "ts": 1796864700000,
-    "tags": []
-   },
-   {
-    "t": "Broadcom’s stock rises as the chip maker expects revenue to double",
-    "tt": "Çip üreticisinin gelirinin iki katına çıkmasını beklemesiyle Broadcom'un hisseleri yükseldi",
-    "s": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-    "ss": "Broadcom, son çeyrekte AI çip gelirindeki %245'lik büyümenin ardından gelen iyimser bir tahmin yayınladı.",
-    "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "ts": 1796864640000,
-    "tags": []
-   },
-   {
-    "t": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-    "tt": "Adobe'nin hisseleri, zayıf görünümün yazılım sektörünün karamsarlığını artırmasıyla düşüyor",
-    "s": "Software maker’s revenue projections, growth rate are red flags for investors.",
-    "ss": "Yazılım üreticisinin gelir tahminleri ve büyüme oranı yatırımcılar için tehlike işaretleridir.",
-    "u": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "ts": 1796864580000,
-    "tags": []
-   },
-   {
-    "t": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-    "tt": "Coinbase CFO'su şifreleme korkusunu önemsemiyor ve depolanan Bitcoin'lerin çoğunun zaten \"kuantum sonrası dirençli\" olduğunu söylüyor",
-    "s": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-    "ss": "Coinbase CFO'su Alesia Haas, Bitcoin'deki satışların gerçek sorunlardan çok haber başlıklarından kaynaklandığını söyledi.",
-    "u": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-    "ts": 1796858640000,
-    "tags": [
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
-   },
-   {
-    "t": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-    "tt": "Jensen Huang'ın Nvidia maaşı artık sadece 1 dolar; diğer yönetici arkadaşları ise görevde kalmaları halinde büyük ikramiyeler alıyor",
-    "s": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-    "ss": "Nvidia şefi, geçen ayki çalkantının ardından şirkete döndüğünde büyük bir maaş kesintisi yaptı.",
-    "u": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-    "ts": 1796856720000,
-    "tags": []
-   },
-   {
-    "t": "Microsoft’s stock just had its worst day since June. Here’s why.",
-    "tt": "Microsoft'un hisseleri haziran ayından bu yana en kötü gününü geçirdi. İşte nedeni.",
-    "s": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
-    "ss": "Analistler, Avrupa'daki siber güvenlik endişelerine ve yeni bulut düzenlemelerine dikkat çekiyor.",
-    "u": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-    "ts": 1796855880000,
-    "tags": []
-   },
-   {
-    "t": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-    "tt": "Daha fazla baba, ailelerine binlerce dolar kazandırmak için babalık iznini kullanıyor ancak yine de \"patron piyangosunu\" kazanmaları gerekiyor",
-    "s": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-    "ss": "Babalar, çocuk bakımında paradan tasarruf etmek ve çocuklarıyla bağ kurma süresini en üst düzeye çıkarmak için boş zamanlarını kademeli olarak ayarlıyor.",
-    "u": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-    "ts": 1796855580000,
-    "tags": []
-   },
-   {
-    "t": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-    "tt": "Fed dört ay içinde ikinci kez faiz artırımına gitti. Enflasyonu dizginlemek için neden 3 zam daha gerekebilir?",
-    "s": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-    "ss": "Federal Reserve, hem Wall Street'e hem de Main Street'e net bir mesaj gönderdi: İnatçı ABD enflasyonunu kontrol altına almak için faiz oranlarını gerektiği kadar artıracak.",
-    "u": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "ts": 1796855220000,
-    "tags": []
-   }
-  ],
-  "ZeroHedge": [
-   {
-    "t": "Chinese EV Makers Face Delays in Entering Canadian Market Despite Lower Tariffs",
-    "tt": "Çinli Elektrikli Araç Üreticileri Düşük Tarifelere Rağmen Kanada Pazarına Girişte Gecikmelerle Karşı Karşıya",
-    "s": "Chinese EV Makers Face Delays in Entering Canadian Market Despite Lower Tariffs Chinese electric vehicle (EV) manufacturers are looking to expand into Canada amid intensifying competition at home and improving relations between Beijing and Ottawa. However, regulatory barriers, limited import quotas ",
-    "ss": "Çinli Elektrikli Araç Üreticileri, Düşük Tarifelere Rağmen Kanada Pazarına Girişte Gecikmelerle Karşı Karşıya Çinli elektrikli araç (EV) üreticileri, ülke içinde yoğunlaşan rekabet ve Pekin ile Ottawa arasındaki ilişkilerin gelişmesi nedeniyle Kanada'ya açılmak istiyor. Ancak düzenleyici engeller, sınırlı ithalat kotaları",
-    "u": "https://www.zerohedge.com/markets/chinese-ev-makers-face-delays-entering-canadian-market-despite-lower-tariffs",
-    "ts": 1796878800000,
-    "tags": []
-   },
-   {
-    "t": "Australia's Worst Housing Crash In 40 Years Is Hitting Sydney's Rich Hardest",
-    "tt": "Avustralya'nın 40 Yıldaki En Kötü Konut Krizi En Çok Sidney'deki Zenginleri Vuruyor",
-    "s": "Australia's Worst Housing Crash In 40 Years Is Hitting Sydney's Rich Hardest Australia's housing downturn is now the deepest in Cotality's records going back to the mid-1980s, and Sydney's priciest suburbs are taking the worst of it: house values in Gordon, on the upper north shore, fell 23.3% over ",
-    "ss": "Avustralya'nın 40 Yıldaki En Kötü Konut Krizi Sidney'deki Zenginleri En Sert Şekilde Vuruyor Avustralya'daki konut krizi şu anda Cotality'nin 1980'lerin ortalarına kadar uzanan kayıtlarındaki en derin kriz ve Sidney'in en pahalı banliyöleri bundan en kötüsünü alıyor: Kuzey kıyısındaki Gordon'daki ev değerleri %23,3 düştü.",
-    "u": "https://www.zerohedge.com/markets/australias-worst-housing-crash-40-years-hitting-sydneys-rich-hardest",
-    "ts": 1796877000000,
-    "tags": []
-   },
-   {
-    "t": "Taiwan Is Still Waiting On $14 Billion In Weapons As Trump Prepares To Meet His \"Friend\" Xi",
-    "tt": "Trump \"Arkadaşı\" Xi ile Buluşmaya Hazırlanırken Tayvan Hala 14 Milyar Dolarlık Silahı Bekliyor",
-    "s": "Taiwan Is Still Waiting On $14 Billion In Weapons As Trump Prepares To Meet His \"Friend\" Xi Authored by Frank Fang via The Epoch Times , Two U.S. senators are urging the Trump administration to move ahead with billions of dollars in congressionally approved defense funding and weapons for Taiwan ahe",
-    "ss": "Trump, \"Arkadaşı\" Xi ile Buluşmaya Hazırlanırken Tayvan Hala 14 Milyar Dolarlık Silah Bekliyor Yazan: Frank Fang, The Epoch Times aracılığıyla, İki ABD'li senatör, Trump yönetimini Tayvan için kongre tarafından onaylanmış savunma finansmanı ve silahları konusunda milyarlarca dolar sağlamaya devam etmeye çağırıyor ahe",
-    "u": "https://www.zerohedge.com/geopolitical/taiwan-still-waiting-14-billion-weapons-trump-prepares-meet-his-friend-xi",
-    "ts": 1796875500000,
-    "tags": []
-   },
-   {
-    "t": "A Growing Number Of Japanese Women Are Flocking To Australia’s Sex Industry",
-    "tt": "Artan Sayıda Japon Kadın Avustralya'nın Seks Endüstrisine Akın Ediyor",
-    "s": "A Growing Number Of Japanese Women Are Flocking To Australia’s Sex Industry An increasing number of Japanese women are entering Australia’s sex industry due to Japan’s stagnant economy, declining purchasing power, low wages, and limited employment opportunities, according to the New York Post .&nbsp",
-    "ss": "Artan Sayıda Japon Kadın Avustralya'nın Seks Endüstrisine Akın Ediyor New York Post'a göre, Japonya'nın durgun ekonomisi, azalan satın alma gücü, düşük ücretler ve sınırlı istihdam fırsatları nedeniyle artan sayıda Japon kadın Avustralya'nın seks endüstrisine giriyor.&nbsp",
-    "u": "https://www.zerohedge.com/markets/growing-number-japanese-women-are-entering-australias-sex-industry-amid-trafficking",
-    "ts": 1796874300000,
-    "tags": []
-   },
-   {
-    "t": "8 Killed, Nearly 80 Wounded After Ukrainian Missiles Slam Into Southern Russian City",
-    "tt": "Ukrayna Füzelerinin Rusya'nın Güney Şehrine Çarpması Sonucunda 8 Kişi Öldü, Yaklaşık 80 Kişi Yaralandı",
-    "s": "8 Killed, Nearly 80 Wounded After Ukrainian Missiles Slam Into Southern Russian City A Russian region which came under heavy Ukrainian attack on Wednesday has declared a day of mourning after the mass casualty event. A Ukrainian missile and drone attack targeted the city of Taganrog in the Rostov Re",
-    "ss": "Ukrayna Füzelerinin Güney Rusya Şehrine Çarpmasının Ardından 8 Kişi Öldü, Yaklaşık 80 Yaralı Çarşamba günü Ukrayna'nın yoğun saldırısına uğrayan Rusya bölgesi, kitlesel ölüm olayının ardından bir günlük yas ilan etti. Ukrayna'nın füze ve drone saldırısı Rostov Re'deki Taganrog şehrini hedef aldı",
-    "u": "https://www.zerohedge.com/geopolitical/8-killed-nearly-80-wounded-after-ukrainian-missiles-slam-southern-russian-city",
-    "ts": 1796873100000,
-    "tags": []
-   },
-   {
-    "t": "Bank of Nvidia Fallout Begins: Nscale Halts Anthropic Data Center Amid Cash Crunch",
-    "tt": "Bank of Nvidia Serpinti Başlıyor: Nscale, Nakit Sıkışıklığının Ortasında Antropik Veri Merkezini Durdurdu",
-    "s": "Bank of Nvidia Fallout Begins: Nscale Halts Anthropic Data Center Amid Cash Crunch Well, it happened: just a few days after we warned that the Nvidia-backed Nscale punted its IPO to 2027, leaving a massive $30 billion Anthropic hole unfunded (less than two months after Microsoft walked from a UK dea",
-    "ss": "Bank of Nvidia Serpintisi Başlıyor: Nscale, Nakit Sıkışıklığı Ortasında Antropik Veri Merkezini Durdurdu Evet, bu gerçekleşti: Nvidia destekli Nscale'nin halka arzını 2027'ye kaydırdığı ve 30 milyar dolarlık devasa bir Antropik açığı fonsuz bıraktığı konusunda uyarmamızdan sadece birkaç gün sonra (Microsoft'un Birleşik Krallık'taki bir yasadan ayrılmasından iki aydan kısa bir süre sonra)",
-    "u": "https://www.zerohedge.com/markets/bank-nvidia-fallout-begins-nscale-halts-anthropic-data-center-amid-cash-crunch",
-    "ts": 1796872033000,
-    "tags": []
-   },
-   {
-    "t": "Nvidia Files 10-Q With 49 Minutes To Spare: No Restatement, But \"Material\" Export Fines And Year-Old Grand Jury Subpoena Emerge",
-    "tt": "Nvidia, 49 Dakikası Kalarak 10. Çeyreği Dosyaladı: Yeniden Açıklama Yok, Ancak \"Maddi\" İhracat Cezaları ve Bir Yıllık Büyük Jüri Mahkeme Çağrısı Ortaya Çıktı",
-    "s": "Nvidia Files 10-Q With 49 Minutes To Spare: No Restatement, But \"Material\" Export Fines And Year-Old Grand Jury Subpoena Emerge After a week of refreshing EDGAR and a Fed rate hike that got third billing , it is finally here. Nvidia filed its 10-Q for the October quarter at 4:41pm ET on Wednesday, 4",
-    "ss": "Nvidia 49 Dakikası Kalarak 10. Çeyreği Dosyaladı: Yeniden Açıklama Yok, Ama \"Maddi\" İhracat Cezaları ve Bir Yıllık Büyük Jüri Mahkeme Çağrısı Ortaya Çıkıyor Bir haftalık EDGAR yenilemesi ve üçüncü faturayı alan Fed faiz artırımının ardından nihayet geldi. Nvidia, Ekim çeyreğine ilişkin 10. çeyrek raporunu 4 Çarşamba günü saat 16:41 ET'de sundu.",
-    "u": "https://www.zerohedge.com/markets/nvidia-files-10-q-49-minutes-spare-no-restatement-material-weaknesses-persist-export-fines",
-    "ts": 1796871600000,
+    "t": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+    "tt": "Boğa piyasasının neden Fed'in son faiz artırımından sağ çıkması muhtemel?",
+    "s": "You may be surprised by the stock market’s average return in the wake of past rate hikes",
+    "ss": "Geçmişteki faiz artışlarının ardından borsanın ortalama getirisi sizi şaşırtabilir",
+    "u": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+    "ts": 1796937480000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
@@ -780,122 +639,280 @@
     ]
    },
    {
-    "t": "Trump Ended His Career. This GOP Senator Just Took His Parting Shot",
-    "tt": "Trump Kariyerine Son Verdi. Bu GOP Senatörü Ayrılık Atışını Yaptı",
-    "s": "Trump Ended His Career. This GOP Senator Just Took His Parting Shot Outgoing Sen. Bill Cassidy (R-La.), who lost his own party's primary in May after President Trump backed his challenger, used his farewell speech on the Senate floor Wednesday to look back on the vote that cost him his seat: convict",
-    "ss": "Trump Kariyerine Son Verdi. Bu GOP Senatörü Ayrılık Atışını Yaptı Başkan Trump'ın rakibini desteklemesinin ardından Mayıs ayında kendi partisinin ön seçimini kaybeden giden Senatör Bill Cassidy (R-La.), Çarşamba günü Senato salonunda yaptığı veda konuşmasını kendisine koltuğuna mal olan oylamaya bakmak için kullandı: mahkum",
-    "u": "https://www.zerohedge.com/political/trump-ended-his-career-gop-senator-just-took-his-parting-shot",
-    "ts": 1796870700000,
+    "t": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+    "tt": "'Tam zamanlı çalışıyorum': 69 yaşındayım, ayda 4.000 dolar gelirim ve 146.000 dolar borcum var. Nasıl iyileşirim?",
+    "s": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+    "ss": "\"Evimde 164.000 dolar öz sermayem var ve 60.000 dolar değerinde bir araziye sahibim.\"",
+    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "ts": 1796937300000,
     "tags": []
    },
    {
-    "t": "Watch: California Autism Therapy Boss Billed Medicaid $12MN, Bought 4 Houses, Leased A Rolls-Royce... And No One Can Find Her",
-    "tt": "İzleyin: Kaliforniya Otizm Terapisi Patronu Medicaid'e 12 Milyon Dolar Fatura Etti, 4 Ev Satın Aldı, Bir Rolls-Royce Kiraladı... Ve Kimse Onu Bulamıyor",
-    "s": "Watch: California Autism Therapy Boss Billed Medicaid $12MN, Bought 4 Houses, Leased A Rolls-Royce... And No One Can Find Her Medicaid paid a Southern California autism-therapy company more than $12 million between 2019 and 2024, while its owner, Gwenique Williams, bought four properties worth more ",
-    "ss": "İzleyin: Kaliforniya Otizm Terapisi Patronu Medicaid'e 12 Milyon Dolar Fatura Etti, 4 Ev Satın Aldı, Bir Rolls-Royce Kiraladı... Ve Kimse Onu Bulamıyor Medicaid, Güney Kaliforniya'daki bir otizm terapisi şirketine 2019 ile 2024 arasında 12 milyon dolardan fazla ödeme yaparken, sahibi Gwenique Williams daha değerli dört mülk satın aldı",
-    "u": "https://www.zerohedge.com/political/watch-california-autism-therapy-boss-billed-medicaid-12-million-bought-four-houses-and",
-    "ts": 1796869200000,
+    "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "tt": "'Yanılmaktan yoruldum': Bir SUV satın almak 'fiyat kilidimi' kırabilir ve 1.700 dolarlık araba sigortamı ikiye katlayabilir. Ne yapabilirim?",
+    "s": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+    "ss": "\"Birkaç yıldır büyük bir araba sigorta şirketiyle fiyat kilitlenmesi altındayız.\"",
+    "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "ts": 1796937300000,
     "tags": []
    },
    {
-    "t": "\"Sowing Discord\": Ayatollah Warns Of Ongoing Covert US-Israeli Push To Fracture Iran From Within",
-    "tt": "\"Anlaşmazlık ekiyorum\": Ayetullah, ABD-İsrail'in İran'ı içeriden parçalamaya yönelik gizli çabaları konusunda uyardı",
-    "s": "\"Sowing Discord\": Ayatollah Warns Of Ongoing Covert US-Israeli Push To Fracture Iran From Within Another day, another round of tanker explosions in the Strait of Hormuz being claimed by Iran's IRGC navy . A fresh Wednesay statement says that two oil tankers 'in violation' of Iran's transit protocol ",
-    "ss": "\"Anlaşmazlık Ekiyor\": Ayetullah, ABD-İsrail'in İran'ı İçeriden Parçalamaya Yönelik Gizli Baskıları Konusunda Uyardı Bir gün daha, Hürmüz Boğazı'ndaki tanker patlamalarına İran'ın Devrim Muhafızları donanması üstlendi. Çarşamba günü yapılan yeni bir açıklamada, iki petrol tankerinin İran'ın transit protokolünü 'ihlal ettiği' belirtildi",
-    "u": "https://www.zerohedge.com/geopolitical/sowing-discord-ayatollah-warns-ongoing-covert-us-israeli-push-fracture-iran-within",
-    "ts": 1796867700000,
+    "t": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+    "tt": "Trump Media'nın hissedarları birleşme birleşmesine oy vermek üzere. Demokratlar anlaşmayı incelemeye hazırlanıyor.",
+    "s": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+    "ss": "Truth Social'ın ana şirketi Pazartesi günü bir nükleer füzyon şirketiyle birleşme konusunda hissedar oylaması yapacak.",
+    "u": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+    "ts": 1796936400000,
+    "tags": []
+   },
+   {
+    "t": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+    "tt": "Jensen Huang, bir kez daha Kongre huzuruna çıktığında Nvidia çip kaçakçılığını durdurmaya yönelik yeni planın ana hatlarını çiziyor",
+    "s": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+    "ss": "Huang'ın House'un görünümüyle ilgili hazırladığı açıklamalar, daha önce uygulanmış olsaydı \"Megaspeed hakkında ortaya çıkan dikkat dağıtıcı endişeleri giderecek\" bir sistem planlarını ortaya koyuyor.",
+    "u": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+    "ts": 1796933940000,
+    "tags": []
+   },
+   {
+    "t": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+    "tt": "Bir şeyleri iade etmekten kaçınırdım. Bu 3 ipucu bu sonbaharda 135 doları geri almama yardımcı oldu.",
+    "s": "It might be easier than you think to get your money back on impulse buys.",
+    "ss": "Ani satın alımlarla paranızı geri almak düşündüğünüzden daha kolay olabilir.",
+    "u": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+    "ts": 1796931600000,
+    "tags": []
+   },
+   {
+    "t": "Time magazine’s person of the year Dario Amodei is now the face of AI",
+    "tt": "Time dergisinin yılın kişisi Dario Amodei artık yapay zekanın yüzü",
+    "s": "Time chose Amodei “for pioneering a new form of intelligence” and “giving voice to the promise and the risks of this new age,” the magazine’s editor-in-chief, Sam Jacobs. wrote in a letter to readers.",
+    "ss": "Time, derginin genel yayın yönetmeni Sam Jacobs'u \"yeni bir istihbarat biçimine öncülük etmesi\" ve \"bu yeni çağın vaatlerini ve risklerini dile getirmesi\" nedeniyle Amodei'yi seçti. okuyuculara bir mektup yazdı.",
+    "u": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+    "ts": 1796930700000,
+    "tags": []
+   },
+   {
+    "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    "tt": "İran savaşı Amerikalı ailelere kişi başı 2.340 dolara mal oluyor. Fed'in faiz artırımı işleri daha da kötüleştirebilir.",
+    "s": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+    "ss": "Amerikalılar, İran savaşının başlamasından bu yana benzin pompasında, markette ve hemen hemen her yerde enflasyonu hissettiler.",
+    "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "ts": 1796930460000,
+    "tags": [
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
+   },
+   {
+    "t": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+    "tt": "Fed faiz artırımları getiri eğrisini yeniden düzleştiriyor. Sırada resesyon uyarısı olabilir mi?",
+    "s": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
+    "ss": "Zayıflayan banka hisseleri getiri eğrisinin ters dönmesi öncesinde kırmızı ışık yakabilir",
+    "u": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+    "ts": 1796929380000,
+    "tags": [
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
+   },
+   {
+    "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+    "tt": "65 yaş üstü mü? Bu vergi indirimiyle Roth'a geçmek için 2 yılınız kaldı.",
+    "s": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+    "ss": "Dönüşüme karşı davada, süresi dolan vergi indirimi ve gelecekte hangi vergi oranlarının olabileceği göz ardı ediliyor",
+    "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+    "ts": 1796928420000,
+    "tags": []
+   }
+  ],
+  "ZeroHedge": [
+   {
+    "t": "Shurk: USAID's Loudest Defenders Are The World's Biggest Liars",
+    "tt": "Shurk: USAID'in En Gürültülü Savunucuları Dünyanın En Büyük Yalancılarıdır",
+    "s": "Shurk: USAID's Loudest Defenders Are The World's Biggest Liars Authored by J.B. Shurk via American Thinker , As the Trump administration continues to release documents proving that the United States Agency for International Development (USAID) operated as a global censorship machine and regime chang",
+    "ss": "Shurk: USAID'in En Gürültülü Savunucuları Dünyanın En Büyük Yalancılarıdır Yazan J.B. Shurk, American Thinker aracılığıyla Trump yönetimi, Amerika Birleşik Devletleri Uluslararası Kalkınma Ajansı'nın (USAID) küresel bir sansür makinesi ve rejim değişikliği olarak çalıştığını kanıtlayan belgeleri yayınlamaya devam ediyor",
+    "u": "https://www.zerohedge.com/geopolitical/shurk-usaids-loudest-defenders-are-worlds-biggest-liars",
+    "ts": 1796937600000,
+    "tags": []
+   },
+   {
+    "t": "After Push To Destroy \"Nuclear Family,\" Democrats Now Push Creepy \"SNIP SNIP\" Bill To Sterilize Men",
+    "tt": "Demokratlar \"Nükleer Aileyi\" Yok Etmeye Yönelik Baskıdan Sonra Şimdi de Erkekleri Kısırlaştırmaya Yönelik Tüyler ürpertici \"SNIP SNIP\" Tasarısını Bastırıyor",
+    "s": "After Push To Destroy \"Nuclear Family,\" Democrats Now Push Creepy \"SNIP SNIP\" Bill To Sterilize Men Lefty Texas State Rep. Jolanda Jones has introduced a bill that would impose criminal penalties on fathers who fail to pay child support, while allowing judges to reduce jail sentences for those who v",
+    "ss": "Demokratlar, \"Nükleer Aileyi\" Yok Etmek İçin Baskı Yaptıktan Sonra Şimdi de Erkekleri Kısırlaştırmaya Yönelik Ürkütücü \"SNIP SNIP\" Yasa Tasarısını Yürütüyor Solak Teksas Eyalet Temsilcisi Jolanda Jones, nafaka ödemeyen babalara cezai yaptırımlar uygulayan ve hakimlerin nafaka ödemeyen babalara cezaları azaltmasına izin veren bir yasa tasarısı sundu.",
+    "u": "https://www.zerohedge.com/political/after-push-destroy-nuclear-family-democrats-now-push-creepy-snip-snip-bill-sterilize-men",
+    "ts": 1796936400000,
+    "tags": []
+   },
+   {
+    "t": "\"We Had No Time To Read It\": Thune's Megabill Collapses As GOP Rebels Join Dems, Shutdown Hours Away",
+    "tt": "\"Okumaya Zamanımız Yok\": Thune'un Megafaturası GOP İsyancılarının Demokratlara Katılmasıyla Çöküyor, Kapatılma Saatleri Kaldı",
+    "s": "\"We Had No Time To Read It\": Thune's Megabill Collapses As GOP Rebels Join Dems, Shutdown Hours Away The Senate's year-end megabill failed on the floor Wednesday evening , and with federal funding set to run out at midnight Friday, Majority Leader John Thune is now turning to the narrow House stopga",
+    "ss": "\"Okumaya Zamanımız Kalmadı\": GOP İsyancıları Demokratlara Katılırken Thune'un Mega Tasarısı Çöktü, Kapatılma Saatleri Uzakta Senato'nun yıl sonu mega yasa tasarısı Çarşamba akşamı mecliste başarısız oldu ve federal finansman Cuma gece yarısı tükenecekken, Çoğunluk Lideri John Thune şimdi Temsilciler Meclisi'nin dar kapsamlı stopgasına dönüyor",
+    "u": "https://www.zerohedge.com/markets/we-had-no-time-read-it-thunes-megabill-collapses-gop-rebels-join-dems-shutdown-hours-away",
+    "ts": 1796935800000,
+    "tags": []
+   },
+   {
+    "t": "Watch: LiDAR May Have Uncovered Lost Ancient 'City' In Louisiana Swamps, Explorer Tells Rogan",
+    "tt": "İzleyin: Kaşif Rogan'a LiDAR'ın Louisiana Bataklıklarındaki Kayıp Antik 'Şehir'i Ortaya Çıkarmış Olabilir",
+    "s": "Watch: LiDAR May Have Uncovered Lost Ancient 'City' In Louisiana Swamps, Explorer Tells Rogan Explorer and YouTuber Luke Reagan told Joe Rogan this week that a LiDAR drone scan he ran \"way, way, way out in remote Louisiana\" mapped an ancient earthwork settlement about a thousand feet across that app",
+    "ss": "İzleyin: LiDAR, Louisiana Bataklıklarında Kayıp Antik 'Şehir'i Ortaya Çıkarmış Olabilir, Kaşif, Rogan Explorer ve YouTuber Luke Reagan'ın Joe Rogan'a bu hafta yaptığı bir LiDAR drone taramasının \"uzak Louisiana'da çok, çok, çok uzaklarda\" yürüttüğü bir LiDAR drone taramasının, bu uygulamanın yaklaşık 300 metre ötesinde eski bir hafriyat yerleşiminin haritasını çıkardığını söyledi",
+    "u": "https://www.zerohedge.com/science/watch-lidar-may-have-uncovered-lost-ancient-city-louisiana-swamps-explorer-tells-rogan",
+    "ts": 1796935500000,
+    "tags": []
+   },
+   {
+    "t": "Goldman Catches Up: Nscale May Be The First Crack In The \"Bank Of Nvidia\", And Another 8-10% AI Derating Could Follow",
+    "tt": "Goldman Yakaladı: Nscale, \"Bank Of Nvidia\"daki İlk Çatlak Olabilir ve Bunu %8-10'luk Bir Yapay Zeka Değer Kaybı Daha Takip Edebilir",
+    "s": "Goldman Catches Up: Nscale May Be The First Crack In The \"Bank Of Nvidia\", And Another 8-10% AI Derating Could Follow For the better part of three months we have been making one point over and over: Nvidia sells the chips, and then it helps pay for them, through equity stakes in its customers, capac",
+    "ss": "Goldman Yakaladı: Nscale \"Bank Of Nvidia\"daki İlk Çatlak Olabilir ve Bunu Bir Yüzde 8-10 Yapay Zeka Değer Kaybı Daha Takip Edebilir Üç ayın büyük bir kısmında bir noktaya tekrar tekrar değindik: Nvidia çipleri satıyor ve ardından müşterilerindeki özsermaye hisseleri aracılığıyla bunların ödenmesine yardımcı oluyor.",
+    "u": "https://www.zerohedge.com/markets/goldman-catches-nscale-may-be-first-crack-bank-nvidia-and-another-8-10-ai-derating-could",
+    "ts": 1796934660000,
+    "tags": []
+   },
+   {
+    "t": "\"This Is The Dust That's Killing Us\": O'Keefe Goes Undercover Inside California's Silicosis Sweatshops",
+    "tt": "\"Bizi Öldüren Toz Bu\": O'Keefe Kaliforniya'nın Silikoz Terli Atölyelerinde Gizli Göreve Gidiyor",
+    "s": "\"This Is The Dust That's Killing Us\": O'Keefe Goes Undercover Inside California's Silicosis Sweatshops James O'Keefe threw on a plaid shirt and work boots, posed as a fellow shop owner and walked into the stone-cutting yards of Sun Valley, the Los Angeles neighborhood at the center of California's s",
+    "ss": "\"Bu Bizi Öldüren Tozdur\": O'Keefe Kaliforniya'nın Silikozis Terli Atölyelerinde Gizli Göreve Gidiyor James O'Keefe ekose bir gömlek ve iş botları giydi, bir dükkan sahibi gibi poz verdi ve Kaliforniya'nın merkezindeki Los Angeles mahallesi Sun Valley'in taş kesme bahçelerine yürüdü.",
+    "u": "https://www.zerohedge.com/political/dust-thats-killing-us-okeefe-goes-undercover-inside-californias-silicosis-sweatshops",
+    "ts": 1796934600000,
+    "tags": []
+   },
+   {
+    "t": "Boomer Retirement Savers Furious As Principal Financial \"Disruption\" Blocks Access To 401(k)s",
+    "tt": "Boomer Emeklilik Tasarruf Sahipleri, Temel Finansal \"Bozulmanın\" 401(k)'lere Erişimi Engellemesinden Öfkeli",
+    "s": "Boomer Retirement Savers Furious As Principal Financial \"Disruption\" Blocks Access To 401(k)s One of the country's largest 401(k) providers is facing a proposed class action after an ongoing \"disruption\" left retirement savers unable to withdraw funds or buy or sell stocks amid weeks of market turmo",
+    "ss": "Boomer Emeklilik Tasarruf Sahipleri, Başlıca Finansal \"Kesinti\" 401(k)'lere Erişimi Engellediğinden Öfkeli Ülkenin en büyük 401(k) sağlayıcılarından biri, devam eden bir \"aksaklığın\" emeklilik tasarruf sahiplerinin haftalardır süren piyasa çalkantıları ortasında fon çekememesine veya hisse senedi alıp satamamasına neden olmasının ardından önerilen toplu davayla karşı karşıya",
+    "u": "https://www.zerohedge.com/personal-finance/boomer-retirement-savers-furious-principle-financial-disruption-blocks-access",
+    "ts": 1796933700000,
+    "tags": []
+   },
+   {
+    "t": "Narcoterrorist Attempted Suicide Drone Attack On Colombian President's Helicopter",
+    "tt": "Narkoterörist, Kolombiya Devlet Başkanının Helikopterine İntihar Drone Saldırısı Yapmaya Girişti",
+    "s": "Narcoterrorist Attempted Suicide Drone Attack On Colombian President's Helicopter Colombian President Abelardo de la Espriella said a \" terrorist attack \" using a drone targeted his helicopter on Wednesday in Pasto, the capital of Colombia's southwestern Narino department near the Ecuadorian border.",
+    "ss": "Narkoterörist, Kolombiya Devlet Başkanının Helikopterine Drone ile İntihar Girişimi Yaptı Kolombiya Devlet Başkanı Abelardo de la Espriella, Çarşamba günü Kolombiya'nın Ekvador sınırı yakınındaki güneybatı Narino bölgesinin başkenti Pasto'da drone kullanılarak düzenlenen bir \"terör saldırısının\" helikopterini hedef aldığını söyledi.",
+    "u": "https://www.zerohedge.com/geopolitical/narcoterrorist-attempted-suicide-drone-attack-colombian-presidents-helicopter",
+    "ts": 1796932800000,
+    "tags": []
+   },
+   {
+    "t": "Benjamin Netanyahu Concedes Defeat As Eisenkot Government Sworn In At Knesset",
+    "tt": "Benjamin Netanyahu, Eisenkot Hükümeti Knesset'te Yemin Ederken Yenilgiyi Kabul Etti",
+    "s": "Benjamin Netanyahu Concedes Defeat As Eisenkot Government Sworn In At Knesset Summary Netanyahu exits office: Ends his long tenure as Prime Minister and becomes opposition leader. Eisenkot poised to take over: Expected to win a narrow confidence vote in the Knesset. Fragile coalition: Eisenkot relie",
+    "ss": "Eisenkot Hükümeti Knesset'te Yemin Ederken Binyamin Netanyahu Yenilgiyi Kabul Etti Özet Netanyahu görevden ayrılıyor: Uzun süredir devam eden Başbakanlık görevine son veriyor ve muhalefet lideri oluyor. Eisenkot görevi devralmaya hazırlanıyor: Knesset'te az bir güven oyu alması bekleniyor. Kırılgan koalisyon: Eisenkot Relie",
+    "u": "https://www.zerohedge.com/geopolitical/netanyahus-long-grip-power-ends-knesset-final-vote-eisenkot-coalition",
+    "ts": 1796931000000,
+    "tags": []
+   },
+   {
+    "t": "Two Old-School Commie Terrorists Threw Money Behind AOC - Guess Who",
+    "tt": "İki Eski Tip Komünist Terörist AOC'nin Arkasına Para Attı - Bil bakalım Kim",
+    "s": "Two Old-School Commie Terrorists Threw Money Behind AOC - Guess Who Rep. Alexandria Ocasio-Cortez, who declared Tuesday that she will run in 2028 for the New York Senate seat Chuck Schumer is giving up, took campaign money in 2020 and 2021 from two veterans of the Weather Underground : Susan Rosenbe",
+    "ss": "İki Eski Usul Komünist Terörist AOC'nin Arkasına Para Attı - Bil Bakalım Kim Temsilcisi Alexandria Ocasio-Cortez, Salı günü 2028'de Chuck Schumer'in vazgeçtiği New York Senatosu koltuğuna aday olacağını açıkladı ve 2020 ve 2021'deki kampanya parasını Weather Underground'ın iki duayeni Susan Rosenbe'den aldı.",
+    "u": "https://www.zerohedge.com/political/two-old-school-commie-terrorists-threw-money-behind-aoc-guess-who",
+    "ts": 1796930400000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
    {
-    "t": "Wall Street'ten Bitcoin'i koruma adımı",
+    "t": "FDIC, sabitcoin düzenlemesini onayladı",
     "tt": null,
-    "s": "BlackRock, Coinbase, Fidelity Digital Assets, Galaxy ve Strategy, Bitcoin'in güvenlik altyapısını güçlendirmeye yönelik çalışmalara destek vereceklerini açıkladı.",
+    "s": "FDIC, denetimindeki kuruluşların iştirakleri aracılığıyla ödeme amaçlı sabitcoin ihraç etmesine yönelik nihai düzenlemeyi onayladı. Düzenleme, başvuru prosedürlerinin yanı sıra ihraççıların faaliyetleri, rezerv varlıkları ve geri ödeme yükümlülüklerine ilişkin standartları belirliyor.",
     "ss": null,
-    "u": "https://www.bloomberght.com/wall-streetten-bitcoini-koruma-adimi-3797224",
-    "ts": 1796879972000,
+    "u": "https://www.bloomberght.com/fdic-sabitcoin-duzenlemesini-onayladi-3797380",
+    "ts": 1796935984000,
     "tags": []
    },
    {
-    "t": "Küresel piyasalarda ABD tahvillerine talep",
+    "t": "ABD bütçesi Kasım'da 182,6 milyar dolar açık verdi",
     "tt": null,
-    "s": "ABD'de S&amp;P 500 salı günü yüzde 0,5 yükselirken, Perşembe sabahı Nasdaq 100 vadelileri yüzde 1,1 geriledi. Nvidia'ya ilişkin belirsizlikler ve yapay zekâ hisselerindeki satışlar risk iştahını sınırlarken, ABD'nin 10 yıllık tahvil getirisi yüzde 4,99'a indi.",
+    "s": "ABD'nin bütçe açığı, Kasım'da yıllık bazda yüzde 5,4 artarak 182,6 milyar dolara yükselse de beklentilerin altında kaldı. 2027 mali yılının ilk iki ayındaki toplam açık ise yüzde 28,2 artışla 586,6 milyar dolara ulaştı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/kuresel-piyasalarda-abd-tahvillerine-talep-3797223",
-    "ts": 1796879321000,
+    "u": "https://www.bloomberght.com/abd-butcesi-kasim-da-182-6-milyar-dolar-acik-verdi-3797379",
+    "ts": 1796934499000,
     "tags": []
    },
    {
-    "t": "Petrolde tanker saldırıları etkisi",
+    "t": "SPK'dan Egeyapı Avrupa GYO işlemleriyle ilgili 3 kişiye işlem yasağı",
     "tt": null,
-    "s": "Orta Doğu'da tankerlere yönelik saldırıların enerji sevkiyatını aksatabileceği endişesiyle önceki seansta yüzde 1 yükselen Brent petrol, varil başına 90 dolar civarında işlem gördü. ABD ham petrolü 82 dolar seviyesinde seyretti.",
+    "s": "SPK, Egeyapı Avrupa GYO pay piyasasındaki işlemlerde kanuna aykırı fiiller işlendiğine ilişkin makul şüphe nedeniyle Sercan Kaya, Orkun Tosun ve İlknur Şenyüzlü'ye 6 ay süreyle geçici işlem yasağı getirdi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/petrolde-tanker-saldirilari-etkisi-3797222",
-    "ts": 1796878681000,
+    "u": "https://www.bloomberght.com/spk-dan-egeyapi-avrupa-gyo-islemleriyle-ilgili-3-kisiye-islem-yasagi-3797378",
+    "ts": 1796933424000,
     "tags": []
    },
    {
-    "t": "GSS borçları siliniyor, istihdam teşviki uzatıldı",
+    "t": "TMSF, Investco soruşturmasında 6 şirketi denetim kayyumluğuna geçirdi",
     "tt": null,
-    "s": "Genel sağlık sigortası prim borçlarının silinmesinden istihdam teşvikinin uzatılmasına, kurumlar vergisinden enerji yatırımlarına kadar birçok alanda düzenleme içeren kanun Resmi Gazete'de yayımlandı.",
+    "s": "TMSF, Investco Holding'e yönelik soruşturma kapsamında altı şirkette uygulanan yönetim kayyumluğu tedbirini denetim kayyumluğuna dönüştürdü. Mahkeme kararları doğrultusunda mevcut yönetim kurulu başkanları ve üyelerinin görevleri sona erdirilerek yeni atamalar yapıldı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/gss-borclari-siliniyor-istihdam-tesviki-uzatildi-3797221",
-    "ts": 1796873801000,
+    "u": "https://www.bloomberght.com/tmsf-6-sirkette-yonetim-kayyumlugunu-denetim-kayyumluguna-donusturdu-3797377",
+    "ts": 1796932465000,
     "tags": []
    },
    {
-    "t": "TCMB'den bankalara TL payı hedefinde geçici esneklik",
+    "t": "ABD Siber Komutanlığı'nın iki ağına siber saldırı iddiası",
     "tt": null,
-    "s": "Türkiye Cumhuriyet Merkez Bankası (TCMB), bankaların gerçek kişi TL mevduat payı hedeflerine ilişkin komisyon uygulamasında geçici esnekliğe gitti. İki hesaplama döneminde kullanılabilecek toplam esneklik 100 baz puanla sınırlandırıldı.",
+    "s": "ABD Siber Komutanlığı'nın kurum içi faaliyetlerinde kullanılan iki ağda siber saldırı tespit edildiği öne sürüldü. Pentagon ise bazı sistemlerdeki kesintilerin planlı ve geçici olduğunu, kritik görev kabiliyetleri ile gizli iletişim ağlarının etkilenmediğini açıkladı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/tcmbden-bankalara-tl-payi-hedefinde-gecici-esneklik-3797220",
-    "ts": 1796873113000,
+    "u": "https://www.bloomberght.com/abd-siber-komutanligi-nin-iki-agina-siber-saldiri-iddiasi-3797376",
+    "ts": 1796931671000,
     "tags": []
    },
    {
-    "t": "İran'dan İngiltere'nin casusluk suçlamasına yanıt",
+    "t": "Trump: Fed'in faiz politikası akıl dışı",
     "tt": null,
-    "s": "İran'ın Londra Büyükelçiliği, bir İngiliz-İran vatandaşının İran istihbaratı adına İngiltere Dışişleri Bakanlığı çalışanlarını gözetlediği suçlamasını reddetti. Büyükelçilik, güvenilir kanıt sunulmasını isteyerek Londra'ya gerilimi artırmama çağrısı yaptı.",
+    "s": "ABD Başkanı Donald Trump, Fed'in faiz politikasını akıl dışı olarak nitelendirerek bankayı borsadaki 2,3 trilyon dolarlık değer kaybından sorumlu tuttu. Faiz indirimi çağrısını yineleyen Trump, her puanlık indirimin 660 milyar dolar tasarruf sağlayacağını savundu.",
     "ss": null,
-    "u": "https://www.bloomberght.com/iran-dan-ingiltere-nin-casusluk-suclamasina-yanit-3797219",
-    "ts": 1796852129000,
+    "u": "https://www.bloomberght.com/trump-fed-in-faiz-politikasi-akil-disi-3797375",
+    "ts": 1796931155000,
     "tags": []
    },
    {
-    "t": "Resmi Gazete'de bugün (10.12.2026)",
+    "t": "Fed, bankaların sermaye kurallarını gevşetti",
     "tt": null,
-    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+    "s": "Fed, bankaların sermaye gerekliliklerini sadeleştiren ve azaltması beklenen nihai düzenlemeleri onayladı. Yönetim Kurulunda dört üyenin desteğiyle kabul edilen kurallar, belirli hükümler için geçiş süreleriyle birlikte 1 Ocak 2028'de yürürlüğe girecek.",
     "ss": null,
-    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-10122026-3797218",
-    "ts": 1796851428000,
+    "u": "https://www.bloomberght.com/fed-bankalarin-sermaye-kurallarini-gevsetti-3797371",
+    "ts": 1796929943000,
     "tags": []
    },
    {
-    "t": "Siber Güvenlik Başkanlığı, Microsoft yazılımındaki kritik açığa karşı uyardı",
+    "t": "Şimşek'ten 2027 mesajı: Reel sektörü destekleyeceğiz, emeklimizi gözeteceğiz",
     "tt": null,
-    "s": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, Microsoft .NET Framework üzerindeki ASP.NET uygulamalarını etkileyen kritik açık nedeniyle Türkiye genelinde güvenlik taraması başlattı. Kurumlara, etkilenen sunucuları belirleme ve güvenlik güncellemelerini hızla uygulama çağrısı yapıldı.",
+    "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'de reel sektöre destekleri artıracaklarını ve finansmana erişimi kolaylaştıracaklarını söyledi. Şimşek, sanayicilere yönelik yeni finansman programlarının devreye alınacağını ve üretim ile istihdam teşviklerinin güçlendirileceğini belirtti.",
     "ss": null,
-    "u": "https://www.bloomberght.com/siber-guvenlik-baskanligi-microsoft-yazilimindaki-kritik-aciga-karsi-uyardi-3797217",
-    "ts": 1796849553000,
+    "u": "https://www.bloomberght.com/simsek-ten-2027-mesaji-reel-sektoru-destekleyecegiz-emeklimizi-gozetecegiz-3797369",
+    "ts": 1796928553000,
     "tags": []
    },
    {
-    "t": "Tofaş, iki SUV üretimi için Stellantis ile sözleşme imzaladı",
+    "t": "ABD'de hanehalkı serveti 1,5 yıl sonra ilk kez azaldı",
     "tt": null,
-    "s": "Tofaş, Türkiye'de iki SUV modelinin üretim ve dağıtımı için Stellantis Europe ile sözleşme imzaladı. Proje kapsamında 670 milyon avro yatırım yapılması ve 2027-2036 döneminde toplam 1 milyon araç üretilmesi hedefleniyor.",
+    "s": "ABD'de hanehalkı ve kâr amacı gütmeyen kuruluşların net varlığı, üçüncü çeyrekte 1,3 trilyon dolar azalarak 196,3 trilyon dolara geriledi. Düşüşte, şirket hisseleri ve borçlanma araçlarındaki değer kaybı etkili oldu.",
     "ss": null,
-    "u": "https://www.bloomberght.com/tofas-iki-suv-uretimi-icin-stellantis-ile-sozlesme-imzaladi-3797209",
-    "ts": 1796845980000,
+    "u": "https://www.bloomberght.com/abd-de-hanehalki-serveti-1-5-yil-sonra-ilk-kez-azaldi-3797367",
+    "ts": 1796927363000,
     "tags": []
    },
    {
-    "t": "Fed yılı faiz artışıyla kapattı",
+    "t": "Burgan Bank/Bozkurt: Dijital bankacılıkta müşteri sayımız %54 arttı",
     "tt": null,
-    "s": "Amerikan Merkez Bankası (Fed) yılın son toplantısından çıkan faiz kararını açıkladı. Banka piyasa beklentileri doğrultusunda faizi 25 baz puan artırdı.",
+    "s": "Türkiye Bankalar Birliği verilerine göre, 2021 yılında bankacılık sektöründe yüzde 24 olan dijital kanallardan müşteri edinim oranı 2026 yılında yüzde 59'a yükseldi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/fed-yili-faiz-artisiyla-kapatti-3797170",
-    "ts": 1796841284000,
+    "u": "https://www.bloomberght.com/burgan-bankbozkurt-dijital-bankacilikta-musteri-sayimiz-54-artti-3797366",
+    "ts": 1796925981000,
     "tags": []
    }
   ]
