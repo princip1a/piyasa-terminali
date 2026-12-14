@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T23:35:52.028501+00:00",
+ "generated": "2026-12-14T10:58:24.616323+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -24,44 +24,44 @@
   },
   {
    "n": "VIX",
-   "p": 23.25,
-   "c": -11.36,
-   "d": -2.98,
+   "p": 23.79,
+   "c": 2.32,
+   "d": 0.54,
    "k": "idx"
   },
   {
    "n": "Altın",
-   "p": 3756.6,
-   "c": 0.34,
-   "d": 12.9,
+   "p": 3705.4,
+   "c": -1.02,
+   "d": -38.3,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 43.985,
-   "c": 1.6,
-   "d": 0.693,
+   "p": 42.74,
+   "c": -1.28,
+   "d": -0.552,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 77.28,
-   "c": 0.1,
-   "d": 0.08,
+   "p": 78.42,
+   "c": 1.58,
+   "d": 1.22,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 83.23,
-   "c": -1.82,
-   "d": -1.54,
+   "p": 86.08,
+   "c": 1.55,
+   "d": 1.31,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 105.506,
-   "c": -0.0,
-   "d": -0.004,
+   "p": 105.722,
+   "c": 0.2,
+   "d": 0.212,
    "k": "idx"
   },
   {
@@ -73,48 +73,48 @@
   },
   {
    "n": "USD/TRY",
-   "p": 51.2067,
-   "c": 0.04,
-   "d": 0.023,
+   "p": 51.2273,
+   "c": 0.08,
+   "d": 0.043,
    "k": "idx"
   },
   {
    "n": "BIST 100",
-   "p": 10775.95,
-   "c": -0.59,
-   "d": -63.55,
+   "p": 10856.67,
+   "c": 0.75,
+   "d": 80.67,
    "k": "idx"
   }
  ],
  "crypto": [
   {
    "n": "BTC",
-   "p": 47702,
-   "c": 0.33,
+   "p": 46839,
+   "c": -1.73,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1472.08,
-   "c": 1.04,
+   "p": 1453.76,
+   "c": -1.24,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 57.52,
-   "c": 0.85,
+   "p": 57.21,
+   "c": -0.43,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.786612,
-   "c": 1.32,
+   "p": 0.775579,
+   "c": -0.71,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 449.77,
-   "c": 0.14,
+   "p": 444.57,
+   "c": -1.42,
    "k": "usd"
   }
  ],
@@ -434,52 +434,7 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap",
-    "tt": "ABD Hisse Senedi Vadeli İşlemleri Yüksekte Açıldı, Petrol Kayıpları Tutuyor: Piyasalar İyileşiyor",
-    "s": "US equity-index futures advanced alongside their Asian peers as technology stocks looked to extend a rebound, even as doubts over the sustainability of the artificial intelligence boom lingered. Oil steadied after tumbling on Friday.",
-    "ss": "ABD hisse senedi endeksi vadeli işlemleri, yapay zeka patlamasının sürdürülebilirliğine ilişkin şüphelerin sürmesine rağmen teknoloji hisselerinin toparlanmayı sürdürmesi nedeniyle Asyalı emsalleriyle birlikte yükseldi. Petrol Cuma günkü düşüşün ardından yatay seyrediyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
-    "ts": 1797199580000,
-    "tags": []
-   },
-   {
-    "t": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
-    "tt": "CICC Bests Morgan Stanley, Goldman, Hong Kong'un En İyi Dealmaker'ı",
-    "s": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities. Now, that ideological pivot has helped put the firm on top of offshore dealmaking for the first time in two decades.",
-    "ss": "Çin'in Wall Street tarzı kapitalizmdeki en cesur deneyi olarak doğan China International Capital Corp., son yıllarını Komünist Parti öncelikleri etrafında yeniden şekillendirerek geçirdi. Bu ideolojik eksen, yirmi yıldır ilk kez firmanın offshore anlaşmalarda zirveye çıkmasına yardımcı oldu.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
-    "ts": 1797202800000,
-    "tags": []
-   },
-   {
-    "t": "Australia Mulls Tighter Regulations for Private Credit Funds",
-    "tt": "Avustralya Özel Kredi Fonları İçin Daha Sıkı Düzenlemeler Üzerinde Çalışıyor",
-    "s": "Australia’s corporate regulator has unveiled stricter proposals for private credit funds in an effort to crackdown on misleading investor claims and to improve transparency across the embattled sector.",
-    "ss": "Avustralya'nın kurumsal düzenleyici kurumu, yanıltıcı yatırımcı iddialarını engellemek ve zor durumdaki sektörde şeffaflığı artırmak amacıyla özel kredi fonları için daha katı teklifler açıkladı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
-    "ts": 1797200948000,
-    "tags": []
-   },
-   {
-    "t": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
-    "tt": "Trump G20 Gösterisi İstiyordu Ama Büyük Anlaşmalara İlişkin Umutlar Sönüyor",
-    "s": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
-    "ss": "Florida'da uzun zamandır planlanan 20'li Grup zirvesi, Başkan Donald Trump'ın emlak imparatorluğunu sergileyen ve geçen ay Çin'in Asya-Pasifik ekonomik forumunu gölgede bırakacak tarihi bir toplantıya yönelik büyük hedeflerini karşılamaya çalışıyor. Josh Wingrove bildiriyor. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
-    "ts": 1797192061000,
-    "tags": []
-   },
-   {
-    "t": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
-    "tt": "Avustralya'nın \"Dul Bırakan\" Ticareti Bankaları Açığa Çıkaranları Yine Etkiledi",
-    "s": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
-    "ss": "Avustralya'nın son yıllardaki en kötü konut çöküşünü ülkenin ipotekli konut kredisine bağımlı bankalarına zarar vermek için kullanan açığa satış yapanlar, kötü şöhretli \"dul bırakan\" ticaretin tekrarı nedeniyle bu yıl büyük ölçüde hayal kırıklığına uğradı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
-    "ts": 1797192056000,
-    "tags": []
-   },
-   {
-    "t": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+    "t": "Calls to ‘Sell America’ Give Way to Global Dollar Rush",
     "tt": "'Amerika'yı sat' çağrıları küresel çapta dolara hücuma yol açtı",
     "s": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
     "ss": "\"Amerika'yı Sat\" ticaretinin küresel piyasalarda seyrini sürdürmesinden ve dolar hegemonyasının sona ermesine ilişkin ciddi uyarıları tetiklemesinden bir yıl sonra, dolar yeni bir yıla hızla giriyor.",
@@ -490,39 +445,89 @@
     ]
    },
    {
-    "t": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
-    "tt": "Irak, Petrol Kotasındaki Çıkmaza Rağmen OPEC Üyesi Olarak Kalacağını Söyledi",
-    "s": "Iraq is holding more negotiations with OPEC over its desire to ramp up production and raise export quotas, reiterating that it will not part ways with the oil cartel over a protracted deadlock on the matter.",
-    "ss": "Irak, üretimi artırma ve ihracat kotalarını artırma arzusu konusunda OPEC ile daha fazla müzakere yürütüyor ve bu konuda uzun süren bir çıkmaz nedeniyle petrol karteliyle yollarını ayırmayacağını yineledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
-    "ts": 1797191472000,
+    "t": "The Big Problem With the US Housing Market",
+    "tt": "ABD Konut Piyasasının Büyük Sorunu",
+    "s": "“Marry the house, date the rate” was once popular advice for US homebuyers. But with mortgage rates above 7%, that strategy hasn't worked for everyone. Bloomberg explains why America's housing market is stuck – and who’s getting squeezed. (Source: Bloomberg)",
+    "ss": "\"Evle evlen, fiyatı belirle\" bir zamanlar ABD'li ev alıcıları için popüler bir tavsiyeydi. Ancak ipotek oranlarının yüzde 7'nin üzerinde olması nedeniyle bu strateji herkes için işe yaramadı. Bloomberg, Amerika konut piyasasının neden sıkıştığını ve kimin sıkıştığını açıklıyor. (Kaynak: Bloomberg)",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-14/the-big-problem-with-the-us-housing-market-video",
+    "ts": 1797246063000,
     "tags": []
    },
    {
-    "t": "Somali Airlines Aircraft Arrive in Mogadishu Ahead of Relaunch",
-    "tt": "Somali Havayolları Uçağı Yeniden Uçuş Öncesi Mogadişu'ya Vardı",
-    "s": "Three Somali Airlines aircraft landed at Mogadishu’s Aden Adde International Airport on Sunday as Somalia seeks to revive its national carrier, which has been grounded since the outbreak of civil war 35 years ago, state broadcaster SNTV reported.",
-    "ss": "Devlet yayın kuruluşu SNTV'nin haberine göre, Somali, 35 yıl önce iç savaşın başlamasından bu yana yere indirilen ulusal havayolunu yeniden canlandırmaya çalışırken, üç Somali Havayolları uçağı Pazar günü Mogadişu'nun Aden Adde Uluslararası Havaalanına indi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch",
-    "ts": 1797180990000,
+    "t": "Aluminum Squeeze Deepens as One-Month Borrowing Cost Hits 10%",
+    "tt": "Bir Aylık Borçlanma Maliyeti %10'a Ulaşırken Alüminyum Sıkışması Derinleşiyor",
+    "s": "The supply squeeze that’s sparked turmoil in the aluminum industry is intensifying, with a key one-month spread surging to new highs even after the London Metal Exchange intervened in the market for a second time in a bid to maintain order.",
+    "ss": "Alüminyum sektöründe çalkantıya yol açan arz sıkışıklığı yoğunlaşıyor; Londra Metal Borsası'nın düzeni korumak amacıyla piyasaya ikinci kez müdahale etmesinden sonra bile bir aylık önemli fark yeni zirvelere çıkıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze",
+    "ts": 1797218832000,
     "tags": []
    },
    {
-    "t": "G20 in Miami, Lutnick in the Hot Seat",
-    "tt": "G20 Miami'de, Lutnick Sıcak Koltukta",
-    "s": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Dan Tannebaum, Oliver Wyman, Global Head of Geostrategy Practice, Michelle Meyer, MasterCard Econom",
-    "ss": "Piyasalar kapanınca haberler bitmiyor. Sunucular David Gura, Christina Ruffini ve Lisa Mateo, hafta sonunun en büyük manşetleri olan New York'tan CANLI yayına netlik, bağlam ve biraz mizah getiriyor. Dan Tannebaum, Oliver Wyman, Küresel Jeostrateji Uygulaması Başkanı, Michelle Meyer, MasterCard Econom katıldı",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video",
-    "ts": 1797179946000,
+    "t": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
+    "tt": "Goldman's Bell, Avrupa Piyasaları İçin Enflasyonu Soğutmanın Anahtarı Olduğunu Söyledi",
+    "s": "Sharon Bell, senior European equity strategist at Goldman Sachs, discusses the outlook for European markets. “If inflation trends down next year, and we do expect it to, then I think that will be super supportive both of the rates market and of the equity market,” Bell tells Bloomberg Television. (S",
+    "ss": "Goldman Sachs'ın kıdemli Avrupa sermaye stratejisti Sharon Bell, Avrupa piyasalarının görünümünü tartışıyor. Bell, Bloomberg Televizyonu'na yaptığı açıklamada, \"Enflasyonun gelecek yıl düşme eğilimi göstermesi halinde ki biz de öyle olmasını bekliyoruz, o zaman bunun hem faiz piyasası hem de hisse senedi piyasası için son derece destekleyici olacağını düşünüyorum\" dedi. (S",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
+    "ts": 1797245689000,
     "tags": []
    },
    {
-    "t": "Bookmarked: News Stories On Our Reading List",
-    "tt": "Favorilere Eklendi: Okuma Listemizdeki Haberler",
-    "s": "Join hosts David Gura, Lisa Mateo and Alexis Christoforous on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)",
-    "ss": "Geçtiğimiz hafta dikkatlerini çeken hikayeleri paylaştıkları Bookmarked için Bloomberg Bu Hafta Sonu'nda sunucular David Gura, Lisa Mateo ve Alexis Christoforous'a katılın. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
-    "ts": 1797177611000,
+    "t": "Stocks Rise With Another Week of Tests in Store: Markets Wrap",
+    "tt": "ABD Hisse Senedi Vadeli İşlemleri Yüksekte Açıldı, Petrol Kayıpları Tutuyor: Piyasalar İyileşiyor",
+    "s": "US stock futures rose in cautious trading at the start of another event-packed week that will test whether beaten-down technology shares can stage a year-end recovery.",
+    "ss": "ABD hisse senedi endeksi vadeli işlemleri, yapay zeka patlamasının sürdürülebilirliğine ilişkin şüphelerin sürmesine rağmen teknoloji hisselerinin toparlanmayı sürdürmesi nedeniyle Asyalı emsalleriyle birlikte yükseldi. Petrol Cuma günkü düşüşün ardından yatay seyrediyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+    "ts": 1797199580000,
+    "tags": [
+     "BTC ▲",
+     "Altcoin ▲"
+    ]
+   },
+   {
+    "t": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
+    "tt": "Hong Kong Borsası Mart'ta Yerel Dolar-Yuan Vadeli İşlemlerini Başlatacak",
+    "s": "Hong Kong plans to introduce futures contracts on the local dollar against the offshore yuan from March 1, expanding its currency hedging products as the city seek to strengthen its role as an offshore yuan hub.",
+    "ss": "Hong Kong, 1 Mart'tan itibaren offshore yuan karşısında yerel dolar üzerinden vadeli işlem sözleşmeleri başlatmayı planlıyor ve şehir offshore yuan merkezi olarak rolünü güçlendirmeye çalışırken para birimi riskten korunma ürünlerini genişletiyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
+    "ts": 1797242029000,
+    "tags": [
+     "DXY ▲"
+    ]
+   },
+   {
+    "t": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand",
+    "tt": "Dolar, Yüksek Oranların Yakıt Talebi Olarak Ayıları Şaşırtıyor",
+    "s": "Greenback has racked up its longest winning streak in two years.",
+    "ss": "Greenback son iki yılın en uzun galibiyet serisini yakaladı.",
+    "u": "https://www.bloomberg.com/news/newsletters/2026-12-14/the-dollar-is-confounding-bears-as-higher-rates-fuel-demand",
+    "ts": 1797245134000,
+    "tags": []
+   },
+   {
+    "t": "Emerging-Market Stocks Rebound on Tech Rally, Currencies Weaken",
+    "tt": "Gelişen Piyasa Hisse Senetleri Teknolojideki Yükselişle Yükseldi, Para Birimleri Zayıfladı",
+    "s": "Emerging-market stocks rose on Monday, recovering some of last week’s losses as investors bought beaten-down technology shares, while most currencies traded weaker.",
+    "ss": "Gelişmekte olan piyasa hisse senetleri Pazartesi günü yükseldi ve yatırımcıların gerileyen teknoloji hisselerini satın alması ve çoğu para biriminin zayıf işlem görmesi ile geçen haftaki kayıplarının bir kısmını telafi etti.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+    "ts": 1797227576000,
+    "tags": []
+   },
+   {
+    "t": "French Premier Survives No-Confidence Vote in Boost for Budget",
+    "tt": "Fransa Başbakanı Bütçe Artışındaki Güven Oylamasından Sağ Çıktı",
+    "s": "French Prime Minister Sébastien Lecornu survived the first of four no-confidence votes on Monday, remaining on track to adopt a 2027 budget after Marine Le Pen’s far-right party backed off threats to topple the government.",
+    "ss": "Fransa Başbakanı Sébastien Lecornu Pazartesi günü yapılan dört güven oylamasının ilkinden sağ kurtuldu ve Marine Le Pen'in aşırı sağ partisinin hükümeti devirme tehditlerine karşı geri adım atmasının ardından 2027 bütçesini kabul etme yolunda ilerlemeyi sürdürdü.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
+    "ts": 1797243962000,
+    "tags": []
+   },
+   {
+    "t": "Hermès Gets Rare Sell Call as Barclays Sees More Pain for Luxury",
+    "tt": "Barclays Lüksün Daha Fazla Acı Görmesiyle Hermès Nadir Satış Çağrısı Aldı",
+    "s": "A tough year for Europe’s luxury-goods stocks is unlikely to get any better in 2027, according to Barclays Plc analysts, who cut their view on the industry to negative and downgraded two sector bellwethers.",
+    "ss": "Barclays Plc analistleri, Avrupa'nın lüks mal stokları için zorlu bir yılın 2027'de daha iyiye gitmesinin beklenmediğini söylüyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-14/hermes-gets-rare-sell-call-as-barclays-sees-more-pain-for-luxury",
+    "ts": 1797243932000,
     "tags": []
    }
   ],
@@ -626,6 +631,33 @@
   ],
   "MarketWatch": [
    {
+    "t": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "tt": "'Çok stresliyim': Eşim 450.000 dolarlık bir ev almak istiyor ama üç çocuğumuz var ve nakit olarak sadece 80.000 dolarımız var. Kim haklı?",
+    "s": "“She makes $40,000 a year, and I make close to $150,000.”",
+    "ss": "\"O yılda 40.000 dolar kazanıyor ve ben de 150.000 dolara yakın kazanıyorum.\"",
+    "u": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "ts": 1797243300000,
+    "tags": []
+   },
+   {
+    "t": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+    "tt": "Nadir bir Nasdaq-100 modeli 1990'dan bu yana yalnızca dört ayı piyasasında ortaya çıktı ve şimdi Apple bile çöküş belirtileri gösteriyor",
+    "s": "The Nasdaq 100’s done this before – and it meant a sell-off 100% of the time",
+    "ss": "Nasdaq 100 bunu daha önce de yapmıştı ve bu, %100 satış anlamına geliyordu",
+    "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+    "ts": 1797242640000,
+    "tags": []
+   },
+   {
+    "t": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+    "tt": "Bir tahvilin Triple-A diliminin Wall Street'in en güvenli bahisi olduğu düşünülüyor. Sorunlu bir Syracuse alışveriş merkezi bunun aksini kanıtlıyor.",
+    "s": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
+    "ss": "Syracuse'daki Destiny USA alışveriş merkezi tarafından desteklenen 430 milyon dolarlık ticari mülkiyet tahvilinin beş ana sınıfının tümü, geliştiricisi Pyramid Management Group tarafından silindi.",
+    "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+    "ts": 1797241740000,
+    "tags": []
+   },
+   {
     "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
     "tt": "'Tam zamanlı çalışıyorum': Ayda 4.000 dolar gelirim ve 146.000 dolar borcum var. 69 yaşında kendimi bu çukurdan nasıl çıkarabilirim?",
     "s": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
@@ -687,222 +719,189 @@
     "u": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
     "ts": 1797174000000,
     "tags": []
-   },
-   {
-    "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-    "tt": "Piyasalar daha sıkı Fed politikasının ekonomik büyümeyi boğacağından korkuyor. Bu göstergeler bunun zaten gerçekleştiğini gösteriyor.",
-    "s": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
-    "ss": "Finansal piyasalar ABD ekonomisinin dayanıklılığına ilişkin çeşitli uyarı işaretleri veriyor.",
-    "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "ts": 1797170400000,
-    "tags": []
-   },
-   {
-    "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-    "tt": "İran savaşı Amerikalı ailelere kişi başı 2.340 dolara mal oluyor. Fed'in faiz artırımı işleri daha da kötüleştirebilir.",
-    "s": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-    "ss": "Amerikalılar, İran savaşının başlamasından bu yana benzin pompasında, markette ve hemen hemen her yerde enflasyonu hissettiler.",
-    "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-    "ts": 1797105000000,
-    "tags": [
-     "DXY ▲",
-     "Altın ▼",
-     "Gümüş ▼",
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
-   },
-   {
-    "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-    "tt": "65 yaş üstü mü? Bu vergi indirimiyle Roth'a geçmek için 2 yılınız kaldı.",
-    "s": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-    "ss": "Dönüşüme karşı davada, süresi dolan vergi indirimi ve gelecekte hangi vergi oranlarının olabileceği göz ardı ediliyor",
-    "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-    "ts": 1797102960000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner",
-    "tt": "Greer, ABD-Çin Yapay Zeka Diyalogunun Trump-Xi Yemeğinden Günler Önce Durması Nedeniyle Pekin'in Çip Tehditlerini Omuz silkti",
-    "s": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner On Tuesday evening in Florida, Donald Trump and Xi Jinping will sit down to dinner for their fourth in-person meeting in twelve months, something no American and Chinese presidents have ever managed. T",
-    "ss": "ABD-Çin Yapay Zeka Diyalogu Trump-Xi Yemeğinden Günler Önce Durduğunda Greer, Pekin'in Çip Tehditlerini Silkiyor Salı akşamı Florida'da Donald Trump ve Xi Jinping, on iki ay içinde dördüncü yüz yüze toplantıları için akşam yemeğine oturacaklar; bu, hiçbir Amerikan ve Çin başkanının başaramadığı bir şey. T",
-    "u": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner",
-    "ts": 1797205200000,
+    "t": "\"Most Productive Economy... Angriest Population\": VP Vance's Stark Warning To CEOs",
+    "tt": "\"En Üretken Ekonomi... En Öfkeli Nüfus\": Başkan Yardımcısı Vance'in CEO'lara Sert Uyarısı",
+    "s": "\"Most Productive Economy... Angriest Population\": VP Vance's Stark Warning To CEOs Authored by Emel Akan via The Epoch Times , Vice President JD Vance told top business executives on Saturday that President Donald Trump has won the national debate over globalism , as Washington increasingly backs hi",
+    "ss": "\"En Üretken Ekonomi... Öfkeli Nüfus\": Başkan Yardımcısı Vance'in CEO'lara Sert Uyarısı Emel Akan tarafından The Epoch Times aracılığıyla yazılan Başkan Yardımcısı JD Vance, Cumartesi günü üst düzey şirket yöneticilerine, Washington'un küreselleşme konusundaki ulusal tartışmayı Başkan Donald Trump'ın kazandığını ve Washington'un giderek daha fazla desteklediğini söyledi.",
+    "u": "https://www.zerohedge.com/economics/most-productive-economy-angriest-population-vp-vances-stark-warning-ceos",
+    "ts": 1797245100000,
     "tags": []
    },
    {
-    "t": "\"A Special Place In Hell\": NYU Psychologist Blasts Meta Over Quietly Abandoned Study Showing 1 Week Off Facebook Cut Depression",
-    "tt": "\"Cehennemde Özel Bir Yer\": NYU Psikoloğu, Facebook'tan 1 Hafta Uzak Kalmanın Depresyonu Kestiğini Gösteren Sessizce Terk Edilen Çalışma Üzerine Metayı Patlattı",
-    "s": "\"A Special Place In Hell\": NYU Psychologist Blasts Meta Over Quietly Abandoned Study Showing 1 Week Off Facebook Cut Depression Jonathan Haidt, the NYU social psychologist who wrote The Anxious Generation , says Meta ran an experiment showing that a week off social media brings down anxiety and depr",
-    "ss": "\"Cehennemde Özel Bir Yer\": NYU Psikoloğu, Facebook'tan 1 Hafta Uzak Durmanın Depresyonu Azalttığını Gösteren Sessizce Terk Edilen Çalışma Üzerine Meta'yı Patlattı The Anxious Generation'ı yazan NYU sosyal psikoloğu Jonathan Haidt, Meta'nın sosyal medyaya bir hafta ara vermenin kaygı ve depresyonu azalttığını gösteren bir deney yaptığını söylüyor",
-    "u": "https://www.zerohedge.com/technology/special-place-hell-nyu-psychologist-blasts-meta-over-quietly-abandoned-study-showing-1",
-    "ts": 1797203700000,
+    "t": "The End Of The US Rideshare Duopoly Has Arrived",
+    "tt": "ABD Araç Paylaşımı Duopolünün Sonu Geldi",
+    "s": "The End Of The US Rideshare Duopoly Has Arrived The 15-year ridesharing duopoly in the US, dominated by Uber Technologies and Lyft, is reaching a critical inflection point as Tesla's Robotaxi and Alphabet's Waymo accelerate disruption, with their respective autonomous ride-hailing services ramping u",
+    "ss": "ABD Araç Paylaşımı İkilisinin Sonu Geldi ABD'de Uber Technologies ve Lyft'in hakimiyetindeki 15 yıllık araç paylaşımı ikilisi, Tesla'nın Robotaxi ve Alphabet'in Waymo'su, ilgili otonom araç çağırma hizmetleriyle birlikte kesintileri hızlandırırken kritik bir dönüm noktasına ulaşıyor.",
+    "u": "https://www.zerohedge.com/technology/end-us-rideshare-duopoly-has-arrived",
+    "ts": 1797242400000,
     "tags": []
    },
    {
-    "t": "Feds Found Nearly 6,000 Ineligible Noncitizens In Federal Housing. A Boston Judge Just Blocked The Fix",
-    "tt": "Federaller, Federal Konutlarda Yaklaşık 6.000 Uygun Olmayan Vatandaş Buldu. Boston'lu bir yargıç düzeltmeyi engelledi",
-    "s": "Feds Found Nearly 6,000 Ineligible Noncitizens In Federal Housing. A Boston Judge Just Blocked The Fix Authored by Bill Pan via The Epoch Times , A federal judge in Boston has temporarily blocked a Trump administration rule that would end most prorated federal rental assistance for households that i",
-    "ss": "Federaller, Federal Konutlarda Yaklaşık 6.000 Uygun Olmayan Vatandaş Buldu. Boston'lu Bir Yargıç, Bill Pan'ın The Epoch Times aracılığıyla Yazdığı Düzeltmeyi Az Önce Engelledi Boston'daki bir federal yargıç, Trump yönetiminin, sahip olduğum haneler için eşit oranlı federal kira yardımını sona erdirecek bir kuralını geçici olarak engelledi.",
-    "u": "https://www.zerohedge.com/political/feds-found-nearly-6000-ineligible-noncitizens-federal-housing-boston-judge-just-blocked",
-    "ts": 1797202200000,
+    "t": "Giuffre's Unheard Tapes Describe Sex Act On Andrew In Epstein's \"Dungeon\" When She Was 17",
+    "tt": "Giuffre'nin Duyulmamış Kasetleri, Andrew'un 17 Yaşındaki Epstein'in \"Zindan\"ındaki Seks Eylemini Anlatıyor",
+    "s": "Giuffre's Unheard Tapes Describe Sex Act On Andrew In Epstein's \"Dungeon\" When She Was 17 Virginia Giuffre described, in graphic detail, performing a sex act on Andrew Mountbatten-Windsor inside a room at Jeffrey Epstein's Manhattan townhouse that she called \"the dungeon,\" when she was 17, in 2011 i",
+    "ss": "Giuffre'nin Duyulmamış Kasetleri, Epstein'ın \"Zindan\"ında 17 Yaşında Andrew'un Seks Eylemini Anlatıyor Virginia Giuffre, 2011'de 17 yaşındayken Jeffrey Epstein'ın Manhattan'daki konağında \"zindan\" adını verdiği bir odada Andrew Mountbatten-Windsor'a seks eylemi gerçekleştirdiğini grafik ayrıntılarıyla anlattı.",
+    "u": "https://www.zerohedge.com/political/giuffres-unheard-tapes-describe-sex-act-andrew-epsteins-dungeon-when-she-was-17",
+    "ts": 1797239700000,
     "tags": []
    },
    {
-    "t": "Watch: Mamdani Says Murder Of Asian Chef Wasn't A Hate Crime",
-    "tt": "İzle: Mamdani Asyalı Şef Cinayetinin Nefret Suçu Olmadığını Söyledi",
-    "s": "Watch: Mamdani Says Murder Of Asian Chef Wasn't A Hate Crime New York City Mayor Zohran Mamdani said Sunday that there is no evidence the subway killing of Chinese immigrant chef Jie Cai \"Jacky\" Liang was a hate crime , and put the 18-month ceiling facing the youngest suspect on state law rather tha",
-    "ss": "İzle: Mamdani, Asyalı Şefin Cinayetinin Nefret Suçu Olmadığını Söyledi New York Belediye Başkanı Zohran Mamdani Pazar günü yaptığı açıklamada, Çinli göçmen şef Jie Cai \"Jacky\" Liang'ın metroda öldürülmesinin nefret suçu olduğuna dair hiçbir kanıt bulunmadığını söyledi ve eyalet hukukunda en genç şüpheliye 18 aylık tavan sınırı koydu.",
-    "u": "https://www.zerohedge.com/political/watch-mamdani-says-murder-asian-chef-wasnt-hate-crime",
-    "ts": 1797200700000,
+    "t": "Nothing Organic About It: Germany's Woke-Industrial Complex Stages 40-City Protests After AfD's Historic Win",
+    "tt": "Organik Hiçbir Şey Yok: Almanya'nın Woke-Endüstriyel Kompleksi, AfD'nin Tarihi Zaferinin Ardından 40 Şehirde Protestolar Düzenledi",
+    "s": "Nothing Organic About It: Germany's Woke-Industrial Complex Stages 40-City Protests After AfD's Historic Win Germany's left took to the streets on Saturday, days after the Alternative for Germany (AfD) won its first state government, with protests in more than 40 cities demanding proceedings to ban ",
+    "ss": "Organik Hiçbir Şey Yok: Almanya'nın Woke-Endüstriyel Kompleksi, AfD'nin Tarihi Zaferinin Ardından 40 Şehirde Protesto Düzenledi Almanya için Alternatif'in (AfD) ilk eyalet hükümetini kazanmasından günler sonra, Almanya solu Cumartesi günü sokaklara çıktı ve 40'tan fazla şehirde yasağın kaldırılması talebiyle protestolar düzenlendi",
+    "u": "https://www.zerohedge.com/geopolitical/nothing-organic-about-it-germanys-woke-industrial-complex-stages-40-city-protests",
+    "ts": 1797237000000,
     "tags": []
    },
    {
-    "t": "San Diego ADU Craze Gone Wrong: Homeowners Stuck Paying Off Millions In Loans On Backyard Homes That Were Never Built",
-    "tt": "San Diego ADU Çılgınlığı Yanlış Gitti: Ev Sahipleri Hiç İnşa Edilmemiş Arka Bahçe Evlerine Milyonlarca Dolarlık Kredi Ödemek Zorunda Kaldı",
-    "s": "San Diego ADU Craze Gone Wrong: Homeowners Stuck Paying Off Millions In Loans On Backyard Homes That Were Never Built A federal grand jury has indicted the founder of a Chula Vista, California backyard-home builder that took money from about 150 clients but built fewer than 50 of their units , leavi",
-    "ss": "San Diego ADU Çılgınlığı Yanlış Gitti: Ev Sahipleri, Hiç İnşa Edilmemiş Arka Bahçe Evlerine Milyonlarca Dolarlık Kredi Ödemek Zorunda Kaldı Federal büyük jüri, yaklaşık 150 müşteriden para alan ancak 50'den az ünite inşa eden Chula Vista, Kaliforniya'daki arka bahçeli ev inşaatçısının kurucusunu suçladı.",
-    "u": "https://www.zerohedge.com/personal-finance/san-diego-adu-craze-gone-wrong-homeowners-stuck-paying-millions-loans-backyard",
-    "ts": 1797197700000,
+    "t": "UK Pensioner, 69, Charged For Watching 'Murder, She Wrote' On A Non-BBC Channel",
+    "tt": "69 Yaşındaki İngiliz Emekli, BBC Dışı Bir Kanalda 'Cinayet Yazdı' Dizisini İzlediği İçin Suçlandı",
+    "s": "UK Pensioner, 69, Charged For Watching 'Murder, She Wrote' On A Non-BBC Channel A 69-year-old pensioner who told TV Licensing officers she had been hospitalized after a nervous breakdown, and could barely afford the fee on her small pension, was interviewed under caution in her own home and charged ",
+    "ss": "69 yaşındaki İngiliz Emekli, BBC Dışı Bir Kanalda 'Cinayet Yazdı' İzlediği İçin Suçlandı TV Lisanslama görevlilerine sinir krizi geçirdikten sonra hastaneye kaldırıldığını ve küçük emekli maaşının ücretini zar zor karşılayabildiğini söyleyen 69 yaşındaki emekli, kendi evinde ihtiyatlı bir şekilde sorguya çekildi ve suçlandı",
+    "u": "https://www.zerohedge.com/political/uk-pensioner-69-charged-watching-murder-she-wrote-non-bbc-channel",
+    "ts": 1797234300000,
     "tags": []
    },
    {
-    "t": "Texas School Forced To Confirm It Has No 'Basement Strip Club' After Illegal Alien's Truck Rampage",
-    "tt": "Teksas Okulu, Yasadışı Uzaylıların Kamyon Saldırısından Sonra 'Bodrumdaki Striptiz Kulübü'nün Olmadığını Doğrulamak Zorunda Kaldı",
-    "s": "Texas School Forced To Confirm It Has No 'Basement Strip Club' After Illegal Alien's Truck Rampage Authored by Steve Watson via Modernity , A 44-year-old Mexican illegal who drove a pickup truck through the front doors of a San Antonio elementary school while claiming he was exposing an underground ",
-    "ss": "Texas Okulu, Yasadışı Uzaylıların Kamyon Saldırısından Sonra 'Bodrumdaki Striptiz Kulübü' Olmadığını Doğrulamak Zorunda Kaldı Steve Watson via Modernity, 44 yaşındaki Meksikalı bir kaçak, bir yeraltı tünelini ifşa ettiğini iddia ederek San Antonio'daki bir ilkokulun ön kapısına kamyonet sürdü",
-    "u": "https://www.zerohedge.com/political/texas-school-forced-confirm-it-has-no-basement-strip-club-after-illegal-aliens-truck",
-    "ts": 1797196200000,
+    "t": "Russia's Largest LNG Producer Turns To China Ahead Of EU Import Ban",
+    "tt": "Rusya'nın En Büyük LNG Üreticisi AB İthalat Yasağı Öncesi Çin'e Döndü",
+    "s": "Russia's Largest LNG Producer Turns To China Ahead Of EU Import Ban Authored by Irina Slav via OilPrice.com , Novatek, Russia's largest LNG producer, is in talks with Chinese companies for redirecting gas flows east from west after the European Union imposes a ban on purchases of Russian liquefied g",
+    "ss": "Rusya'nın En Büyük LNG Üreticisi, AB İthalat Yasağı Öncesi Çin'e Dönüyor Irina Slav, OilPrice.com aracılığıyla Rusya'nın en büyük LNG üreticisi Novatek, Avrupa Birliği'nin Rusya'dan sıvılaştırılmış gaz alımına yasak getirmesinin ardından gaz akışını batıdan doğuya yönlendirmek için Çinli şirketlerle görüşüyor",
+    "u": "https://www.zerohedge.com/energy/russias-largest-lng-producer-turns-china-ahead-eu-import-ban",
+    "ts": 1797231600000,
     "tags": []
    },
    {
-    "t": "Shopify CEO Warns Powerful AI Doom 'Cult' Is Sabotaging Efforts To Make AI Safer",
-    "tt": "Shopify CEO'su, Güçlü Yapay Zeka Doom 'Tarikatının' Yapay Zekayı Daha Güvenli Hale Getirme Çabalarını Sabote Ettiği Uyardı",
-    "s": "Shopify CEO Warns Powerful AI Doom 'Cult' Is Sabotaging Efforts To Make AI Safer Shopify co-founder and CEO Tobi Lütke took aim at the billionaire-backed effective altruism movement , drawing parallels between today's AI doom crusaders and the unlikely alliance of religious fundamentalists and bootl",
-    "ss": "Shopify CEO'su, Güçlü Yapay Zeka Doom 'Kültünün' Yapay Zekayı Daha Güvenli Hale Getirme Çabalarını Sabote Ettiği Uyardı Shopify'ın kurucu ortağı ve CEO'su Tobi Lütke, milyarderlerin desteklediği etkili fedakarlık hareketini hedef aldı ve günümüzün yapay zeka kıyamet savaşçıları ile dini kökten dinciler ve kaçakçıların alışılmadık ittifakı arasında paralellikler kurdu.",
-    "u": "https://www.zerohedge.com/ai/shopify-ceo-warns-powerful-ai-doom-cult-sabotaging-efforts-make-ai-safer",
-    "ts": 1797194700000,
+    "t": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028",
+    "tt": "Almanya Diğer Uyduları Bozabilecek Uydular İnşa Ediyor... Ve 2028'e Kadar Uçacaklar",
+    "s": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028 Germany has ordered its first satellites built to get close to other spacecraft and, if it comes to it, interfere with them. Berlin's defense and research ministries on Dec. 10 awarded contracts to two Berlin st",
+    "ss": "Almanya Diğer Uyduları Engelleyebilecek Uydular İnşa Ediyor... Ve 2028'de Uçuyor Almanya, ilk uydularının diğer uzay araçlarına yakınlaşacak ve yeri geldiğinde onlara müdahale edecek şekilde inşa edilmesini emretti. Berlin'in savunma ve araştırma bakanlıkları 10 Aralık'ta iki Berlin st.",
+    "u": "https://www.zerohedge.com/military/germany-building-satellites-can-disrupt-other-satellites-and-they-fly-2028",
+    "ts": 1797228000000,
     "tags": []
    },
    {
-    "t": "'Justice For Jacky' Protests Sweep America, But Something Was Noticeably Missing This Weekend",
-    "tt": "'Jacky İçin Adalet' Protestoları Amerika'yı kasıp kavurdu, ancak bu hafta sonu gözle görülür şekilde bir şeyler eksikti",
-    "s": "'Justice For Jacky' Protests Sweep America, But Something Was Noticeably Missing This Weekend More than 70 protests took place nationwide on Saturday following the horrifying beating of New York City chef Jacky Jie Cai Liang by black teenagers around Thanksgiving at a Brooklyn subway station that ul",
-    "ss": "'Jacky İçin Adalet' Protestoları Amerika'yı kasıp kavurdu, ancak bu hafta sonu gözle görülür şekilde bir şeyler eksikti New York City şefi Jacky Jie Cai Liang'ın Şükran Günü civarında Brooklyn metro istasyonunda siyahi gençler tarafından korkunç şekilde dövülmesinin ardından Cumartesi günü ülke çapında 70'ten fazla protesto düzenlendi.",
-    "u": "https://www.zerohedge.com/political/justice-jacky-protests-sweep-america-something-was-noticeably-missing-weekend",
-    "ts": 1797193200000,
+    "t": "I Had One Question For Putin About The 'Russia Is Losing' Myth... I Already Know His Answer",
+    "tt": "Putin'e 'Rusya Kaybediyor' Efsanesi Hakkında Bir Sorum Vardı... Cevabını Zaten Biliyorum",
+    "s": "I Had One Question For Putin About The 'Russia Is Losing' Myth... I Already Know His Answer Authored by Larry C. Johnson via Sonar21 , What I Wanted To Ask Putin Four Hours, One Unasked Question I sat in the hall in Moscow today for Vladimir Putin's traditional year-end press conference. It ran near",
+    "ss": "'Rusya Kaybediyor' Efsanesi Hakkında Putin'e Bir Sorum Vardı... Cevabını Zaten Biliyorum Larry C. Johnson tarafından Sonar21 aracılığıyla yazılmıştır, Putin'e Sormak İstediklerim Dört Saat, Sorulmamış Bir Soru Bugün Vladimir Putin'in geleneksel yıl sonu basın toplantısı için Moskova'daki salonda oturdum. Yakınına koştu",
+    "u": "https://www.zerohedge.com/geopolitical/i-had-one-question-putin-about-russia-losing-myth-i-already-know-his-answer",
+    "ts": 1797224400000,
     "tags": []
    },
    {
-    "t": "Massie Shreds FBI's Rapid Response Team Over FISA Abuses - Guess Whose Numbers Back Him Up",
-    "tt": "Massie, FISA Suiistimalleri Nedeniyle FBI'ın Hızlı Müdahale Ekibini Parçaladı - Tahmin Edin Kimin Numaraları Onu Destekliyor",
-    "s": "Massie Shreds FBI's Rapid Response Team Over FISA Abuses - Guess Whose Numbers Back Him Up Rep. Thomas Massie (R-KY) has taken his fight over FISA Section 702 straight to the FBI's own social media team. Rep. Thomas Massie, (R-Ky.) leaves the U.S. Capitol after the last votes of the week in Washingt",
-    "ss": "Massie, FISA Suiistimalleri Konusunda FBI'ın Hızlı Müdahale Ekibini Parçaladı - Tahmin Edin Kimin Numaraları Onu Destekliyor Temsilci Thomas Massie (R-KY), FISA Bölüm 702 ile ilgili mücadelesini doğrudan FBI'ın kendi sosyal medya ekibine taşıdı. Temsilci Thomas Massie, (R-Ky.) Washington'da haftanın son oylamalarının ardından ABD Kongre Binası'ndan ayrıldı",
-    "u": "https://www.zerohedge.com/political/massie-shreds-fbis-rapid-response-team-over-fisa-abuses-guess-whose-numbers-back-him",
-    "ts": 1797190200000,
+    "t": "\"This Is The Real Double Standard\": Chinese Internet Erupts Over Obama's Jacky Liang Silence",
+    "tt": "\"Bu Gerçek Çifte Standarttır\": Obama'nın Jacky Liang Sessizliği Üzerine Çin İnterneti Çıldırdı",
+    "s": "\"This Is The Real Double Standard\": Chinese Internet Erupts Over Obama's Jacky Liang Silence Barack Obama spent this week sharing his favorite books, movies and songs of the year and talking up \"trust\" at his foundation's Democracy Forum in Chicago. What he hasn't done is say a word in public about ",
+    "ss": "\"Bu Gerçek Çifte Standart\": Obama'nın Jacky Liang'ın Sessizliği Üzerine Çin İnterneti Patladı Barack Obama bu haftayı, Chicago'daki vakfının Demokrasi Forumu'nda yılın en sevdiği kitapları, filmleri ve şarkıları paylaşarak ve \"güven\"den bahsederek geçirdi. Yapmadığı şey ise kamuoyu önünde tek kelime etmek değil",
+    "u": "https://www.zerohedge.com/geopolitical/real-double-standard-chinese-internet-erupts-over-obamas-jacky-liang-silence",
+    "ts": 1797222600000,
     "tags": []
    },
    {
-    "t": "'Not A Gray Midget': New Pentagon UFO Files Include Email Insisting Alien Body Was Real, Taken To Minot",
-    "tt": "'Gri Bir Cüce Değil': Yeni Pentagon UFO Dosyaları, Uzaylı Cesedinin Gerçek Olduğu ve Minot'a Götürüldüğü Konusunda Israr Eden E-postayı İçeriyor",
-    "s": "'Not A Gray Midget': New Pentagon UFO Files Include Email Insisting Alien Body Was Real, Taken To Minot A 20-year-old email swept into the Pentagon's newest batch of UFO files claims a flying saucer went down near the Canadian border in the mid-1960s, and that the US got to the wreck first and took ",
-    "ss": "'Gri Cüce Değil': Yeni Pentagon UFO Dosyaları, Uzaylı Cesedinin Gerçek Olduğunu ve Minot'a Alındığını İddia Eden E-postayı İçeriyor Pentagon'un en yeni UFO dosyaları grubuna giren 20 yıllık bir e-posta, 1960'ların ortalarında Kanada sınırı yakınlarına bir uçan dairenin düştüğünü ve enkaza ilk önce ABD'nin ulaştığını ve onu götürdüğünü iddia ediyor",
-    "u": "https://www.zerohedge.com/technology/not-gray-midget-new-pentagon-ufo-files-include-email-insisting-alien-body-was-real-taken",
-    "ts": 1797188700000,
+    "t": "Iran Fumes After 'Impartial' UN Nuclear Chief Praises Attacks On Atomic Sites",
+    "tt": "İran, 'Tarafsız' BM Nükleer Şefinin Atom Sahalarına Yapılan Saldırıları Övmesinden Sonra Öfkelendi",
+    "s": "Iran Fumes After 'Impartial' UN Nuclear Chief Praises Attacks On Atomic Sites Via The Cradle On Saturda December, Iran's Permanent Mission in Vienna demanded that IAEA Director General Rafael Grossi condemn attacks on nuclear facilities, after he praised the US-Israeli 12-day war on Iran as a \"milit",
+    "ss": "İran, 'Tarafsız' BM Nükleer Şefinin Beşik Aracılığıyla Atom Sahalarına Yapılan Saldırıları Övdükten Sonra Öfkelendi Aralık Cumartesi günü, İran'ın Viyana'daki Daimi Misyonu, IAEA Genel Müdürü Rafael Grossi'nin, ABD-İsrail'in İran'a karşı yürüttüğü 12 günlük savaşını bir \"militan\" olarak övmesinin ardından, nükleer tesislere yapılan saldırıları kınamasını talep etti.",
+    "u": "https://www.zerohedge.com/geopolitical/iran-fumes-after-supposedly-impartial-iaea-chief-praises-attacks-its-nuclear-sites",
+    "ts": 1797219000000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
    {
-    "t": "AB, Körfez ülkeleriyle işbirliğini geliştirmek istiyor",
+    "t": "Alüminyumda tarihi arz sıkışıklığı",
     "tt": null,
-    "s": "Avrupa Birliği (AB), Körfez ülkeleriyle enerji, ticaret, dijital teknoloji, turizm ve eğitim alanlarında işbirliğini geliştirmek için yol haritası hazırlama çalışmalarına başladı.",
+    "s": "Alüminyum piyasasında arz sıkışması, Londra Metal Borsası'nın (LME) piyasa düzenini korumak amacıyla yaptığı ikinci müdahaleye rağmen kritik bir aylık fiyat makasının yeni zirvelere fırlamasıyla daha da şiddetlendi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/ab-korfez-ulkeleriyle-isbirligini-gelistirmek-istiyor-3797562",
-    "ts": 1797197916000,
+    "u": "https://www.bloomberght.com/aluminyumda-tarihi-arz-sikisikligi-3797599",
+    "ts": 1797244445000,
     "tags": []
    },
    {
-    "t": "Resmi Gazete'de bugün (14.12.2026)",
+    "t": "Fransız enerji sektöründe büyük satın alma",
     "tt": null,
-    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+    "s": "Yüzde 30'luk hissesini elinden çıkaran Fransız Engie'nin finansman borcu satıştan elde edilen gelirle 1,3 milyar euro azalacak.",
     "ss": null,
-    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561",
-    "ts": 1797195925000,
+    "u": "https://www.bloomberght.com/fransiz-gaz-depolama-devi-azinlik-hisselerini-satti--3797598",
+    "ts": 1797242322000,
     "tags": []
    },
    {
-    "t": "Süleyman Seba'nın mirası Akaretler'de yaşayacak",
+    "t": "Rusya'da Telegram ve YouTube'da reklam verenlere para ceza",
     "tt": null,
-    "s": "Promat Yönetim Kurulu Başkanı ve Beşiktaş Divan Kurulu Başkanı Ahmet Ürkmezgil, sanayicilik faaliyetlerinin yanı sıra kültürel mirasın korunmasına yönelik çalışmalarını sürdürüyor.",
+    "s": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/suleyman-seba-nin-mirasi-akaretler-de-yasayacak-3797560",
-    "ts": 1797184630000,
+    "u": "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-ceza-3797592",
+    "ts": 1797240769000,
     "tags": []
    },
    {
-    "t": "Özel okul sayısı artıyor, öğrenci azalıyor",
+    "t": "BMD Başkanı Öncel: Perakendede Kasım satışları Ekim'in gölgesinde kaldı",
     "tt": null,
-    "s": "Türkiye'de özel okul sayısı rekor seviyeye ulaşırken ekonomik koşulların gölgesinde bu okullarda eğitim gören öğrenci sayısı üç yıldır azalıyor.",
+    "s": "Birleşmiş Markalar Derneği Başkanı Sinan Öncel, Ekim ayında giyim ayakkabı, elektrik elektronik, mobilya dekorasyon, sağlık kozmetik ve yemek kategorilerinde toplam 745 milyar TL olan kartlı alışveriş tutarının Kasım'da 617 milyar TL'ye, işlem adedinin ise 536,8 milyondan 431,6 milyona gerilediğine ",
     "ss": null,
-    "u": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559",
-    "ts": 1797175559000,
+    "u": "https://www.bloomberght.com/bmd-baskani-oncel-perakendede-kasim-satislari-ekim-in-golgesinde-kaldi-3797589",
+    "ts": 1797238577000,
     "tags": []
    },
    {
-    "t": "İran'da doğalgaz kesintileri sürüyor",
+    "t": "Şi'den Avrupa'ya işbirliği mesajı",
     "tt": null,
-    "s": "İran'da artan doğalgaz tüketimine karşı tasarruf tedbirleri sürerken, başkent Tahran'da belirlenen kurallara uymadığı tespit edilen iki büyük alışveriş merkezi ile 50 eğitim kurumunun doğalgazı kesildi.",
+    "s": "Çin Devlet Başkanı Şi Cinping, Avrupa Birliği'nin (AB) bugün karşı karşıya olduğu sorunları Çin'in yaratmadığını, riskleri azaltma ve tedariki çeşitlendirme adına işbirliğini azaltmak yerine tarafların daha yüksek düzeyde ve nitelikli bir ticaret dengesi arayışında olması gerektiğini belirtti.",
     "ss": null,
-    "u": "https://www.bloomberght.com/iran-da-dogalgaz-kesintileri-suruyor-3797558",
-    "ts": 1797174591000,
+    "u": "https://www.bloomberght.com/si-den-avrupa-ya-isbirligi-mesaji-3797588",
+    "ts": 1797238270000,
     "tags": []
    },
    {
-    "t": "Erakçi'den ABD ve İsrail'e diyalog mesajı",
+    "t": "Morgan Stanley'den Türk bankalarına kârlılık uyarısı",
     "tt": null,
-    "s": "İran Dışişleri Bakanı Abbas Erakçi, ABD ve İsrail'in İran'a yönelik askeri ve siyasi baskı politikalarının başarısız olduğunu savunarak, sorunların ancak diyalog yoluyla çözülebileceğini vurguladı.",
+    "s": "Morgan Stanley stratejistleri, bankaların faaliyet alanlarında daha tedbirli davranmasıyla Türk bankalarına dair taktiksel pozitif görüşlerinden vazgeçtiklerini açıkladı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/erakci-den-abd-ve-israil-e-diyalog-mesaji-3797557",
-    "ts": 1797173650000,
+    "u": "https://www.bloomberght.com/morgan-stanleyden-turk-bankalarina-krlilik-uyarisi-3797587",
+    "ts": 1797236679000,
     "tags": []
    },
    {
-    "t": "Ticaret Bakanlığı ve TMO'dan 13 bin ton buğday açıklaması",
+    "t": "Bakanlıktan asgari ücrette yapılacak artışın fırsatçılığa dönüşmemesi uyarısı",
     "tt": null,
-    "s": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda 13 bin 100 ton ürün eksikliği tespit edildiğini, şirket yetkililerinin tutuklandığını ve zararın giderilmesine yönelik işlemlerin sürdüğünü açıkladı.",
+    "s": "Ticaret Bakanlığı, asgari ücret artışını bahane ederek maliyet unsurlarıyla açıklanamayan, ölçüsüz ve haksız fiyat artışlarına yönelen işletmelere karşı denetim ve yaptırım mekanizmalarının devreye alındığını bildirdi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556",
-    "ts": 1797172402000,
+    "u": "https://www.bloomberght.com/bakanliktan-asgari-ucrette-yapilacak-artisin-firsatciliga-donusmemesi-uyarisi-3797586",
+    "ts": 1797233895000,
     "tags": []
    },
    {
-    "t": "Bakan Kacır, Türkiye'nin uzay alanındaki yeni hedeflerini paylaştı",
+    "t": "BP, Kuzey Denizi'ndeki faaliyetlerini satıyor",
     "tt": null,
-    "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye Uzay Ajansı'nın 8. kuruluş yıl dönümünde uzay alanındaki yeni hedefleri paylaştı. Hedefler arasında ilk Ay Görevi'nin gerçekleştirilmesi, Türk Uzay Limanı'nda operasyonların başlatılması ve yeni uyduların uzaya gönderilmesi yer alıyor.",
+    "s": "İngiltere merkezli uluslararası enerji şirketi BP, Kuzey Denizi'ndeki 4 üretim sahasını Serica Energy'ye 3,6 milyar dolara satmak üzere anlaşmaya vardı ve satışın tamamlanmasıyla şirket Kuzey Denizi'nden çıkmış olacak.",
     "ss": null,
-    "u": "https://www.bloomberght.com/bakan-kacir-turkiye-nin-uzay-alanindaki-yeni-hedeflerini-paylasti-3797555",
-    "ts": 1797164233000,
+    "u": "https://www.bloomberght.com/bp-kuzey-denizi-ndeki-faaliyetlerini-3-6-milyar-dolara-serica-energy-ye-satiyor-3797585",
+    "ts": 1797232658000,
     "tags": []
    },
    {
-    "t": "2027 Zor Geçecek Ama Umutsuz Değil",
+    "t": "Rio Tinto'dan 6 milyar doların üzerinde varlık satışı",
     "tt": null,
-    "s": "BloombergHT'nin \"Belirsizlik Çağında Geleceğin Ekonomisini İnşa Etmek\" temasıyla İstanbul'da düzenlediği Yeni Ekonomi Forumu, iş ve finans dünyasından pek çok ismi bir araya getirdi.",
+    "s": "Rio Tinto, faaliyetlerini sadeleştirmek ve daha yüksek katma değerli üretime odaklanmak amacıyla yürütülen kapsamlı yeniden yapılandırma sürecinin bir parçası olarak, 6 milyar dolardan fazla bedelle bir dizi varlığını sattı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/2027-zor-gececek-ama-umutsuz-degil-3797554",
-    "ts": 1797162647000,
+    "u": "https://www.bloomberght.com/rio-tinto-dan-6-milyar-dolarin-uzerinde-varlik-satisi-3797584",
+    "ts": 1797232587000,
     "tags": []
    },
    {
-    "t": "Putin: Avrupa'nın olası saldırısına hazırız",
+    "t": "Abdullah Kiğılı hayatını kaybetti",
     "tt": null,
-    "s": "Rusya Devlet Başkanı Vladimir Putin, Avrupa ülkelerinden gelebilecek olası bir saldırıyı püskürtmeye hazır olduklarını söyledi. Putin, ordunun muharebe kabiliyetinin tüm alanlarda artırıldığını belirtti.",
+    "s": "Kiğılı Giyim Yönetim Kurulu Başkanı Abdullah Kiğılı 83 yaşında hayatını kaybetti.",
     "ss": null,
-    "u": "https://www.bloomberght.com/putin-avrupa-nin-olasi-saldirisina-haziriz-3797553",
-    "ts": 1797156957000,
+    "u": "https://www.bloomberght.com/abdullah-kigili-hayatini-kaybetti-3797582",
+    "ts": 1797231790000,
     "tags": []
    }
   ]
