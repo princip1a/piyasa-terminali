@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:24:26.417450+00:00",
+ "generated": "2026-12-23T02:52:05.260156+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -31,37 +31,37 @@
   },
   {
    "n": "Altın",
-   "p": 3615.8,
-   "c": -0.55,
-   "d": -20.1,
+   "p": 3624.8,
+   "c": 0.49,
+   "d": 17.5,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 41.76,
-   "c": -0.39,
-   "d": -0.165,
+   "p": 41.86,
+   "c": 2.15,
+   "d": 0.883,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 84.52,
-   "c": 3.15,
-   "d": 2.58,
+   "p": 84.06,
+   "c": -0.33,
+   "d": -0.28,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 91.52,
-   "c": 1.0,
-   "d": 0.91,
+   "p": 90.83,
+   "c": -3.27,
+   "d": -3.07,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 106.129,
-   "c": -0.03,
-   "d": -0.031,
+   "p": 106.198,
+   "c": 0.04,
+   "d": 0.038,
    "k": "idx"
   },
   {
@@ -73,9 +73,9 @@
   },
   {
    "n": "USD/TRY",
-   "p": 51.4841,
-   "c": 0.32,
-   "d": 0.165,
+   "p": 51.4833,
+   "c": 0.05,
+   "d": 0.024,
    "k": "idx"
   },
   {
@@ -89,32 +89,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 48905,
-   "c": 8.81,
+   "p": 47151,
+   "c": 3.73,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1569.7,
-   "c": 5.92,
+   "p": 1520.61,
+   "c": 1.2,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 61.89,
-   "c": 7.22,
+   "p": 58.62,
+   "c": 1.22,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.793686,
-   "c": 5.35,
+   "p": 0.764039,
+   "c": 1.25,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 468.02,
-   "c": 6.37,
+   "p": 450.88,
+   "c": 1.26,
    "k": "usd"
   }
  ],
@@ -284,32 +284,36 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-    "tt": "SpaceX Starship'e İndi, İlk Çifte Yakalamayı Tamamladı",
-    "s": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission. The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch to orbit. SpaceX had",
-    "ss": "SpaceX, Starship uzay aracını Salı günü fırlatma rampasına indirdi ve aynı görevde dev roketin her iki parçasının da ilk başarılı kurtarma işlemini tamamladı. Şirket, uzay aracını öğleden sonra 13.45'te Güney Teksas'a iade etti. yerel saatle, yörüngeye fırlatılmasının üzerinden 22 saatten fazla zaman geçti. SpaceX'in vardı",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-    "ts": 1797970001000,
-    "tags": []
-   },
-   {
-    "t": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+    "t": "Asian Stocks Drop on Concern Over US Chip Curbs: Markets Wrap",
     "tt": "Asya Hisse Senetleri, ABD Talaş Sınırlamalarının Ağırlaşmasıyla Düşecek: Piyasalar İyileşiyor",
-    "s": "Asian stocks were set to drop as prospects of tighter US chip export curbs fueled a selloff in the sector and raised the risk of retaliation from China.",
+    "s": "Asian stocks fell with US equity futures as traders weighed the prospect of tighter curbs on US chip exports against a report that President Donald Trump expressed skepticism about the bill.",
     "ss": "Asya hisse senetleri, ABD'nin çip ihracatına yönelik kısıtlamaların sıkılaştırılması beklentilerinin sektörde satışları artırması ve Çin'den gelecek misilleme riskini artırması nedeniyle düşmeye hazırlanıyor.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
     "ts": 1797977138000,
     "tags": []
    },
    {
-    "t": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-    "tt": "Yatırımcıların Enerji Kaynaklı Enflasyon Risklerini Tartmasıyla Altındaki Düşüş Sürüyor",
-    "s": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
-    "ss": "Altın, artan enerji fiyatlarının enflasyon kaygılarını artırması ve Federal Rezerv'in faiz oranlarını artırması gerekebileceğine yönelik beklentilerin güçlenmesiyle geriledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-    "ts": 1797896750000,
+    "t": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+    "tt": null,
+    "s": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+    "ts": 1797993316000,
+    "tags": []
+   },
+   {
+    "t": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+    "tt": null,
+    "s": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+    "ts": 1797991494000,
     "tags": [
-     "Altın ▼"
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
     ]
    },
    {
@@ -322,57 +326,63 @@
     "tags": []
    },
    {
-    "t": "Venezuela Grants Shell Exploration License for Offshore Field",
-    "tt": "Venezuela Açık Deniz Sahası için Shell Arama Lisansı Verdi",
-    "s": "Venezuela granted Shell Plc exploration rights to a large offshore natural gas field, expanding the energy giant’s presence in the South American country.",
-    "ss": "Venezuela, Shell Plc'ye büyük bir açık deniz doğal gaz sahasının arama haklarını vererek enerji devinin Güney Amerika ülkesindeki varlığını genişletti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
-    "ts": 1797976762000,
+    "t": "Latest Oil Market News and Analysis for Dec. 23",
+    "tt": null,
+    "s": "Oil steadied after five days of gains, as a rise in attacks on shipping in the Middle East threatened to curtail energy supplies.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+    "ts": 1797980560000,
     "tags": []
    },
    {
-    "t": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-    "tt": "Brookfield Google'a Bağlı Hidroelektrik Hissesini 3 Milyar Dolara Satıyor",
-    "s": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
-    "ss": "Brookfield Asset Management Ltd., Pennsylvania'daki Google'a bağlı hidroelektrik üretim tesislerindeki hisselerinin büyük kısmını yaklaşık 3 milyar dolara satıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-    "ts": 1797973281000,
+    "t": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+    "tt": null,
+    "s": "In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
+    "ts": 1797987676000,
     "tags": []
    },
    {
-    "t": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-    "tt": "ABD Hisse Senetleri Daha Sıkı Çip Kurallarına Göre Dört Günlük Yükselişe Hazır",
-    "s": "The Nasdaq 100 Index dropped Tuesday to snap a four-day rally, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.",
-    "ss": "ABD hisse senedi vadeli kontratları, Kongre'nin Çin'in yapay zeka çiplerine erişimini kısıtlamak için harekete geçmesi ve Pekin'in misilleme riskiyle karşı karşıya kalmasıyla dört günlük yükselişin ardından Wall Street'te daha zayıf bir açılışa işaret etti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-    "ts": 1797932375000,
+    "t": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+    "tt": null,
+    "s": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+    "ts": 1797983751000,
+    "tags": [
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
+   },
+   {
+    "t": "More Australians Selling Homes at Loss",
+    "tt": null,
+    "s": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September were made for less than the purchase price, according to a report from property consultancy Cotality. B",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+    "ts": 1797986184000,
     "tags": []
    },
    {
-    "t": "Nike May Cut Ties With NBA Star LeBron James",
-    "tt": "Nike, NBA Yıldızı LeBron James ile İlişkilerini Kesebilir",
-    "s": "Nike Inc. has held discussions about cutting ties with NBA star LeBron James over his involvement in the Futures Basketball League, a competitor to the company's own youth organization. The company just ended its 20-year endorsement deal with basketball star Kevin Durant. Bloomberg's Randall William",
-    "ss": "Nike Inc., şirketin kendi gençlik organizasyonuna rakip olan Futures Basketbol Ligi'ne katılımı nedeniyle NBA yıldızı LeBron James ile bağlarını kesme konusunda görüşmelerde bulundu. Şirket, basketbol yıldızı Kevin Durant ile olan 20 yıllık ciro anlaşmasını yeni sonlandırdı. Bloomberg'den Randall William",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
-    "ts": 1797974176000,
+    "t": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+    "tt": null,
+    "s": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+    "ts": 1797982578000,
     "tags": []
    },
    {
-    "t": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-    "tt": "Asya Chip Hisse Senetleri Yatırımcıların Dönmesiyle Düşüyor: Piyasalar İyileşiyor",
-    "s": "Stocks fell on concern that tighter US rules on chip exports to China could risk a blowback that slows down the artificial-intelligence boom.",
-    "ss": "Yatırımcıların yarı iletkenlerden diğer sektörlere yönelmesiyle Asya çip stokları düştü; bu, büyük teknoloji şirketlerinin ana yararlanıcı olduğu Wall Street'te görülen bir değişimi yansıtıyordu. Dolar yükselişe geçti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-    "ts": 1797890816000,
-    "tags": []
-   },
-   {
-    "t": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
-    "tt": "Kanada Düzenleyicisi, Som Seif'in Yatırım Amaçlarının Yanıltıcı Olduğunu Buldu",
-    "s": "Canadian entrepreneur Som Seif and his asset management firm, Purpose Investments Inc., violated Ontario securities law by making misleading statements about the firm’s investment practices, according to a regulatory tribunal. The finding is a victory for the country’s top securities watchdog, which",
-    "ss": "Düzenleyici bir mahkemeye göre, Kanadalı girişimci Som Seif ve varlık yönetimi şirketi Purpose Investments Inc., firmanın yatırım uygulamaları hakkında yanıltıcı açıklamalar yaparak Ontario menkul kıymetler yasasını ihlal etti. Bu bulgu, ülkenin en üst düzey menkul kıymetler gözlemcisi için bir zaferdir.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
-    "ts": 1797968808000,
+    "t": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+    "tt": null,
+    "s": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+    "ts": 1797981613000,
     "tags": []
    }
   ],
@@ -470,21 +480,66 @@
   ],
   "MarketWatch": [
    {
+    "t": "Is it fair to ask a family member for a loan right before Christmas?",
+    "tt": "Noel'den hemen önce bir aile üyesinden borç istemek adil mi?",
+    "s": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "ss": "\"12 adımlı bir programa katılıyorum ve etkinleştirme bizim yapmadığımız bir şey.\"",
+    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "ts": 1797987600000,
+    "tags": []
+   },
+   {
+    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "tt": null,
+    "s": "“I cannot get my head around spending.”",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "ts": 1797985800000,
+    "tags": []
+   },
+   {
+    "t": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+    "tt": "35 yıllık arkadaşım başkalarının ipoteklerine ve evlerine takıntılı. Arkadaşlığımı bitirmeli miyim?",
+    "s": "“We’re both married, and over the decades we’ve raised children.”",
+    "ss": "\"İkimiz de evliyiz ve onlarca yıldır çocuk büyüttük.\"",
+    "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "ts": 1797984960000,
+    "tags": []
+   },
+   {
+    "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+    "tt": null,
+    "s": "“If they can afford a $1,000 dog, they don’t need my help.”",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "ts": 1797984600000,
+    "tags": []
+   },
+   {
+    "t": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "tt": "39 yaşındaki kızım 115.000 dolar kazanıyor, kira ödemeden yaşıyor ve emeklilik için 30.000 doları var. Yakalamak için çok mu geç?",
+    "s": "“Her employer does not offer any retirement plan.”",
+    "ss": "“İşveren herhangi bir emeklilik planı sunmuyor.”",
+    "u": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "ts": 1797984060000,
+    "tags": []
+   },
+   {
+    "t": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+    "tt": null,
+    "s": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+    "ts": 1797979500000,
+    "tags": []
+   },
+   {
     "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
     "tt": "Kardeşim parasız. Ailem ona 850.000 dolarlık evlerini indirimli satıyor. İtiraz edecek kadar bencil miyim?",
     "s": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
     "ss": "\"Babamın diyabeti var, annemin artriti var ve ikisinin de uzun vadeli bakım sigortası yok.\"",
     "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
     "ts": 1797975900000,
-    "tags": []
-   },
-   {
-    "t": "Is it fair to ask a family member for a loan right before Christmas?",
-    "tt": "Noel'den hemen önce bir aile üyesinden borç istemek adil mi?",
-    "s": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "ss": "\"12 adımlı bir programa katılıyorum ve etkinleştirme bizim yapmadığımız bir şey.\"",
-    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "ts": 1797975000000,
     "tags": []
    },
    {
@@ -506,15 +561,6 @@
     "tags": []
    },
    {
-    "t": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "tt": "35 yıllık arkadaşım başkalarının ipoteklerine ve evlerine takıntılı. Arkadaşlığımı bitirmeli miyim?",
-    "s": "“We’re both married, and over the decades we’ve raised children.”",
-    "ss": "\"İkimiz de evliyiz ve onlarca yıldır çocuk büyüttük.\"",
-    "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "ts": 1797973200000,
-    "tags": []
-   },
-   {
     "t": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
     "tt": "SpaceX 'kutsal kâsesine' ulaştı ve Wall Street buna dikkat etmeli",
     "s": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
@@ -522,137 +568,128 @@
     "u": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
     "ts": 1797973200000,
     "tags": []
-   },
-   {
-    "t": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "tt": "39 yaşındaki kızım 115.000 dolar kazanıyor, kira ödemeden yaşıyor ve emeklilik için 30.000 doları var. Yakalamak için çok mu geç?",
-    "s": "“Her employer does not offer any retirement plan.”",
-    "ss": "“İşveren herhangi bir emeklilik planı sunmuyor.”",
-    "u": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "ts": 1797972300000,
-    "tags": []
-   },
-   {
-    "t": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-    "tt": "Moderna bu yıl S&P 500'de lider konumda. İşte kişiselleştirilmiş kanser aşısı için sırada ne var?",
-    "s": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-    "ss": "ABD düzenleyicilerinin deneysel kanser aşısının onaylanıp onaylanmayacağına gelecek yılın Haziran ayına kadar karar vermesi bekleniyor.",
-    "u": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-    "ts": 1797970740000,
-    "tags": []
-   },
-   {
-    "t": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "tt": "'Yaşlandıkça ev düşmanca geliyor': 'Sonsuza kadar' evimizi emekliliğimiz için güvenli hale getirmek için 35.000 dolar harcadık",
-    "s": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-    "ss": "30 yıllık evimiz eskimeye uygun değil ama onu terk etmeye de gücümüz yetmez.",
-    "u": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "ts": 1797967920000,
-    "tags": []
-   },
-   {
-    "t": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-    "tt": "'Sarsıntılı' yeni tahmin, Sosyal Güvenlik'in iflasının daha derin kesintilerle 2032'de daha da erken geleceğini gösteriyor",
-    "s": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-    "ss": "Yeni tahminlere göre sosyal yardımlar yüzde 25 oranında veya ayda 500 dolardan fazla azalacak",
-    "u": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-    "ts": 1797966780000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "96,486 Cameras, 61 Seconds: Dearborn Police Accused Of Flocking A Critic And His Wife",
-    "tt": "96.486 Kamera, 61 Saniye: Dearborn Polisi Bir Eleştirmeni ve Karısını Saldırmakla Suçlandı",
-    "s": "96,486 Cameras, 61 Seconds: Dearborn Police Accused Of Flocking A Critic And His Wife A retired Dearborn, Michigan police lieutenant says his old department pulled a month of his family's movements from Flock's license plate cameras, without a warrant, the day after he criticized its leadership on F",
-    "ss": "96.486 Kamera, 61 Saniye: Dearborn Polisi, Bir Eleştirmeni ve Karısını Akın Etmekle Suçlandı Emekli Dearborn, Michigan polis teğmeni, F'deki liderliğini eleştirdikten bir gün sonra, eski departmanının herhangi bir izin olmaksızın Flock'un plaka kameralarından ailesinin bir aylık hareketlerini çektiğini söyledi.",
-    "u": "https://www.zerohedge.com/technology/96486-cameras-61-seconds-dearborn-police-accused-flocking-critic-and-his-wife",
-    "ts": 1797978000000,
+    "t": "US Military Nearly Installed Alibaba Code Hiding A Security Flaw Nobody Knew Existed",
+    "tt": null,
+    "s": "US Military Nearly Installed Alibaba Code Hiding A Security Flaw Nobody Knew Existed Authored by AG News Staff via American Greatness , A U.S. military service branch acquired software containing Chinese-made code with a serious security flaw that could have given hackers an opening into Pentagon sy",
+    "ss": null,
+    "u": "https://www.zerohedge.com/technology/us-military-nearly-installed-alibaba-code-hiding-security-flaw-nobody-knew-existed",
+    "ts": 1797992700000,
     "tags": []
    },
    {
-    "t": "Thousands Of Somalis Face Deportation As White House Exposes Minnesota Welfare Figures",
-    "tt": "Beyaz Saray Minnesota Refah Rakamlarını Açıklarken Binlerce Somalili Sınır Dışı Edilmeyle Karşı Karşıya",
-    "s": "Thousands Of Somalis Face Deportation As White House Exposes Minnesota Welfare Figures Authored by Amy Curtis via Townhall.com , On Friday, Secretary of State Marco Rubio issued a directive allowing the Department of Homeland Security to deport Somali nationals who haven't yet obtained a green card ",
-    "ss": "Beyaz Saray, Minnesota Refah Rakamlarını Açıkladığında Binlerce Somalili Sınır Dışı Edilmeyle Karşı Karşıya - Townhall.com aracılığıyla Amy Curtis tarafından yazılmıştır. Cuma günü, Dışişleri Bakanı Marco Rubio, İç Güvenlik Bakanlığı'nın henüz yeşil kart almamış Somali vatandaşlarını sınır dışı etmesine izin veren bir direktif yayınladı.",
-    "u": "https://www.zerohedge.com/political/thousands-somalis-face-deportation-white-house-exposes-minnesota-welfare-figures",
-    "ts": 1797976800000,
+    "t": "$9,000 Per Child: Big Win For Stay-At-Home Parents, But There's A Catch",
+    "tt": null,
+    "s": "$9,000 Per Child: Big Win For Stay-At-Home Parents, But There's A Catch The Trump administration on Monday proposed letting states pay married stay-at-home parents out of the federal child care fund , so long as the other spouse works at least 35 hours a week. The fund isn't getting any bigger. The ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/personal-finance/9000-child-big-win-stay-home-parents-and-subsidies-comes-hidden-catch",
+    "ts": 1797991200000,
     "tags": []
    },
    {
-    "t": "PJM Power Auction Misses By A Record 16.3 Gigawatts As Generators Walk Out For Better Offers; Real Cost Would Be Double",
-    "tt": "Jeneratörler Daha İyi Teklifler İçin Çekildikçe PJM Enerji Açık Artırmasında 16,3 Gigawatt'lık Rekor Kaçırıldı; Gerçek Maliyet İki Katı Olur",
-    "s": "PJM Power Auction Misses By A Record 16.3 Gigawatts As Generators Walk Out For Better Offers; Real Cost Would Be Double In our preview of today's PJM auction we said to ignore the price and scroll straight to the shortfall. We also said that anything over 10 gigawatts would be a surprise. It was 16.",
-    "ss": "Jeneratörler Daha İyi Teklifler İçin Çekildikçe PJM Enerji Açık Artırmasında 16,3 Gigawatt'lık Rekor Kaçırıldı; Gerçek Maliyet İki Katına Çıkacaktır Bugünkü PJM müzayedesine ilişkin ön izlememizde, fiyatı göz ardı edip doğrudan açığın üzerine gitmemizi söylemiştik. Ayrıca 10 gigawattın üzerindeki herhangi bir şeyin sürpriz olacağını da söylemiştik. 16'ydı.",
-    "u": "https://www.zerohedge.com/markets/pjm-power-auction-misses-record-163-gigawatts-generators-walk-out-better-offers-real-cost",
-    "ts": 1797976150000,
+    "t": "Pot Stocks Tumble As DEA's Chief Judge Breaks With Trump On Marijuana",
+    "tt": null,
+    "s": "Pot Stocks Tumble As DEA's Chief Judge Breaks With Trump On Marijuana Authored by Naveen Athrappully via The Epoch Times , A Drug Enforcement Administration (DEA) judge has recommended that recreational marijuana remain classified as a Schedule I controlled substance, dampening the Trump administrat",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/pot-stocks-tumble-deas-chief-judge-breaks-trump-marijuana",
+    "ts": 1797990000000,
     "tags": []
    },
    {
-    "t": "Count Your Scanners: Beijing Summons China's Memory Champions To Find Out How Long They Can Last Without ASML",
-    "tt": "Tarayıcılarınızı Sayın: Pekin, ASML Olmadan Ne Kadar Dayanabileceklerini Öğrenmek İçin Çin'in Hafıza Şampiyonlarını Çağırdı",
-    "s": "Count Your Scanners: Beijing Summons China's Memory Champions To Find Out How Long They Can Last Without ASML When a government starts counting spare parts, it's preparing for a long siege. As we noted in this morning's wrap , China's Commerce Ministry has promised to \" resolutely\" hit back at the c",
-    "ss": "Tarayıcılarınızı Sayın: Pekin, ASML Olmadan Ne Kadar Dayanabileceklerini Öğrenmek İçin Çin'in Hafıza Şampiyonlarını Çağırdı Bir hükümet yedek parçaları saymaya başladığında uzun bir kuşatmaya hazırlanıyor demektir. Bu sabahki haberimizde de belirttiğimiz gibi, Çin Ticaret Bakanlığı Çin'e \"kararlılıkla\" karşılık vereceği sözünü verdi.",
-    "u": "https://www.zerohedge.com/technology/count-your-scanners-beijing-summons-chinas-memory-champions-find-out-how-long-they-can",
-    "ts": 1797975600000,
+    "t": "\"Hammered Most Of Those Evenings\": Judge Voids Georgia Democrat's Win Over A Las Vegas Ballot",
+    "tt": null,
+    "s": "\"Hammered Most Of Those Evenings\": Judge Voids Georgia Democrat's Win Over A Las Vegas Ballot A Georgia judge on Tuesday threw out Democrat David Dillie's 818-vote win for the state House and handed the seat to the Republican he beat , ruling that Dillie voted in Nevada's primary this summer. The de",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/hammered-most-those-evenings-judge-voids-georgia-democrats-win-over-las-vegas-ballot",
+    "ts": 1797988800000,
     "tags": []
    },
    {
-    "t": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards",
-    "tt": "Rickards, Trump'ın Savaş Anlatılarına İlişkin \"Neredeyse Her Şeyin\" Yanlış Olduğu Uyardı",
-    "s": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards Authored by Jim Rickards via Daily Reckoning , The Lost Art Of Diplomacy President Trump has claimed that the war in Gaza is over, the war in Iran is over provided the Iranians don't attack again and the war in Ukraine i",
-    "ss": "Trump'ın Savaş Anlatılarıyla İlgili \"Neredeyse Her Şey\" Yanlış, Uyardı Rickards Yazan: Jim Rickards, Daily Reckoning aracılığıyla, Kayıp Diplomasi Sanatı Başkan Trump, Gazze'deki savaşın bittiğini, İranlıların bir daha saldırmaması durumunda İran'daki savaşın ve Ukrayna'daki savaşın bittiğini iddia etti.",
-    "u": "https://www.zerohedge.com/markets/practically-everything-about-trumps-war-narratives-are-wrong-warns-rickards",
-    "ts": 1797974400000,
+    "t": "\"Everything That Can Be Hacked Will Be Hacked\": a16z's 46 Bets For 2027",
+    "tt": null,
+    "s": "\"Everything That Can Be Hacked Will Be Hacked\": a16z's 46 Bets For 2027 Last Wednesday, four state attorneys general asked a federal judge to stop the biggest AI labs from training their most advanced models. The same day, Andreessen Horowitz published its annual list of what it wants founders to bu",
+    "ss": null,
+    "u": "https://www.zerohedge.com/technology/everything-can-be-hacked-will-be-hacked-a16zs-46-bets-2027",
+    "ts": 1797986400000,
     "tags": []
    },
    {
-    "t": "Attention Homebuyers: Piper Sandler Sees Path To Sub 6% Mortgage Rates & Here's Why",
-    "tt": "Ev Alıcılarının Dikkatine: Piper Sandler %6'nın Altındaki Mortgage Oranlarına Giden Yolu Görüyor ve İşte Nedeni",
-    "s": "Attention Homebuyers: Piper Sandler Sees Path To Sub 6% Mortgage Rates &amp; Here's Why With US homebuilders under mounting pressure , prospective buyers sidelined by worsening affordability, the 30-year fixed mortgage rate still hovering above 7%, and the broader housing market stuck in a deep free",
-    "ss": "Ev Alıcılarının Dikkatine: Piper Sandler Mortgage Oranlarını %6'nın Altına Giden Yol Görüyor & İşte Nedeni ABD'li ev inşaatçıları artan baskı altındayken, olası alıcılar satın alınabilirliğin kötüleşmesi nedeniyle kenara çekildi, 30 yıllık sabit ipotek faizi hala %7'nin üzerinde seyrediyor ve daha geniş konut piyasası derin bir serbestlik içinde sıkışmış durumda",
-    "u": "https://www.zerohedge.com/markets/attention-homebuyers-piper-sandler-sees-path-sub-6-mortgage-rates-heres-why",
-    "ts": 1797972600000,
+    "t": "Watch: Corey Lewandowski Flashes Federal Badge To Reach Kristi Noem's Hotel Room",
+    "tt": null,
+    "s": "Watch: Corey Lewandowski Flashes Federal Badge To Reach Kristi Noem's Hotel Room Corey Lewandowski was caught on camera flashing a Homeland Security badge at a Washington hotel in September, trying to get into a room where Kristi Noem was staying. He had been out of the government for about six mont",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/watch-corey-lewandowski-flashes-federal-badge-reach-kristi-noems-hotel-room",
+    "ts": 1797985200000,
     "tags": []
    },
    {
-    "t": "Thomas, Roberts, Alito: The Three Conservatives First Out Under A Democrat Senator's Bill",
-    "tt": "Thomas, Roberts, Alito: Üç Muhafazakar, Demokrat Senatörün Yasa Tasarısı Kapsamında İlk Çıktı",
-    "s": "Thomas, Roberts, Alito: The Three Conservatives First Out Under A Democrat Senator's Bill Sen. Elissa Slotkin (D-MI) introduced a bill on Monday that would end lifetime appointments to the Supreme Court, capping justices at 18 years or age 75, whichever comes first . Clarence Thomas and Samuel Alito",
-    "ss": "Thomas, Roberts, Alito: Demokrat Senatörün Bill Senatörü Elissa Slotkin (D-MI) Önünde Üç Muhafazakar İlk Çıkışı Pazartesi günü Yüksek Mahkeme'ye ömür boyu atamaları sona erdirecek ve yargıçların yaş sınırının (hangisi önce gelirse) 18 veya 75 yaşında olmasını sağlayacak bir yasa tasarısını sundu. Clarence Thomas ve Samuel Alito",
-    "u": "https://www.zerohedge.com/political/thomas-roberts-alito-three-conservatives-first-out-under-democrat-senators-bill",
-    "ts": 1797972300000,
+    "t": "Ohio Governor's Son Hands ACLU \"Devastating\" Loss On Puberty Blockers",
+    "tt": null,
+    "s": "Ohio Governor's Son Hands ACLU \"Devastating\" Loss On Puberty Blockers Authored by AG News Staff via American Greatness , The Ohio Supreme Court upheld the state's ban on puberty blockers and cross-sex hormones for children under 18 seeking gender transitions. The court's Republican majority ruled 6-",
+    "ss": null,
+    "u": "https://www.zerohedge.com/medical/ohio-governors-son-hands-aclu-devastating-loss-puberty-blockers",
+    "ts": 1797984000000,
     "tags": []
    },
    {
-    "t": "NYC Judge Freed Illegal Alien, Woman Strangled A Day Later... Now Her Husband Is Homeless",
-    "tt": "NYC Hakimi Yasadışı Uzaylıyı Serbest Bıraktı, Kadın Bir Gün Sonra Boğuldu... Şimdi Kocası Evsiz",
-    "s": "NYC Judge Freed Illegal Alien, Woman Strangled A Day Later... Now Her Husband Is Homeless One day after a Manhattan judge released him despite prosecutors' request for bail, an illegal alien allegedly strangled 62-year-old Jin Hua Yu in her Chinatown apartment . A month later, her husband is living ",
-    "ss": "NYC Hakimi Yasadışı Uzaylıyı Serbest Bıraktı, Kadın Bir Gün Sonra Boğuldu... Şimdi Kocası Evsiz Manhattan'daki bir hakimin savcıların kefalet talebine rağmen onu serbest bırakmasından bir gün sonra, yasadışı bir uzaylının 62 yaşındaki Jin Hua Yu'yu Çin Mahallesi'ndeki dairesinde boğduğu iddia edildi. Bir ay sonra kocası yaşıyor",
-    "u": "https://www.zerohedge.com/political/nyc-judge-freed-illegal-alien-woman-strangled-day-later-now-her-husband-homeless",
-    "ts": 1797971700000,
+    "t": "Turning Point's AmericaFest Implodes: Vance Booed, 19 Evicted, Erika Kirk Plays To Empty Chairs",
+    "tt": null,
+    "s": "Turning Point's AmericaFest Implodes: Vance Booed, 19 Evicted, Erika Kirk Plays To Empty Chairs Erika Kirk closed Turning Point USA's AmericaFest in Phoenix on Sunday in front of scores of empty chairs. The vice president she endorsed for 2028 was booed and heckled through his speech a day earlier. ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/turning-points-americafest-implodes-vance-booed-19-evicted-erika-kirk-plays-empty-chairs",
+    "ts": 1797982800000,
     "tags": []
    },
    {
-    "t": "Where Do Billionaires Go For Christmas? Superyacht Tracking Data Points To Just Two Caribbean Islands",
-    "tt": "Milyarderler Noel'de Nereye Gidiyor? Süper Yat Takip Verileri Sadece İki Karayip Adasına İşaret Ediyor",
-    "s": "Where Do Billionaires Go For Christmas? Superyacht Tracking Data Points To Just Two Caribbean Islands The great superyacht migration ahead of Christmas and New Year's Eve has been underway for weeks, and this year's annual billionaire holiday pilgrimage by superyacht has two clear winners : St. Maar",
-    "ss": "Milyarderler Noel'de Nereye Gidiyor? Süper Yat Takip Verileri Sadece İki Karayip Adasını Gösteriyor Noel ve Yılbaşı Gecesi öncesindeki büyük süper yat göçü haftalardır sürüyor ve bu yıl süper yatla yapılan yıllık milyarder tatil ziyaretinin iki açık kazananı var: St. Maar",
-    "u": "https://www.zerohedge.com/personal-finance/where-do-billionaires-go-christmas-superyacht-tracking-data-points-just-two",
-    "ts": 1797970800000,
+    "t": "Kids Kept Talking To Gemini After It Was Disabled, And Now Google Owes $1 Billion",
+    "tt": null,
+    "s": "Kids Kept Talking To Gemini After It Was Disabled, And Now Google Owes $1 Billion Authored by Andrew Chapados via The Blaze , Sued by the government, Google says 'responsibly designed' AI tools can help children learn. The Federal Trade Commission says parents had no way of knowing accounts they mad",
+    "ss": null,
+    "u": "https://www.zerohedge.com/ai/kids-kept-talking-gemini-after-it-was-disabled-and-now-google-owes-1-billion",
+    "ts": 1797981600000,
     "tags": []
    },
    {
-    "t": "Trump's Own FDA Pick Blows The Whistle On Unnamed Government Insiders He Says Did Big Tobacco's Bidding",
-    "tt": "Trump'ın Kendi FDA Seçimi, Big Tobacco'nun İhalesini Yaptığını Söylediği İsimsiz Hükümet İçerisindeki Kişilere Düdük Çaldı",
-    "s": "Trump's Own FDA Pick Blows The Whistle On Unnamed Government Insiders He Says Did Big Tobacco's Bidding Former FDA Commissioner Dr. Marty Makary has accused the Trump administration of doing Big Tobacco's bidding, revealing that government officials pressured him to greenlight fruit-flavored vapes d",
-    "ss": "Trump'ın Kendi FDA Seçimi, Big Tobacco'nun Teklifini Yaptığını Söyleyen İsimsiz Hükümet İçerlerine Düdük Çaldı Eski FDA Komiseri Dr. Marty Makary, Trump yönetimini Big Tobacco'nun emirlerini yerine getirmekle suçladı ve hükümet yetkililerinin kendisine meyve aromalı elektronik sigaralara yeşil ışık yakması için baskı yaptığını açıkladı.",
-    "u": "https://www.zerohedge.com/political/trumps-own-fda-pick-blows-whistle-unnamed-government-insiders-he-says-did-big-tobaccos",
-    "ts": 1797969000000,
+    "t": "\"Literally Built This Country\": Google's AI Echoes El-Sayed On Muslims, Says Europeans Didn't",
+    "tt": null,
+    "s": "\"Literally Built This Country\": Google's AI Echoes El-Sayed On Muslims, Says Europeans Didn't Google's AI-written search summaries say Muslims, Africans and Asians built America, but Europeans did not , according to searches journalist Michael Shellenberger conducted - as noted in a Sunday Substack ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/literally-built-country-googles-ai-echoes-el-sayed-muslims-says-europeans-didnt",
+    "ts": 1797979200000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Paribu'da para çekme ve yatırma işlemleri durduruldu",
+    "tt": null,
+    "s": "Paribu CEO'su Yasin Oral, sıcak cüzdanları etkileyen güvenlik sorununun kontrol altına alındığını ve kullanıcı fonlarının güvende olduğunu açıkladı. Oral, güvenlik amacıyla durdurulan yatırma ve çekme işlemlerinin en kısa sürede yeniden açılacağını belirtti.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+    "ts": 1797982963000,
+    "tags": []
+   },
+   {
+    "t": "Resmi Gazete'de bugün (23.12.2026)",
+    "tt": null,
+    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+    "ss": null,
+    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-23122026-3798555",
+    "ts": 1797978773000,
+    "tags": []
+   },
+   {
+    "t": "Çevreyi kirletenlere uygulanan cezalar artırıldı",
+    "tt": null,
+    "s": "Çevre Kanunu kapsamında uygulanacak idari para cezaları, 2027 yılı için yüzde 27,83 artırıldı. Yeni tutarlar 1 Ocak'tan itibaren geçerli olacak.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/cevreyi-kirletenlere-uygulanan-cezalar-artirildi-3798554",
+    "ts": 1797978384000,
+    "tags": []
+   },
    {
     "t": "SPK'dan iki şirketin sermaye artırımına onay",
     "tt": null,
@@ -715,33 +752,6 @@
     "u": "https://www.bloomberght.com/turk-is-ve-hak-is-ten-asgari-ucret-aciklamasi-3798547",
     "ts": 1797969889000,
     "tags": []
-   },
-   {
-    "t": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı",
-    "tt": null,
-    "s": "Ticaret Bakanı Ömer Bolat, ücret artışlarını fırsata çevirerek fahiş fiyat uygulamak isteyenlere izin vermeyeceklerini söyledi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/bakan-bolat-tan-asgari-ucret-sonrasi-fahis-fiyat-uyarisi-3798546",
-    "ts": 1797968579000,
-    "tags": []
-   },
-   {
-    "t": "Asgari ücretin işverene aylık maliyeti 51 bin liranın üzerinde",
-    "tt": null,
-    "s": "2027'de net 36 bin 521 lira 10 kuruş olarak uygulanacak asgari ücretin işverene aylık maliyeti, SGK prim indirimine göre değişiyor. Maliyet, imalat sektöründe 51 bin 22 lira 13 kuruş, diğer sektörlerde 52 bin 311 lira 11 kuruş, prim indirimi uygulanmadığında ise 53 bin 170 lira 43 kuruş olacak.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/asgari-ucretin-isverene-aylik-maliyeti-51-bin-liranin-uzerinde-3798545",
-    "ts": 1797968182000,
-    "tags": []
-   },
-   {
-    "t": "\"Genel ücret artışları yüzde 20-25 civarında olabilir\"",
-    "tt": null,
-    "s": "Bloomberg HT Başekonomisti Aslı Savranoğlu Seren, zayıflayan talep koşulları nedeniyle genel ücret artışlarının yüzde 20-25 civarında kalabileceğini söyledi. Seren, asgari ücretteki yüzde 30'luk artışın bir yıl içinde enflasyona etkisinin ise 2,5-3,5 puan olabileceğini belirtti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/genel-ucret-artislari-yuzde-20-25-civarinda-olabilir-3798544",
-    "ts": 1797966304000,
-    "tags": []
    }
   ]
  },
@@ -757,6 +767,7 @@
   "fred:ICSA": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:UMCSENT": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred": "boş sonuç",
+  "çeviri": "429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?cli",
   "haber:FXStreet": "403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
  }
 }
