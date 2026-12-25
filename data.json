@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:19:26.129250+00:00",
+ "generated": "2026-12-25T01:27:39.007009+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -73,9 +73,9 @@
   },
   {
    "n": "USD/TRY",
-   "p": 51.6118,
-   "c": 0.24,
-   "d": 0.126,
+   "p": 51.612,
+   "c": -0.01,
+   "d": -0.005,
    "k": "idx"
   },
   {
@@ -89,32 +89,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 48477,
-   "c": 3.32,
+   "p": 49410,
+   "c": 4.91,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1545.69,
-   "c": 2.05,
+   "p": 1564.16,
+   "c": 2.39,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 60.17,
-   "c": 2.29,
+   "p": 61.39,
+   "c": 3.94,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.798174,
-   "c": 3.73,
+   "p": 0.812593,
+   "c": 4.91,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 459.12,
-   "c": 1.33,
+   "p": 463.5,
+   "c": 2.27,
    "k": "usd"
   }
  ],
@@ -284,6 +284,33 @@
  "news": {
   "Bloomberg": [
    {
+    "t": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "tt": "Japonya Hisse Senedi Yabancı Girişi 2026'da 13 Yılın En Yüksek Seviyesine Çıkacak",
+    "s": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+    "ss": "Yabancı yatırımcılar bu yıl 2013'ten bu yana en fazla Japon hisse senedi satın alma yolunda ilerliyor ve bazı stratejistler, küresel yapay zeka yükselişinin ivme kaybetmesi nedeniyle bu eğilimin gelecek yıl da devam etmesini bekliyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "ts": 1798155093000,
+    "tags": []
+   },
+   {
+    "t": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+    "tt": "Meksika Kamu Hizmeti 46 Yenilenebilir Enerji Projesine Onay Verdi",
+    "s": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
+    "ss": "Meksika'nın devlet enerji kuruluşu Comision Federal de Electricidad, kamu-özel ortaklığı planı kapsamında 46 yenilenebilir enerji projesine onay vererek, ülkenin gergin şebekesine daha fazla temiz enerji üretiminin eklenmesinin önünü açtı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+    "ts": 1798152519000,
+    "tags": []
+   },
+   {
+    "t": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+    "tt": "ABD-Çin Ticaret Ateşkesinin Uzatılmasıyla Gelişmekte Olan Hisse Senetleri ve Para Birimleri Kazandı",
+    "s": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+    "ss": "Gelişmekte olan piyasa hisse senetleri ve para birimleri, ABD ve Çin'in ticaret ateşkesini altı ay uzatma konusunda anlaşarak küresel ticarete ilişkin endişeleri hafifletmesi ve yatırımcıların riskli varlıklara olan iştahını artırmasıyla değer kazandı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+    "ts": 1798108269000,
+    "tags": []
+   },
+   {
     "t": "Bloomberg News Now",
     "tt": "Bloomberg Haberleri Şimdi",
     "s": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Chr",
@@ -349,33 +376,6 @@
     "ss": "Wall Street, finans piyasalarında yaşanan üzücü birkaç ayın ardından bu hafta bir doz tatil neşesi aldı. Daha öngörülebilir bir 2027'ye güvenen herkes beklentilerini yumuşatmak isteyebilir.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
     "ts": 1798136090000,
-    "tags": []
-   },
-   {
-    "t": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-    "tt": "ABD-Çin Ticaret Ateşkesinin Uzatılmasıyla Gelişmekte Olan Hisse Senetleri ve Para Birimleri Kazandı",
-    "s": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
-    "ss": "Gelişmekte olan piyasa hisse senetleri ve para birimleri, ABD ve Çin'in ticaret ateşkesini altı ay uzatma konusunda anlaşarak küresel ticarete ilişkin endişeleri hafifletmesi ve yatırımcıların riskli varlıklara olan iştahını artırmasıyla değer kazandı.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-    "ts": 1798108269000,
-    "tags": []
-   },
-   {
-    "t": "‘Dunesday’ Boosts Holiday Box Office",
-    "tt": "'Dunesday' Tatil Gişesini Arttırdı",
-    "s": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Compa",
-    "ss": "Hollywood'un gişesi 2019'dan bu yana ilk kez 10 milyar doları aşarak sektörün geri dönüşünde önemli bir kilometre taşı oldu. \"Avengers: Doomsday\" ve \"Dune: Part Three\" Hollywood tarihindeki en yüksek hasılat yapan yurt içi hafta sonunu ateşledi. Daniel Loria, The Boxoffice Compa'nın kıdemli başkan yardımcısı",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-    "ts": 1798134847000,
-    "tags": []
-   },
-   {
-    "t": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-    "tt": "Ares Fonu, Temiz Enerji Destekçisi XPLR'yi 1 Milyar Dolara Satın Alacak",
-    "s": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-    "ss": "Ares Infrastructure Equity fonunun bağlı kuruluşları, ABD genelinde yenilenebilir enerji varlıklarının sahibi olan XPLR Infrastructure LP'yi yaklaşık 1 milyar dolara satın almayı kabul etti.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-    "ts": 1798117462000,
     "tags": []
    }
   ],
@@ -473,6 +473,15 @@
   ],
   "MarketWatch": [
    {
+    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "tt": "Sevilmeyen bir iş arkadaşının Gizli Noel Baba'sıyım. Ona 'Arkadaş Kazanma ve İnsanları Etkileme' kitabının 25 dolarlık bir kopyasını mı alacağım?",
+    "s": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+    "ss": "\"Yaptığı tek şey homurdanmak ve inlemek, insanlara yan gözle bakmak ve sessiz muamele yapmak.\"",
+    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "ts": 1798150500000,
+    "tags": []
+   },
+   {
     "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
     "tt": "'Ben Warren Buffett değilim': Az önce bir mülkü 2,5 milyon dolara sattım. Yıllık 150.000$ kira gelirini nasıl yenileyebilirim?",
     "s": "“I have no other income beyond Social Security, which I started receiving at 62.”",
@@ -536,15 +545,6 @@
     "tags": []
    },
    {
-    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "tt": "Sevilmeyen bir iş arkadaşının Gizli Noel Baba'sıyım. Ona 'Arkadaş Kazanma ve İnsanları Etkileme' kitabının 25 dolarlık bir kopyasını mı alacağım?",
-    "s": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-    "ss": "\"Yaptığı tek şey homurdanmak ve inlemek, insanlara yan gözle bakmak ve sessiz muamele yapmak.\"",
-    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "ts": 1798138800000,
-    "tags": []
-   },
-   {
     "t": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
     "tt": "Bu yeni 2.000 dolarlık vergi indirimi, 31 Aralık'tan önce bağış yapmak için bir başka harika neden.",
     "s": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
@@ -565,6 +565,78 @@
   ],
   "ZeroHedge": [
    {
+    "t": "Japan's Pacifism Dies As Tokyo Eyes Nuclear Subs And Missile Launchers",
+    "tt": "Japonya'nın Pasifizmi, Tokyo'nun Nükleer Denizaltıları ve Füze Fırlatıcılarını Gözetlemesiyle Öldü",
+    "s": "Japan's Pacifism Dies As Tokyo Eyes Nuclear Subs And Missile Launchers Authored by James Gorrie via The Epoch Times , The certainty of peace and security in the Asia-Pacific region backed by unchallenged American military presence is no more. The implications of that reality can't be overstated. For",
+    "ss": "Japonya'nın Pasifizmi, Tokyo'nun Gözü Nükleer Denizaltılar ve Füze Fırlatıcılarıyla Öldüğünde James Gorrie tarafından The Epoch Times aracılığıyla yazılmıştır. Asya-Pasifik bölgesinde rakipsiz Amerikan askeri varlığının desteklediği barış ve güvenliğin kesinliği artık yok. Bu gerçekliğin sonuçları abartılamaz. İçin",
+    "u": "https://www.zerohedge.com/geopolitical/japans-pacifism-dies-tokyo-eyes-nuclear-subs-and-missile-launchers",
+    "ts": 1798161600000,
+    "tags": []
+   },
+   {
+    "t": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move",
+    "tt": "\"Veto Makinesi\" Trump Sonuçta Nvidia Tasarısını İmzalayacak Ve Şimdi Sıra Pekin'de",
+    "s": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move President Trump said on Thursday that he will sign the Nvidia chip bill , the sweeping crackdown on China's access to American AI chips and chipmaking tools that he spent the week trashing. \"I think it's a bill that ",
+    "ss": "Sonuçta \"Veto Makinesi\" Trump Nvidia Yasa Tasarısını İmzalayacak Ve Şimdi Sıra Pekin'de Başkan Trump perşembe günü yaptığı açıklamada, Çin'in Amerikan yapay zeka yongalarına ve yonga yapım araçlarına erişimine yönelik, hafta boyunca çöpe atmakla geçirdiği kapsamlı baskıyı içeren Nvidia yonga yasasını imzalayacağını söyledi. \"Sanırım bu bir yasa tasarısı",
+    "u": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move",
+    "ts": 1798161240000,
+    "tags": []
+   },
+   {
+    "t": "Democrats Will Freak: 120,000 Cold War-Era M14 Rifles Set To Hit US Civilian Market",
+    "tt": "Demokratlar Çıldıracak: 120.000 Soğuk Savaş Dönemi M14 Tüfeği ABD Sivil Pazarına Çıkacak",
+    "s": "Democrats Will Freak: 120,000 Cold War-Era M14 Rifles Set To Hit US Civilian Market Democrats will be furious when they find out that the Civilian Marksmanship Program (CMP) plans to sell an initial batch of 25,000 Cold War-era M14 rifles to the public , with as many as 120,000 rifles eventually hit",
+    "ss": "Demokratlar Çıldıracak: 120.000 Soğuk Savaş Dönemi M14 Tüfeği ABD Sivil Pazarını Vurmaya Hazırlanıyor Demokratlar, Sivil Nişancılık Programı'nın (CMP) ilk parti olarak 25.000 Soğuk Savaş dönemi M14 tüfeğini halka satmayı planladığını ve sonunda 120.000 kadar tüfeğin vurulacağını öğrendiklerinde öfkelenecekler",
+    "u": "https://www.zerohedge.com/personal-finance/democrats-will-freak-120000-cold-war-era-m14-rifles-set-hit-us-civilian-market",
+    "ts": 1798159500000,
+    "tags": []
+   },
+   {
+    "t": "Sex Slaves, Wife-Beating, Nine-Year-Old Brides: Louisiana Imam's Lessons Caught On Video At Two Tax-Exempt Mosques",
+    "tt": "Seks Köleleri, Karısını Döven, Dokuz Yaşındaki Gelinler: Louisiana İmamının Dersleri Vergiden Muaf İki Camide Videoya Kaydedildi",
+    "s": "Sex Slaves, Wife-Beating, Nine-Year-Old Brides: Louisiana Imam's Lessons Caught On Video At Two Tax-Exempt Mosques Authored by Steve Watson via Modernity , The same Sheikh Abdallah Bayoumi who recently stood inside the Islamic Center of Baton Rouge and told men that women captured in jihad remain av",
+    "ss": "Seks Köleleri, Karısını Döven, Dokuz Yaşındaki Gelinler: Louisiana İmamının Vergiden Muaf İki Camide Kaydedilen Dersleri Steve Watson via Modernity tarafından yazılmıştır. Yakın zamanda Baton Rouge İslam Merkezi'nde duran ve erkeklere cihadda yakalanan kadınların hala dışarıda kaldığını söyleyen aynı Şeyh Abdallah Bayoumi",
+    "u": "https://www.zerohedge.com/political/sex-slaves-wife-beating-nine-year-old-brides-one-imams-lessons-caught-video-two-tax",
+    "ts": 1798157400000,
+    "tags": []
+   },
+   {
+    "t": "Amazon Spent $45 Million On A Brutal Sam Altman Movie, Then Dumped It After This Powerful Boss Watched It",
+    "tt": "Amazon, Acımasız Sam Altman Filmi İçin 45 Milyon Dolar Harcadı, Sonra Bu Güçlü Patron İzledikten Sonra Çöpe Attı",
+    "s": "Amazon Spent $45 Million On A Brutal Sam Altman Movie, Then Dumped It After This Powerful Boss Watched It Amazon CEO Andy Jassy personally watched his studio's unflattering movie about OpenAI boss Sam Altman, then talked with his studio chief about getting rid of it , the Wall Street Journal reporte",
+    "ss": "Amazon, Acımasız Sam Altman Filmi İçin 45 Milyon Dolar Harcadı, Sonra Bu Güçlü Patron Filmi İzledikten Sonra Çöpe Attı Amazon CEO'su Andy Jassy, ​​stüdyosunun OpenAI patronu Sam Altman hakkındaki hiç de hoş olmayan filmini bizzat izledi, ardından stüdyo şefiyle filmden kurtulma konusunda konuştu Wall Street Journal'ın raporu",
+    "u": "https://www.zerohedge.com/ai/amazon-spent-45-million-brutal-sam-altman-movie-then-dumped-it-after-powerful-boss-watched-it",
+    "ts": 1798155300000,
+    "tags": []
+   },
+   {
+    "t": "\"My Removal Was Imminent\": DeSantis Boots Dem Prosecutor Investigating His Wife's Charity, Just As She Predicted",
+    "tt": "\"Benim görevden alınmam yakındı\": DeSantis, Demokrat Savcının Tam Tahmin Ettiği Gibi Karısının Hayır Kurumunu Soruşturmasını Önledi",
+    "s": "\"My Removal Was Imminent\": DeSantis Boots Dem Prosecutor Investigating His Wife's Charity, Just As She Predicted Florida Gov. Ron DeSantis on Monday suspended Monique Worrell, the elected Democratic prosecutor for Orlando, for the second time, two weeks before he leaves office. Worrell had been exam",
+    "ss": "\"Benim görevden alınmam yakındı\": DeSantis Demokrat Savcı, Tam Tahmin Ettiği Gibi Karısının Hayırseverliğini Soruşturuyor Florida Valisi Ron DeSantis Pazartesi günü, Orlando'nun seçilmiş Demokrat savcısı Monique Worrell'i, görevden ayrılmadan iki hafta önce ikinci kez görevden uzaklaştırdı. Worrell sınava girmişti",
+    "u": "https://www.zerohedge.com/political/my-removal-was-imminent-desantis-boots-dem-prosecutor-investigating-his-wifes-charity",
+    "ts": 1798151400000,
+    "tags": []
+   },
+   {
+    "t": "Joe Rogan Spills The Beans On Conversation With RFK Jr. About The Powerful Interests Fueling Republican Corruption",
+    "tt": "Joe Rogan, RFK Jr. ile Cumhuriyetçi Yolsuzluğu Artıran Güçlü Çıkarlar Konusunda Yaptığı Konuşmada Kafasını Döküyor",
+    "s": "Joe Rogan Spills The Beans On Conversation With RFK Jr. About The Powerful Interests Fueling Republican Corruption Comedian and podcast powerhouse Joe Rogan accused Republicans opposed to marijuana reform of putting the financial interests of the pharmaceutical and alcohol industries ahead of the we",
+    "ss": "Joe Rogan, RFK Jr.'la Cumhuriyetçi Yolsuzluğu Artıran Güçlü Çıkarlar Hakkında Konuşmasında Bütün Şeyleri Döküyor Komedyen ve podcast'in dinamosu Joe Rogan, esrar reformuna karşı çıkan Cumhuriyetçileri, ilaç ve alkol endüstrilerinin mali çıkarlarını bizim önümüze koymakla suçladı.",
+    "u": "https://www.zerohedge.com/political/joe-rogan-spills-beans-conversation-rfk-jr-about-powerful-interests-fueling-republican",
+    "ts": 1798149600000,
+    "tags": []
+   },
+   {
+    "t": "More Than 36,000 Truckers Taken Off US Roads For Failing English Requirements",
+    "tt": "36.000'den Fazla Kamyoncu İngilizce Gereksinimlerini Karşılamadığı İçin ABD Yollarından Çıkarıldı",
+    "s": "More Than 36,000 Truckers Taken Off US Roads For Failing English Requirements More than 36,000 commercial truck drivers have been taken off U.S. roads for failing to meet English-language standards as the Trump administration intensifies scrutiny of the trucking industry, according to Fox News . Fed",
+    "ss": "36.000'den Fazla Kamyoncu, İngilizce Gereksinimlerini Karşılamadığı İçin ABD Yollarından Çıkarıldı Fox News'e göre, Trump yönetimi kamyon taşımacılığı endüstrisine yönelik incelemeleri yoğunlaştırırken, 36.000'den fazla ticari kamyon sürücüsü İngilizce dil standartlarını karşılayamadıkları için ABD yollarından çıkarıldı. Fed",
+    "u": "https://www.zerohedge.com/markets/more-36000-truckers-taken-us-roads-failing-english-requirements",
+    "ts": 1798147800000,
+    "tags": []
+   },
+   {
     "t": "Musk Blasts Democrat Rep. Panetta's Desperate Attempt To Spin Starlink Restrictions In Ukraine",
     "tt": "Musk, Demokrat Temsilci Panetta'nın Ukrayna'daki Starlink Kısıtlamalarını Değiştirmeye Yönelik Umutsuz Girişimini Kınadı",
     "s": "Musk Blasts Democrat Rep. Panetta's Desperate Attempt To Spin Starlink Restrictions In Ukraine Summary : Musk Responds To Rep. Panetta, Calling Him \" Traitor \"&nbsp; SpaceX Fires Back At MSM's \"Misinformation\" Campaign , Exposes \"Extensive\" Unauthorized Starlink Use In Ukraine's Drone War&nbsp; Musk",
@@ -581,81 +653,54 @@
     "u": "https://www.zerohedge.com/political/wild-video-christmas-shopping-descends-topless-brawl-outside-victorias-secret-mall",
     "ts": 1798146000000,
     "tags": []
-   },
-   {
-    "t": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-    "tt": "Kongre: Harcayın, Harcayın, Ödünç Alın, Ödünç Alın, Şişirin, Şişirin - Çökene Kadar",
-    "s": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash Authored by Rep. John J. Duncan Jr. The year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government had accumulated since the founding of our Coun",
-    "ss": "Kongre: Harcayın, Harcayın, Ödünç Alın, Ödünç Alın, Şişirin, Şişirin - Çökene Kadar Yazar: Temsilci John J. Duncan Jr. Kongre'ye ilk seçildiğim yıl - 1988 - ulusal borcumuz 2,6 trilyon doların biraz üzerindeydi. Bu, ulusal hükümetimizin Konseyimizin kuruluşundan bu yana biriktirdiği borç miktarıydı.",
-    "u": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-    "ts": 1798142700000,
-    "tags": []
-   },
-   {
-    "t": "Democrats Just Hired The Lawyer Who Beat Trump's DOJ, And They're Preparing To Double The Team Behind Him",
-    "tt": "Demokratlar, Trump'ın Adalet Bakanlığı'nı yenen avukatı işe aldılar ve onun arkasındaki ekibi ikiye katlamaya hazırlanıyorlar",
-    "s": "Democrats Just Hired The Lawyer Who Beat Trump's DOJ, And They're Preparing To Double The Team Behind Him Incoming House Speaker Hakeem Jeffries on Wednesday named David O'Neil, a former Obama Justice Department official who worked on President Trump's first impeachment trial , as the House's top la",
-    "ss": "Demokratlar, Trump'ın Adalet Bakanlığı'nı yenen avukatı az önce işe aldılar ve onun arkasındaki ekibi ikiye katlamaya hazırlanıyorlar Temsilciler Meclisi'nin yeni sözcüsü Hakeem Jeffries, çarşamba günü, Başkan Trump'ın ilk görevden alınma davasında çalışan eski Obama Adalet Bakanlığı yetkilisi David O'Neil'i Temsilciler Meclisi'nin en üst düzey yetkilisi olarak adlandırdı.",
-    "u": "https://www.zerohedge.com/political/democrats-just-hired-lawyer-who-beat-trumps-doj-and-theyre-preparing-double-team-behind",
-    "ts": 1798141200000,
-    "tags": []
-   },
-   {
-    "t": "Physical Gold And Silver Are \"Must Owns\" In This Chaotic Digital Age",
-    "tt": "Bu Kaotik Dijital Çağda Fiziksel Altın ve Gümüş \"Sahip Olunması Gerekenler\"",
-    "s": "Physical Gold And Silver Are \"Must Owns\" In This Chaotic Digital Age Submitted by QTR's Fringe Finance When I sit back and think about what I want to own heading into 2027, there’s one thing that makes a ton of sense to me. I released my 27 Stocks I’m Watching for 2027 this week which runs the gamut",
-    "ss": "QTR'nin Fringe Finance Tarafından Sunulan Bu Kaotik Dijital Çağda Fiziksel Altın ve Gümüş \"Sahip Olunması Gerekenler\" Arkama yaslanıp 2027'ye doğru neye sahip olmak istediğimi düşündüğümde, bana çok anlamlı gelen bir şey var. Bu hafta 2027 için İzlediğim 27 Hisse Senedi'ni yayınladım.",
-    "u": "https://www.zerohedge.com/markets/physical-gold-and-silver-are-must-owns-chaotic-digital-age",
-    "ts": 1798139700000,
-    "tags": []
-   },
-   {
-    "t": "\"It Is Puzzling\": Murder Case Against Jill Biden's Ex-Husband Goes Dark",
-    "tt": "\"Şaşırtıcı\": Jill Biden'ın Eski Kocasına Karşı Cinayet Davası Karanlıklaşıyor",
-    "s": "\"It Is Puzzling\": Murder Case Against Jill Biden's Ex-Husband Goes Dark Jill Biden's ex-husband goes on trial for murder in May, and the case against him is disappearing from public view: eight defense motions were filed under seal last month, with the state's agreement . Even the cause of his wife'",
-    "ss": "\"Şaşırtıcı\": Jill Biden'ın Eski Kocasına Karşı Cinayet Davası Karanlıklaşıyor Jill Biden'ın eski kocası Mayıs ayında cinayetten yargılanıyor ve ona karşı açılan dava kamuoyunun gözünden kayboluyor: Geçen ay eyaletin onayıyla sekiz savunma dilekçesi mühürlü olarak sunuldu. Karısının bile sebebi",
-    "u": "https://www.zerohedge.com/political/it-puzzling-murder-case-against-jill-bidens-ex-husband-goes-dark",
-    "ts": 1798138200000,
-    "tags": []
-   },
-   {
-    "t": "It's A Wonderful Life, Or Is It? Wealth, Power, & The American Dream",
-    "tt": "Harika Bir Hayat mı, Yoksa Öyle mi? Zenginlik, Güç ve Amerikan Rüyası",
-    "s": "It's A Wonderful Life, Or Is It? Wealth, Power, &amp; The American Dream Authored by John &amp; Nisha Whitehead via The Rutherford Institute , \"We have become a great nation, but at what cost? Ask the red man, the black man, the immigrant, the elderly, the ill. We have built a railroad across the st",
-    "ss": "Harika Bir Hayat mı, Yoksa Öyle mi? Zenginlik, Güç ve Amerikan Rüyası John & Nisha Whitehead tarafından Rutherford Enstitüsü aracılığıyla yazılmıştır: \"Büyük bir ulus olduk, ama ne pahasına olursa olsun? Kızılderili adama, siyah adama, göçmene, yaşlılara, hastalara sorun. Cadde boyunca bir demiryolu inşa ettik.",
-    "u": "https://www.zerohedge.com/personal-finance/its-wonderful-life-or-it-wealth-power-american-dream",
-    "ts": 1798136700000,
-    "tags": []
-   },
-   {
-    "t": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move",
-    "tt": "\"Veto Makinesi\" Trump Sonuçta Nvidia Tasarısını İmzalayacak Ve Şimdi Sıra Pekin'de",
-    "s": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move President Trump said on Thursday that he will sign the Nvidia chip bill , the sweeping crackdown on China's access to American AI chips and chipmaking tools that he spent the week trashing. \"I think it's a bill that ",
-    "ss": "Sonuçta \"Veto Makinesi\" Trump Nvidia Yasa Tasarısını İmzalayacak Ve Şimdi Sıra Pekin'de Başkan Trump perşembe günü yaptığı açıklamada, Çin'in Amerikan yapay zeka yongalarına ve yonga yapım araçlarına erişimine yönelik, hafta boyunca çöpe atmakla geçirdiği kapsamlı baskıyı içeren Nvidia yonga yasasını imzalayacağını söyledi. \"Sanırım bu bir yasa tasarısı",
-    "u": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move",
-    "ts": 1798136045000,
-    "tags": []
-   },
-   {
-    "t": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan",
-    "tt": "Kuzeybatı Pakistan'da Cenaze Saldırısında En Az 27 Kişi Öldü",
-    "s": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan This week has already seen significant violence explode in the historically restive Af-Pak border region, given the recent flare-up in fighting between Pakistan and the Afghan Taliban. But Thursday saw a massive suicide bombing at a ",
-    "ss": "Kuzeybatı Pakistan'da Cenaze İntihar Bombasında En Az 27 Kişi Öldü Pakistan ile Afgan Talibanı arasındaki çatışmalarda son zamanlarda yaşanan alevlenme göz önüne alındığında, bu hafta zaten tarihsel olarak huzursuz olan Af-Pak sınır bölgesinde ciddi şiddet olaylarına tanık olduk. Ancak perşembe günü büyük bir intihar saldırısına tanık olundu.",
-    "u": "https://www.zerohedge.com/geopolitical/suicide-bombing-funeral-kills-least-27-northwest-pakistan",
-    "ts": 1798134300000,
-    "tags": []
-   },
-   {
-    "t": "Trump Wants States To Pay Back Every Dollar In SNAP Benefits Lost To Fraud Or Negligence",
-    "tt": "Trump, Eyaletlerden Dolandırıcılık veya İhmalden Kaynaklanan SNAP Faydalarının Her Dolarını Geri Ödemesini İstiyor",
-    "s": "Trump Wants States To Pay Back Every Dollar In SNAP Benefits Lost To Fraud Or Negligence President Trump signed an executive order on Wednesday requiring states to repay the full value of SNAP benefits they issued due to negligence or fraud. The order puts the onus of those losses back onto the stat",
-    "ss": "Trump, Eyaletlerden Dolandırıcılık veya İhmalden Kaynaklanan SNAP Yardımlarının Her Dolarını Geri Ödemesini İstiyor Başkan Trump Çarşamba günü, eyaletlerin ihmal veya dolandırıcılık nedeniyle verdikleri SNAP yardımlarının tam değerini geri ödemesini gerektiren bir idari emri imzaladı. Emir, bu kayıpların sorumluluğunu tekrar statüye yüklüyor",
-    "u": "https://www.zerohedge.com/political/trump-wants-states-pay-back-every-dollar-snap-benefits-lost-fraud-or-negligence",
-    "ts": 1798133400000,
-    "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Resmi Gazete'de bugün (25.12.2026)",
+    "tt": null,
+    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+    "ss": null,
+    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-25122026-3798800",
+    "ts": 1798151329000,
+    "tags": []
+   },
+   {
+    "t": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+    "tt": null,
+    "s": "Elektrik ve doğal gaz iletim yatırımlarının aksamadan yürütülmesi için Cumhurbaşkanlığı Genelgesi yayımlandı. Kamu kurumlarından işlemleri geciktirmemeleri ve TEİAŞ ile BOTAŞ'a gerekli desteği sağlamaları istendi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+    "ts": 1798150298000,
+    "tags": []
+   },
+   {
+    "t": "Tesla, ilk Cybercab aracını özel bir müşteriye teslim etti",
+    "tt": null,
+    "s": "Tesla CEO'su Elon Musk, şirketin ilk Cybercab aracını özel bir müşteriye teslim ettiğini duyurdu. Bu teslimat, direksiyonu veya pedalları bulunmayan iki kişilik robotaksi modelinin özel bir müşteriye yapılan ilk satışı olma özelliğini taşıyor.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/tesla-ilk-cybercab-aracini-ozel-bir-musteriye-teslim-etti-3798798",
+    "ts": 1798148694000,
+    "tags": []
+   },
+   {
+    "t": "Tüketici hakem heyeti başvuru sınırı artırıldı",
+    "tt": null,
+    "s": "Tüketici hakem heyetlerine başvurularda parasal sınır, 2027 yılı için 237 bin liraya yükseltildi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797",
+    "ts": 1798148438000,
+    "tags": []
+   },
+   {
+    "t": "2027 asgari ücret kararı Resmi Gazete'de",
+    "tt": null,
+    "s": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı. Günlük 1432 lira 20 kuruş, aylık brüt 42 bin 966 lira olarak belirlenen asgari ücret, 1 Ocak 2027'den itibaren uygulanacak.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
+    "ts": 1798147435000,
+    "tags": []
+   },
    {
     "t": "İkinci el araç satışında 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı",
     "tt": null,
@@ -699,51 +744,6 @@
     "ss": null,
     "u": "https://www.bloomberght.com/trump-cin-e-cip-kisitlamasi-getiren-tasariyi-imzalayacak-3798789",
     "ts": 1798135929000,
-    "tags": []
-   },
-   {
-    "t": "Eurostar yolcularına sahte rezervasyon iptali mesajları gönderildi",
-    "tt": null,
-    "s": "Eurostar'ın yaklaşık 1800 yolcusuna, rezervasyonlarının teknik sorun nedeniyle iptal edildiğini bildiren sahte e-postalar gönderildi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787",
-    "ts": 1798134165000,
-    "tags": []
-   },
-   {
-    "t": "Kimya ihracatında yıl sonu beklentisi 34 milyar dolar",
-    "tt": null,
-    "s": "Ticaret Bakanı Ömer Bolat, kimya sektörünün ihracatının Ocak-Kasım döneminde yıllık yüzde 8,6 artarak 31,7 milyar dolara ulaştığını bildirdi. Bolat, sektörün yıl sonunda 34 milyar dolarlık ihracata ulaşmasını beklediklerini söyledi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/kimya-ihracatinda-yil-sonu-beklentisi-34-milyar-dolar-3798786",
-    "ts": 1798133892000,
-    "tags": []
-   },
-   {
-    "t": "Belçika, Ukrayna'ya 10 F-16 devredecek",
-    "tt": null,
-    "s": "Belçika, Ukrayna'ya 10 F-16 devrini öngören anlaşmayı imzaladı. Uçakların 6'sı kullanıma hazır teslim edilecek, kalan 4'ü ise diğer F-16'ların bakım ve onarımında kullanılmak üzere sökülerek gönderilecek.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/belcika-ukrayna-ya-10-f-16-devredecek-3798785",
-    "ts": 1798133638000,
-    "tags": []
-   },
-   {
-    "t": "Ticaret Bakanlığı'ndan \"Made in EU\" açıklaması: Yol haritası güncelleniyor",
-    "tt": null,
-    "s": "Ticaret Bakanlığı, otomotiv sektörü temsilcileriyle \"Made in EU\" gündemini ve 2027 yol haritasını değerlendirdi. Bakanlık, AB ile temasları sürdüreceğini ve yerli üreticileri haksız rekabete karşı koruyacak tedbirleri uygulayacağını bildirdi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779",
-    "ts": 1798131711000,
-    "tags": []
-   },
-   {
-    "t": "İran: Saldırılara coğrafi sınır gözetmeden karşılık vereceğiz",
-    "tt": null,
-    "s": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin ulusal güvenliğine ve egemenliğine yönelik her türlü saldırıya coğrafi sınır gözetmeden derhal karşılık vereceklerini söyledi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/iran-saldirilara-cografi-sinir-gozetmeden-karsilik-verecegiz-3798766",
-    "ts": 1798127598000,
     "tags": []
    }
   ]
