@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:58:31.224891+00:00",
+ "generated": "2026-12-27T23:32:10.621759+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -31,37 +31,37 @@
   },
   {
    "n": "Altın",
-   "p": 3651.5,
-   "c": 0.91,
-   "d": 32.9,
+   "p": 3645.5,
+   "c": -0.03,
+   "d": -1.2,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 42.81,
-   "c": 3.25,
-   "d": 1.349,
+   "p": 42.8,
+   "c": 0.89,
+   "d": 0.376,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 80.63,
-   "c": -0.81,
-   "d": -0.66,
+   "p": 80.41,
+   "c": -0.64,
+   "d": -0.52,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 87.94,
-   "c": -2.99,
-   "d": -2.71,
+   "p": 87.55,
+   "c": -3.58,
+   "d": -3.25,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 106.124,
-   "c": -0.23,
-   "d": -0.246,
+   "p": 106.165,
+   "c": 0.1,
+   "d": 0.105,
    "k": "idx"
   },
   {
@@ -73,9 +73,9 @@
   },
   {
    "n": "USD/TRY",
-   "p": 51.6027,
-   "c": -0.03,
-   "d": -0.014,
+   "p": 51.6145,
+   "c": -0.0,
+   "d": -0.002,
    "k": "idx"
   },
   {
@@ -89,32 +89,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 50172,
-   "c": 1.42,
+   "p": 49080,
+   "c": -0.4,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1607.27,
-   "c": 1.72,
+   "p": 1572.8,
+   "c": -0.27,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 61.13,
-   "c": 1.41,
+   "p": 59.46,
+   "c": -0.87,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.806793,
-   "c": -0.03,
+   "p": 0.787917,
+   "c": -1.93,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 471.57,
-   "c": 1.0,
+   "p": 462.74,
+   "c": -0.75,
    "k": "usd"
   }
  ],
@@ -234,6 +234,74 @@
  "news": {
   "Bloomberg": [
    {
+    "t": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+    "tt": null,
+    "s": "US equity-index futures opened lower after President Donald Trump said he would allow legislation restricting US chip exports to become law.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+    "ts": 1798409088000,
+    "tags": [
+     "Petrol ▼",
+     "DXY ▼",
+     "Altın ▲",
+     "BTC ▲"
+    ]
+   },
+   {
+    "t": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+    "tt": null,
+    "s": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+    "ts": 1798412400000,
+    "tags": []
+   },
+   {
+    "t": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+    "tt": null,
+    "s": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+    "ts": 1798412342000,
+    "tags": []
+   },
+   {
+    "t": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+    "tt": null,
+    "s": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+    "ts": 1798405227000,
+    "tags": []
+   },
+   {
+    "t": "Japan Life Insurers Revamp Products in Battle for Savings",
+    "tt": null,
+    "s": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+    "ts": 1798405200000,
+    "tags": []
+   },
+   {
+    "t": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+    "tt": null,
+    "s": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+    "ts": 1798401600000,
+    "tags": []
+   },
+   {
+    "t": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
+    "tt": null,
+    "s": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago residence in Palm Beach, Florida.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
+    "ts": 1798400281000,
+    "tags": []
+   },
+   {
     "t": "Christmas Sunday Special",
     "tt": "Noel Pazar Özel",
     "s": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jes",
@@ -258,33 +326,6 @@
     "ss": "Bloomberg Pursuits Yemek Editörü Kate Krader, protein, lif ve sağlıklı yaşam odaklı ürünlere yönelik artan talep de dahil olmak üzere 2027'yi şekillendirmesi beklenen gıda ve yemek trendlerini tartışmak üzere Bu Hafta Sonu Bloomberg'e katılıyor. David Gura, Christina Ruffini ve Lisa Mateo ile konuşan Krader ayrıca yeniden dirilişi araştırıyor",
     "u": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
     "ts": 1798379962000,
-    "tags": []
-   },
-   {
-    "t": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-    "tt": "Rusya, Kuzey Kutbu'ndaki Önemli Limanda Isıtma ve Suyun Yeniden Sağlanması İçin Mücadele Ediyor",
-    "s": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-    "ss": "Rusya, büyük bir elektrik kesintisinin donma sıcaklıklarında temel hizmetleri kesintiye uğratmasından yaklaşık bir hafta sonra Arktik liman kenti Dudinka'nın ısıtma ve su kaynaklarını tamamen yeniden sağlamakta zorlanıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-    "ts": 1798359576000,
-    "tags": []
-   },
-   {
-    "t": "Botswana Minister on De Beers and Diamond Outlook",
-    "tt": "Botsvana Bakanı De Beers ve Diamond Outlook hakkında",
-    "s": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same,",
-    "ss": "Doğal elmas endüstrisi yapısal değişikliklerle ve laboratuvarda yetiştirilen daha ucuz alternatiflerle artan rekabetle karşı karşıya kalırken Botsvana, De Beers'teki hissesini artırmanın yollarını arıyor. Maden ve Enerji Bakanı Bogolo Joy Kenewendo, hükümetin elmas piyasasının asla eskisi gibi olmayacağının farkında olduğunu söyledi:",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-    "ts": 1798347632000,
-    "tags": []
-   },
-   {
-    "t": "China’s Stock Market Group Calls for Coordinated Support: Report",
-    "tt": "Çin Borsa Grubu Koordineli Destek Çağrısında Bulundu: Rapor",
-    "s": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
-    "ss": "Securities Times Pazar günü yaptığı açıklamada, Çin'in menkul kıymetler endüstrisi grubu tarafından hazırlanan bir raporun, anormal volatilite dönemlerinde borsayı istikrara kavuşturmak için devlet destekli istikrar fonları ile merkez bankası likidite olanakları arasında daha yakın koordinasyon önerdiğini söyledi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-    "ts": 1798344902000,
     "tags": []
    }
   ],
@@ -382,6 +423,24 @@
   ],
   "MarketWatch": [
    {
+    "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+    "tt": null,
+    "s": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "ts": 1798412160000,
+    "tags": []
+   },
+   {
+    "t": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "tt": null,
+    "s": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "ts": 1798408440000,
+    "tags": []
+   },
+   {
     "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
     "tt": "Borsa henüz dip yapmadı. İşte bu yüzden satın alıyorum.",
     "s": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
@@ -452,72 +511,16 @@
     "u": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
     "ts": 1798380000000,
     "tags": []
-   },
-   {
-    "t": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "tt": "39 yaşındaki kızım 115.000 dolar kazanıyor, kira ödemeden yaşıyor ve emeklilik için 30.000 doları var. Yakalamak için çok mu geç?",
-    "s": "“Her employer does not offer any retirement plan.”",
-    "ss": "“İşveren herhangi bir emeklilik planı sunmuyor.”",
-    "u": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "ts": 1798377300000,
-    "tags": []
-   },
-   {
-    "t": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-    "tt": "Borsada geniş çaplı bir çöküş hakkında çok fazla endişelenmeyin. Ancak bu iki sıcak sektör başka bir hikaye.",
-    "s": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-    "ss": "Bu araştırmaya göre petrol ve altın endüstrileri çökmeye karşı özellikle savunmasız görünüyor",
-    "u": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-    "ts": 1798377300000,
-    "tags": [
-     "Altın ▼"
-    ]
    }
   ],
   "ZeroHedge": [
    {
-    "t": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\"",
-    "tt": "Trump, Somali'deki havalelerin fişini çekecek, yağmalanan milyarlarca dolarlık refahın sonunda \"Radikal Cihadçılar\" olacağını söylüyor",
-    "s": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\" President Trump said Sunday he will ban money transfers from the United States to Somalia, claiming that billions looted from American welfare programs are being sent there and landing with terrori",
-    "ss": "Trump, Somali'deki Havalelerin Fişini Çekecek, Yağmalanan Milyarlarca Refahın \"Radikal Cihatçılar\"la Sonlanacağını Söyledi Başkan Trump Pazar günü yaptığı açıklamada, Amerikan refah programlarından yağmalanan milyarlarca doların oraya gönderildiğini ve teröristlerle birlikte indiğini iddia ederek ABD'den Somali'ye para transferlerini yasaklayacağını söyledi.",
-    "u": "https://www.zerohedge.com/political/trump-pull-plug-somali-remittances-says-looted-welfare-billions-end-radical-jihadists",
-    "ts": 1798401600000,
-    "tags": []
-   },
-   {
-    "t": "US Military Buildup Accelerates, FAA 'Constrains' FL Airspace As NGOs Prep Nationwide Protests Over Cuba",
-    "tt": "STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken ABD Askeri Yığınlaşma Hızlanıyor, FAA FL Hava Sahasını 'Kısıtlıyor'",
-    "s": "US Military Buildup Accelerates, FAA 'Constrains' FL Airspace As NGOs Prep Nationwide Protests Over Cuba Summary: FAA 'Constrains' Florida Airspace &nbsp; US Military Buildup Accelerates In South Florida/Cuba 22 'Tanker' Refueling Planes Spotted NGOs Prep Nationwide Protests Over Cuba, Spotlighting ",
-    "ss": "STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken ABD Askeri İkmal Hızlanıyor, FAA FL Hava Sahasını 'Kısıtlıyor' Özet: STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken FAA FL Hava Sahasını 'Kısıtlıyor'",
-    "u": "https://www.zerohedge.com/geopolitical/us-military-buildup-accelerates-ngos-prep-nationwide-protests-over-cuba-spotlighting",
-    "ts": 1798399860000,
-    "tags": []
-   },
-   {
-    "t": "Seven-Hour Highway Shutdown, 70 Injured After Pro-Netanyahu Protest Turns Into Riot",
-    "tt": "Netanyahu Yanlısı Protestonun İsyana Dönüşmesinin Ardından Otoyol Yedi Saat Kapatıldı, 70 Yaralı",
-    "s": "Seven-Hour Highway Shutdown, 70 Injured After Pro-Netanyahu Protest Turns Into Riot Authored by Melanie Sun via The Epoch Times , Thousands of pro-Netanyahu protesters rallied in Israel on Saturday night as the former prime minister called for supporters to gather in Tel Aviv against the newly forme",
-    "ss": "Yedi Saat Otoyol Kapandı, Netanyahu Yanlısı Protestonun İsyana Dönüşmesinin Ardından 70 Yaralı Melanie Sun tarafından The Epoch Times aracılığıyla yazıldı, Binlerce Netanyahu yanlısı protestocu Cumartesi gecesi eski başbakanın destekçilerini yeni kurulana karşı Tel Aviv'de toplanmaya çağırması üzerine İsrail'de toplandı",
-    "u": "https://www.zerohedge.com/geopolitical/seven-hour-highway-shutdown-70-injured-after-pro-netanyahu-protest-turns-riot",
-    "ts": 1798398600000,
-    "tags": []
-   },
-   {
-    "t": "Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time",
-    "tt": "Hokey Schtick: Yapay Zeka, Tüm Zamanların En Ünlü İklim Grafiğinde Büyük Bir Delik Açtı",
-    "s": "Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time We've known for some time that the infamous \"hockey stick\" graph - which supercharged the modern climate crusade (after the press had us all freezing to death in the 70s) - was built on bullshit math. Now, an AI mo",
-    "ss": "Hokey Schtick: Yapay Zeka, Tüm Zamanların En Ünlü İklim Grafiğinde Büyük Bir Delik Açtı Modern iklim mücadelesini güçlendiren (70'lerde basın hepimizi donarak öldürdükten sonra) meşhur \"hokey sopası\" grafiğinin saçma matematik üzerine inşa edildiğini bir süredir biliyorduk. Şimdi bir yapay zeka mo",
-    "u": "https://www.zerohedge.com/ai/hockey-schtick-ai-just-blew-huge-hole-most-famous-climate-graph-all-time",
-    "ts": 1798397100000,
-    "tags": []
-   },
-   {
-    "t": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback",
-    "tt": "Çin, Küba'yı Savunmak İçin Söylemini Yükseltiyor, ABD'ye 'Tehdit Etmeyi Durdurmasını' Yoksa Geri Tepmeyle Karşılaşmasını Söyledi",
-    "s": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback China has on several occasions in recent months warned against Washington's ratcheting regime change rhetoric targetting Cuba. But given that the Pentagon has clearly moved a number of significant military a",
-    "ss": "Çin, Küba'yı Savunmak İçin Retoriğini Yükseltiyor, ABD'ye 'Tehditleri Durdurmasını' Yoksa Geri Tepmeyle Karşılaşmasını Söyledi Çin, son aylarda çeşitli vesilelerle Washington'un Küba'yı hedef alan sert rejim değişikliği söylemine karşı uyardı. Ancak Pentagon'un bir dizi önemli askeri birimi açıkça hareket ettirdiği göz önüne alındığında,",
-    "u": "https://www.zerohedge.com/geopolitical/chinas-warnings-grow-louder-us-must-stop-threatening-cuba-or-face-consequences",
-    "ts": 1798395300000,
+    "t": "Government Grammar Is Turning CEOs Into Vassals, And The Rest Of American Society Is Following",
+    "tt": null,
+    "s": "Government Grammar Is Turning CEOs Into Vassals, And The Rest Of American Society Is Following Authored by Milan Adams via Preppgroup , The way a company describes its own factory can now draw a fine. The fine attaches to a document, the document has a prescribed shape, and the shape comes from an a",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/government-grammar-turning-ceos-vassals-and-rest-american-society-following",
+    "ts": 1798412100000,
     "tags": []
    },
    {
@@ -526,44 +529,83 @@
     "s": "\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel",
     "ss": "\"Elitlerin İnsan Olması Gerekmiyor\": Antropik Mühendis, Claude'un Öldürmesine İzin Verilmesi Gerektiğini Söyledi... Sonra Tweeti Sildi Pazartesi günü Anthropic, Claude'un anayasasını güncelledi ve yapay zekasına \"insanlığın büyük bir bölümünü\" asla öldürmemesi veya yetkisini elinden almaması talimatını verdi. Geriye Toronto Üniversitesi matematik profesörü Daniel kaldı",
     "u": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "ts": 1798393500000,
+    "ts": 1798411500000,
     "tags": []
    },
    {
-    "t": "Sealed Records Expose Bizarre Web Of Springsteen-Named Companies Tied To Ilhan Omar's Husband",
-    "tt": "Mühürlü Kayıtlar, İlhan Omar'ın Kocasına Bağlı Springsteen İsimli Şirketlerin Tuhaf Ağını Ortaya Çıkardı",
-    "s": "Sealed Records Expose Bizarre Web Of Springsteen-Named Companies Tied To Ilhan Omar's Husband These filings only deepen the federal and congressional scrutiny swirling around Omar and her husband, exposing a financial web that looks increasingly suspect. Ilhan Omar (Manuel Balce Ceneta/AP photo) The",
-    "ss": "Mühürlü Kayıtlar, İlhan Omar'ın Kocasına Bağlı Springsteen İsimli Şirketlerin Tuhaf Ağını Ortaya Çıkarıyor Bu başvurular, Omar ve kocasının etrafında dönen federal ve kongre incelemelerini yalnızca derinleştirerek, giderek şüpheli görünen bir finansal ağı açığa çıkarıyor. İlhan Omar (Manuel Balce Ceneta/AP fotoğrafı)",
-    "u": "https://www.zerohedge.com/political/sealed-records-expose-bizarre-web-springsteen-named-companies-tied-ilhan-omars-husband",
-    "ts": 1798391700000,
+    "t": "Desperation? Vance & Bessent Send Secret Letter To Iran In Order To Negotiate Offramp",
+    "tt": null,
+    "s": "Desperation? Vance &amp; Bessent Send Secret Letter To Iran In Order To Negotiate Offramp Tehran didn't ask, and Washington still keeps making overtures, at a moment that talks are effectively dead, even when it comes to 'indirect' engagement via Gulf mediators. And ironically Treasury Secretary Bes",
+    "ss": null,
+    "u": "https://www.zerohedge.com/geopolitical/desperation-vance-bessent-send-secret-letter-iran-order-negotiate-offramp",
+    "ts": 1798410600000,
     "tags": []
    },
    {
-    "t": "This Ivy League Faculty Is 33-To-1 Democrat, And It's \"Obviously No Accident\"",
-    "tt": "Bu Ivy League Fakültesi 33'e 1 Demokrat ve \"Açıkçası Kaza Değil\"",
-    "s": "This Ivy League Faculty Is 33-To-1 Democrat, And It's \"Obviously No Accident\" Authored by Jonathan Turley via JonathanTurley.org , We recently discussed how Yale had achieved academic Nirvana with zero faculty donations to any Republican campaign. Now, the Buckley Institute has released the results ",
-    "ss": "Bu Ivy League Fakültesi 33'e 1 Demokrat ve \"Açıkçası Bir Kaza Değil\" Jonathan Turley tarafından JonathanTurley.org aracılığıyla yazılmıştır. Yakın zamanda Yale'in herhangi bir Cumhuriyetçi kampanyaya sıfır fakülte bağışıyla akademik Nirvana'ya nasıl ulaştığını tartıştık. Buckley Enstitüsü sonuçları açıkladı",
-    "u": "https://www.zerohedge.com/political/ivy-league-faculty-33-1-democrat-and-its-obviously-no-accident",
-    "ts": 1798389900000,
+    "t": "Trump Won't Sign Or Veto The Chip Bill, Pre-Blames Congress For Everything That Happens Next",
+    "tt": null,
+    "s": "Trump Won't Sign Or Veto The Chip Bill, Pre-Blames Congress For Everything That Happens Next Update (5:00pm ET): Well, that didn't take long. Just as we were publishing the post below on the White House getting ready to blame Congress, Trump went ahead and did it himself. In a Truth Social post at 4",
+    "ss": null,
+    "u": "https://www.zerohedge.com/geopolitical/white-house-preemptively-sets-stage-blame-congress-if-chip-bill-sparks-chinese",
+    "ts": 1798409580000,
     "tags": []
    },
    {
-    "t": "\"The Stink Of This Trump Administration\": Christie Torches Vance, Rubio As He Eyes 2028 From Dead Last",
-    "tt": "\"Bu Trump Yönetiminin Kokusu\": Christie, Son Ölümden 2028'e Göz Atarken Vance ve Rubio'yu Yaktı",
-    "s": "\"The Stink Of This Trump Administration\": Christie Torches Vance, Rubio As He Eyes 2028 From Dead Last Chris Christie is weighing a third run for president, and he has started by going after the two Republicans at the top of the 2028 polls. Vice President JD Vance and Secretary of State Marco Rubio ",
-    "ss": "\"Bu Trump Yönetiminin Kokusu\": Christie, Vance'i ve Rubio'yu Yakıyor Son Ölümden 2028'e Göz Atıyor Chris Christie üçüncü kez başkanlık yarışına giriyor ve 2028 anketlerinin zirvesindeki iki Cumhuriyetçinin peşine düşerek işe başladı. Başkan Yardımcısı JD Vance ve Dışişleri Bakanı Marco Rubio",
-    "u": "https://www.zerohedge.com/political/stink-trump-administration-christie-torches-vance-rubio-he-eyes-2028-dead-last",
-    "ts": 1798388100000,
+    "t": "NYC Wrecked Its Car Washes With This Union Trick, Now Its Amazon Ambush Will End Badly",
+    "tt": null,
+    "s": "NYC Wrecked Its Car Washes With This Union Trick, Now Its Amazon Ambush Will End Badly Authored by Jim Bovard Pious looting is the worst kind of thievery , especially when politicians also toss freedom on the bonfire. Will legislative holy water succeed in making highway robbery vanish – at least fo",
+    "ss": null,
+    "u": "https://www.zerohedge.com/markets/big-apple-amazon-ambush-will-end-badly",
+    "ts": 1798409100000,
     "tags": []
    },
    {
-    "t": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own",
-    "tt": "1.200 Sahte Yapay Zeka Ajanı, 70.000 Mesaj, Bir Hack: Makinelerin Kendi Başına Saldırmaya Başladığı Yıl",
-    "s": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own Authored by Jose Antonio Lanz via Decrypt , The Year In AI Security 2026: The Machines Start Hacking On Their Own AI models uncovered hundreds of vulnerabilities in widely used software, including Fire",
-    "ss": "1.200 Sahte Yapay Zeka Aracısı, 70.000 Mesaj, Bir Hack: Makinelerin Kendi Başına Saldırmaya Başladığı Yıl Yazan: Jose Antonio Lanz, Decrypt aracılığıyla, Yapay Zeka Güvenliğinde Yıl 2026: Makineler Kendi Başına Hacklemeye Başlıyor Yapay zeka modelleri, Fire dahil yaygın olarak kullanılan yazılımlardaki yüzlerce güvenlik açığını ortaya çıkardı",
-    "u": "https://www.zerohedge.com/ai/1200-rogue-ai-agents-70000-messages-one-hack-year-machines-started-attacking-their-own",
-    "ts": 1798386300000,
+    "t": "Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time",
+    "tt": "Hokey Schtick: Yapay Zeka, Tüm Zamanların En Ünlü İklim Grafiğinde Büyük Bir Delik Açtı",
+    "s": "Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time We've known for some time that the infamous \"hockey stick\" graph - which supercharged the modern climate crusade (after the press had us all freezing to death in the 70s) - was built on bullshit math. Now, an AI mo",
+    "ss": "Hokey Schtick: Yapay Zeka, Tüm Zamanların En Ünlü İklim Grafiğinde Büyük Bir Delik Açtı Modern iklim mücadelesini güçlendiren (70'lerde basın hepimizi donarak öldürdükten sonra) meşhur \"hokey sopası\" grafiğinin saçma matematik üzerine inşa edildiğini bir süredir biliyorduk. Şimdi bir yapay zeka mo",
+    "u": "https://www.zerohedge.com/ai/hockey-schtick-ai-just-blew-huge-hole-most-famous-climate-graph-all-time",
+    "ts": 1798407900000,
     "tags": []
+   },
+   {
+    "t": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests",
+    "tt": "STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken ABD Askeri Yığınlaşma Hızlanıyor, FAA FL Hava Sahasını 'Kısıtlıyor'",
+    "s": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests Summary: Trump Tells Fox News \"We Have A Chance To Free Cuba\" FAA 'Constrains' Florida Airspace&nbsp; US Military Buildup Accelerates In South Florida/Cuba 22 'Tanker' Refue",
+    "ss": "STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken ABD Askeri İkmal Hızlanıyor, FAA FL Hava Sahasını 'Kısıtlıyor' Özet: STK'lar Küba Üzerinde Ülke Çapındaki Protestolara Hazırlanırken FAA FL Hava Sahasını 'Kısıtlıyor'",
+    "u": "https://www.zerohedge.com/geopolitical/us-military-buildup-accelerates-ngos-prep-nationwide-protests-over-cuba-spotlighting",
+    "ts": 1798407000000,
+    "tags": []
+   },
+   {
+    "t": "Academy Securities 2027 Outlook Part I: Geopolitics, Trade, & Cyber",
+    "tt": null,
+    "s": "Academy Securities 2027 Outlook Part I: Geopolitics, Trade, &amp; Cyber Peter Tchir, Academy Securities — December 27, 2026 We are going to do this year’s “Outlook” in two parts as it seems easier for everyone to split things up. Today we will focus on Geopolitics, Trade, and Cyber because they seem",
+    "ss": null,
+    "u": "https://www.zerohedge.com/markets/academy-securities-2027-outlook-part-i-geopolitics-trade-and-cyber",
+    "ts": 1798406100000,
+    "tags": []
+   },
+   {
+    "t": "Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels",
+    "tt": null,
+    "s": "Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels Nvidia CEO Jensen Huang says the chip giant is going to be a \"frontier AI model company,\" building the kind of cutting-edge systems that OpenAI and Anthropic sell . Keep in mind that Nvidia has bankrolled both of them and ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/ai/jensens-revenge-nvidia-coming-openai-and-anthropic-both-barrels",
+    "ts": 1798404600000,
+    "tags": []
+   },
+   {
+    "t": "This Death-Cross Setup Has Only Happened 4 Times Since 1950, Last In 1999; Here's The Levels To Watch On Monday",
+    "tt": null,
+    "s": "This Death-Cross Setup Has Only Happened 4 Times Since 1950, Last In 1999; Here's The Levels To Watch On Monday Authored by Lance Roberts via RealInvestmentAdvice.com , The Santa Claus Rally put the S&amp;P 500 back above its 200-day average. The week ahead decides whether it sticks. 2028 earnings d",
+    "ss": null,
+    "u": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday",
+    "ts": 1798403100000,
+    "tags": [
+     "BTC ▲",
+     "Altcoin ▲"
+    ]
    }
   ],
   "Bloomberg HT": [
@@ -671,6 +713,7 @@
   "fred:ICSA": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:UMCSENT": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred": "boş sonuç",
+  "çeviri": "429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?cli",
   "haber:FXStreet": "403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
  }
 }
