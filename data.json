@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:52:47.907121+00:00",
+ "generated": "2026-12-27T08:00:32.912420+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -31,16 +31,16 @@
   },
   {
    "n": "Altın",
-   "p": 3646.7,
-   "c": 0.78,
-   "d": 28.1,
+   "p": 3651.5,
+   "c": 0.91,
+   "d": 32.9,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 42.753,
-   "c": 3.12,
-   "d": 1.292,
+   "p": 42.81,
+   "c": 3.25,
+   "d": 1.349,
    "k": "usd"
   },
   {
@@ -89,65 +89,75 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 49275,
-   "c": -1.43,
+   "p": 49563,
+   "c": 0.75,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1580.31,
-   "c": -0.64,
+   "p": 1589.84,
+   "c": 1.51,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 59.85,
-   "c": -2.56,
+   "p": 60.21,
+   "c": 0.56,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.802835,
-   "c": -1.98,
+   "p": 0.806012,
+   "c": 0.15,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 467.07,
-   "c": -0.01,
+   "p": 469.86,
+   "c": 1.2,
    "k": "usd"
   }
  ],
  "fred": null,
  "events": [
   {
-   "title": "ADP Weekly Employment Change",
+   "title": "Goods Trade Balance",
    "impact": "Low",
-   "forecast": "",
-   "previous": "1.3K",
+   "forecast": "-145.7B",
+   "previous": "-149.5B",
    "actual": "",
-   "ts": 1797945300000,
-   "tr": "Sal 22.12 16:15",
+   "ts": 1798464600000,
+   "tr": "Pzt 28.12 16:30",
    "reading": null
   },
   {
-   "title": "CB Consumer Confidence",
-   "impact": "Medium",
-   "forecast": "101.6",
-   "previous": "103.3",
+   "title": "Prelim Wholesale Inventories m/m",
+   "impact": "Low",
+   "forecast": "0.5%",
+   "previous": "0.9%",
    "actual": "",
-   "ts": 1797951600000,
-   "tr": "Sal 22.12 18:00",
+   "ts": 1798464600000,
+   "tr": "Pzt 28.12 16:30",
    "reading": null
   },
   {
-   "title": "Richmond Manufacturing Index",
+   "title": "HPI m/m",
    "impact": "Low",
-   "forecast": "4",
-   "previous": "3",
+   "forecast": "0.1%",
+   "previous": "0.0%",
    "actual": "",
-   "ts": 1797951600000,
-   "tr": "Sal 22.12 18:00",
+   "ts": 1798552800000,
+   "tr": "Sal 29.12 17:00",
+   "reading": null
+  },
+  {
+   "title": "S&P/CS Composite-20 HPI y/y",
+   "impact": "Low",
+   "forecast": "2.4%",
+   "previous": "2.6%",
+   "actual": "",
+   "ts": 1798552800000,
+   "tr": "Sal 29.12 17:00",
    "reading": null
   },
   {
@@ -156,118 +166,58 @@
    "forecast": "",
    "previous": "",
    "actual": "",
-   "ts": 1797975000000,
-   "tr": "Çar 23.12 00:30",
+   "ts": 1798579800000,
+   "tr": "Çar 30.12 00:30",
    "reading": null
   },
   {
-   "title": "Core PCE Price Index m/m",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Final GDP q/q",
-   "impact": "High",
-   "forecast": "4.3%",
-   "previous": "4.3%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Final GDP Price Index q/q",
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "previous": "1.9%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Core Durable Goods Orders m/m",
+   "title": "Chicago PMI",
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.5%",
+   "forecast": "56.1",
+   "previous": "57.4",
    "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Durable Goods Orders m/m",
-   "impact": "Low",
-   "forecast": "-0.7%",
-   "previous": "0.2%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Personal Income m/m",
-   "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.7%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Personal Spending m/m",
-   "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.3%",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "Unemployment Claims",
-   "impact": "Low",
-   "forecast": "190K",
-   "previous": "181K",
-   "actual": "",
-   "ts": 1798032600000,
-   "tr": "Çar 23.12 16:30",
-   "reading": null
-  },
-  {
-   "title": "New Home Sales",
-   "impact": "Low",
-   "forecast": "655K",
-   "previous": "701K",
-   "actual": "",
-   "ts": 1798038000000,
-   "tr": "Çar 23.12 18:00",
+   "ts": 1798641900000,
+   "tr": "Çar 30.12 17:45",
    "reading": null
   },
   {
    "title": "Crude Oil Inventories",
    "impact": "Low",
-   "forecast": "-0.9M",
-   "previous": "-2.1M",
+   "forecast": "",
+   "previous": "0.8M",
    "actual": "",
-   "ts": 1798039800000,
-   "tr": "Çar 23.12 18:30",
+   "ts": 1798644600000,
+   "tr": "Çar 30.12 18:30",
+   "reading": null
+  },
+  {
+   "title": "FOMC Meeting Minutes",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "ts": 1798657200000,
+   "tr": "Çar 30.12 22:00",
+   "reading": null
+  },
+  {
+   "title": "Unemployment Claims",
+   "impact": "Low",
+   "forecast": "189K",
+   "previous": "181K",
+   "actual": "",
+   "ts": 1798723800000,
+   "tr": "Per 31.12 16:30",
    "reading": null
   },
   {
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "-100B",
-   "previous": "-55B",
+   "forecast": "",
+   "previous": "-101B",
    "actual": "",
-   "ts": 1798045200000,
-   "tr": "Çar 23.12 20:00",
+   "ts": 1798731000000,
+   "tr": "Per 31.12 18:30",
    "reading": null
   },
   {
@@ -276,20 +226,29 @@
    "forecast": "",
    "previous": "",
    "actual": "",
-   "ts": 1798203600000,
-   "tr": "Cum 25.12 16:00",
+   "ts": 1798808400000,
+   "tr": "Cum 01.01 16:00",
    "reading": null
   }
  ],
  "news": {
   "Bloomberg": [
    {
-    "t": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-    "tt": "Kolombiyalı De la Espriella Hükümet Harcamalarında %40 Kesinti Hedefliyor",
-    "s": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
-    "ss": "Kolombiya Devlet Başkanı Abelardo de la Espriella, ekonomik kurtarma paketinin bu ayın başlarında onaylanmasının ardından bürokratik maliyetleri %40 oranında azaltmaya başlama niyetini bakanlara bildirdi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
-    "ts": 1798329416000,
+    "t": "Botswana Minister on De Beers and Diamond Outlook",
+    "tt": "Botsvana Bakanı De Beers ve Diamond Outlook hakkında",
+    "s": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same,",
+    "ss": "Doğal elmas endüstrisi yapısal değişikliklerle ve laboratuvarda yetiştirilen daha ucuz alternatiflerle artan rekabetle karşı karşıya kalırken Botsvana, De Beers'teki hissesini artırmanın yollarını arıyor. Maden ve Enerji Bakanı Bogolo Joy Kenewendo, hükümetin elmas piyasasının asla eskisi gibi olmayacağının farkında olduğunu söyledi:",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+    "ts": 1798347632000,
+    "tags": []
+   },
+   {
+    "t": "China’s Stock Market Group Calls for Coordinated Support: Report",
+    "tt": "Çin Borsa Grubu Koordineli Destek Çağrısında Bulundu: Rapor",
+    "s": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+    "ss": "Securities Times Pazar günü yaptığı açıklamada, Çin'in menkul kıymetler endüstrisi grubu tarafından hazırlanan bir raporun, anormal volatilite dönemlerinde borsayı istikrara kavuşturmak için devlet destekli istikrar fonları ile merkez bankası likidite olanakları arasında daha yakın koordinasyon önerdiğini söyledi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+    "ts": 1798344902000,
     "tags": []
    },
    {
@@ -344,15 +303,6 @@
     "ss": "Avrupa'nın doğal gaz tamponlarının tükenmesi bu ay yavaşladı ve kışa tarihi en düşük seviyede başlayan stoklar 2021 seviyelerine geri döndü.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
     "ts": 1798274762000,
-    "tags": []
-   },
-   {
-    "t": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-    "tt": "Çin, 2027'de Güneş Enerjisi ve Pil Çıkış Kapasitesini Kontrol Etmeyi Planlıyor",
-    "s": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
-    "ss": "Çin, \"düzensiz ve mantıksız rekabetle\" mücadele çabalarının bir parçası olarak gelecek yıl güneş enerjisi ve lityum pil endüstrilerindeki üretim kapasitesini düzenlemeyi planlıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-    "ts": 1798258399000,
     "tags": []
    }
   ],
@@ -450,6 +400,15 @@
   ],
   "MarketWatch": [
    {
+    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "tt": "'Ben Warren Buffett değilim': Az önce bir mülkü 2,5 milyon dolara sattım. Yıllık 150.000$ kira gelirini nasıl yenileyebilirim?",
+    "s": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+    "ss": "“62 yaşında almaya başladığım Sosyal Güvenlik dışında başka bir gelirim yok.”",
+    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "ts": 1798352820000,
+    "tags": []
+   },
+   {
     "t": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
     "tt": "'Yaşlandıkça ev düşmanca geliyor': 'Sonsuza kadar' evimizi emekliliğimiz için güvenli hale getirmek için 35.000 dolar harcadık",
     "s": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
@@ -529,18 +488,81 @@
     "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
     "ts": 1798308000000,
     "tags": []
-   },
-   {
-    "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "tt": "Vergiden muaf olarak 19.000 dolar hediye etmek kulağa basit geliyor — ta ki aile beklentileri ve zorunluluklar buna engel olana kadar",
-    "s": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-    "ss": "Yıllık nakit hediyeler vermek emeklilik planlamasının ortak bir parçasıdır, ancak dikkatli ilerleyin.",
-    "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "ts": 1798307760000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
+   {
+    "t": "\"It's A Lie\": Shellenberger On The Real Reason The Left Demonizes White Men",
+    "tt": "\"Bu Bir Yalan\": Shellenberger, Solun Beyaz Adamları Şeytanlaştırmasının Gerçek Sebebi Üzerine",
+    "s": "\"It's A Lie\": Shellenberger On The Real Reason The Left Demonizes White Men Progressives demonize white men because white men created the civilization the Left wants to tear down , Michael Shellenberger argues in a new essay at Public. It lands nine days after the head of the Democratic Party said h",
+    "ss": "\"Bu Bir Yalan\": Shellenberger, Solun Beyaz Adamları Şeytanlaştırmasının Gerçek Sebebi Üzerine Michael Shellenberger Public'teki yeni makalesinde, ilericilerin beyaz adamları şeytanlaştırdığını çünkü Sol'un yıkmak istediği medeniyeti beyaz adamların yarattığını savunuyor. Demokrat Parti başkanının şunu söylemesinden dokuz gün sonra iniyor:",
+    "u": "https://www.zerohedge.com/political/its-lie-shellenberger-real-reason-left-demonizes-white-men",
+    "ts": 1798358400000,
+    "tags": []
+   },
+   {
+    "t": "Hague-Based Tribunal Orders US To Pay Iran $228M Over Pre-Revolution Arms Deals",
+    "tt": "Lahey merkezli mahkeme, devrim öncesi silah anlaşmaları nedeniyle ABD'nin İran'a 228 milyon dolar ödemesini emretti",
+    "s": "Hague-Based Tribunal Orders US To Pay Iran $228M Over Pre-Revolution Arms Deals Via The Cradle An international tribunal has ordered Washington to pay Tehran more than $200 million in damages over its the failure to fulfill military procurement contracts dating back to the reign of Shah Mohammad Rez",
+    "ss": "Lahey merkezli mahkeme, ABD'nin İran'a, Beşik Yoluyla Yapılan Devrim Öncesi Silah Anlaşmalarından 228 Milyon Dolar Ödemesini Emretti Uluslararası bir mahkeme, Washington'un, Şah Muhammed Rez dönemine kadar uzanan askeri satın alma sözleşmelerini yerine getirememesi nedeniyle Tahran'a 200 milyon dolardan fazla tazminat ödemesine karar verdi",
+    "u": "https://www.zerohedge.com/geopolitical/hague-based-tribunal-orders-us-pay-iran-228m-over-pre-revolution-arms-deals",
+    "ts": 1798354800000,
+    "tags": []
+   },
+   {
+    "t": "Minab School Wasn’t The Only US Massacre Of Iranian Civilians",
+    "tt": "ABD'nin İranlı sivillere yönelik tek katliamı Minab Okulu değildi",
+    "s": "Minab School Wasn’t The Only US Massacre Of Iranian Civilians Via Brian McGlinchey at Stark Realities &nbsp; If the truth prevails, February 28, 2026 is a date that will live in infamy. On that day, having used ongoing negotiations as a ploy to conceal their intentions, the United States and the Sta",
+    "ss": "Minab Okulu, ABD'nin İranlı Sivillere Yönelik Tek Katliamı Değildi Via Stark Realities'den Brian McGlinchey   Gerçek ortaya çıkarsa, 28 Şubat 2026, rezil bir tarih olacak. O gün, devam eden müzakereleri niyetlerini gizlemek için bir hile olarak kullanan ABD ve Stadyum,",
+    "u": "https://www.zerohedge.com/geopolitical/minab-school-wasnt-only-us-massacre-iranian-civilians",
+    "ts": 1798351200000,
+    "tags": []
+   },
+   {
+    "t": "China's F-35B, Or The Discount Version? Mystery Stealth Jet Sparks A Guessing Game",
+    "tt": "Çin'in F-35B'si mi Yoksa İndirimli Versiyonu mu? Gizemli Gizli Jet Bir Tahmin Oyununu Başlattı",
+    "s": "China's F-35B, Or The Discount Version? Mystery Stealth Jet Sparks A Guessing Game Some countries leave cookies out for Santa. China leaves a stealth fighter in the sky and waits for someone with a phone to notice. Two years ago today, the J-36 and J-50 made their surprise debut in blurry videos on ",
+    "ss": "Çin'in F-35B'si mi Yoksa İndirimli Versiyonu mu? Gizemli Gizli Jet Bir Tahmin Oyununu Başlatıyor Bazı ülkeler Noel Baba için kurabiye bırakıyor. Çin, gökyüzüne bir hayalet savaşçı bırakıyor ve telefonu olan birinin bunu fark etmesini bekliyor. İki yıl önce bugün, J-36 ve J-50, bulanık videolarla sürpriz bir şekilde ilk kez sahneye çıktı.",
+    "u": "https://www.zerohedge.com/markets/chinas-f-35b-or-discount-version-mystery-stealth-jet-sparks-guessing-game",
+    "ts": 1798345500000,
+    "tags": []
+   },
+   {
+    "t": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"",
+    "tt": "Trump'ın Baskısı \"Ölüm Spiralini\" Tetiklerken Red State Apartman Kompleksinde Kiralar %30 Düştü",
+    "s": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\" President Trump's nationwide crackdown on illegal aliens is showing early signs of restoring affordability to some rental markets, but at the expense of America's already distressed multifamily commercial real ",
+    "ss": "Trump'ın Baskısı \"Ölüm Spirali\"ni Tetiklerken, Red State Apartman Kompleksinde Kiralar %30 Düştü Başkan Trump'ın ülke çapındaki yasa dışı yabancılara yönelik baskısı, bazı kiralık pazarların karşılanabilirliğini geri getirmenin ilk işaretlerini veriyor, ancak bu, Amerika'nın zaten sıkıntılı olan çok aileli ticari gayrimenkulünün zararına oluyor",
+    "u": "https://www.zerohedge.com/personal-finance/rent-crash-30-texas-apartment-building-trumps-deportations-delivers-housing",
+    "ts": 1798343400000,
+    "tags": []
+   },
+   {
+    "t": "\"Merry Fraudmas\": There's One Medicare Fraudster Missing From Vance's Naughty List",
+    "tt": "\"Neşeli Dolandırıcılıklar\": Vance'in Yaramazlar Listesinde Bir Medicare Dolandırıcısı Eksik",
+    "s": "\"Merry Fraudmas\": There's One Medicare Fraudster Missing From Vance's Naughty List Vice President JD Vance spent Christmas week posting eight convicted fraudsters on X under the banner \"Merry Fraudmas.\" Five of them ripped off Medicare. Nineteen days before the first post, President Trump pardoned a",
+    "ss": "\"Neşeli Dolandırıcılıklar\": Vance'in Yaramaz Listesinde Bir Medicare Dolandırıcısı Eksik Başkan Yardımcısı JD Vance, Noel haftasını \"Neşeli Dolandırıcılıklar\" başlığı altında X'te sekiz hüküm giymiş dolandırıcıyı yayınlayarak geçirdi. Bunlardan beşi Medicare'i dolandırdı. İlk gönderiden 19 gün önce Başkan Trump bir kişiyi affetti",
+    "u": "https://www.zerohedge.com/political/merry-fraudmas-theres-one-medicare-fraudster-missing-vances-naughty-list",
+    "ts": 1798341300000,
+    "tags": []
+   },
+   {
+    "t": "Time For 'Diesel-Maxxing' (Again), Thank You EPA-Led Zeldin",
+    "tt": "'Dizel-Maxxing' Zamanı (Yine), Teşekkürler EPA Liderliğindeki Zeldin",
+    "s": "Time For 'Diesel-Maxxing' (Again), Thank You EPA-Led Zeldin The Trump administration's Environmental Protection Agency, led by Lee Zeldin, has delivered a major regulatory win for America's diesel truck owners by eliminating the federal mandate that requires new diesel trucks to enter&nbsp;\" limp mo",
+    "ss": "'Dizel-Maxxing' Zamanı (Yine), EPA Liderliğindeki Zeldin'e Teşekkür Ederiz Trump yönetiminin Lee Zeldin liderliğindeki Çevre Koruma Ajansı, yeni dizel kamyonların \"topallama moduna\" girmesini gerektiren federal talimatı ortadan kaldırarak Amerika'nın dizel kamyon sahipleri için büyük bir düzenleme kazanımı sağladı",
+    "u": "https://www.zerohedge.com/technology/time-diesel-maxxing-again-thank-you-epa-led-zeldin",
+    "ts": 1798339200000,
+    "tags": []
+   },
+   {
+    "t": "Australia Sends A Warning On The Economy",
+    "tt": "Avustralya Ekonomiye İlişkin Uyarıda Bulundu",
+    "s": "Australia Sends A Warning On The Economy Submitted by Thomas Kolbe Australia's economy is sending recession signals. The resource-rich country is regarded as a reliable seismograph of the global economy. The three major economic regions are at the end of the business cycle. Still waters run across t",
+    "ss": "Avustralya Ekonomiye İlişkin Uyarıda Bulundu Thomas Kolbe Avustralya ekonomisi durgunluk sinyalleri gönderiyor. Kaynak zengini ülke, küresel ekonominin güvenilir bir sismografı olarak görülüyor. Üç büyük ekonomik bölge iş döngüsünün sonundadır. Durgun sular akıyor",
+    "u": "https://www.zerohedge.com/markets/australia-sends-warning-economy",
+    "ts": 1798337100000,
+    "tags": []
+   },
    {
     "t": "Houthi Cruise Missile Attack On Riyadh Kills Two Women, Injures 24",
     "tt": "Husilerin Riyad'a füze saldırısında iki kadın öldü, 24 kişi yaralandı",
@@ -558,81 +580,45 @@
     "u": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
     "ts": 1798332900000,
     "tags": []
-   },
-   {
-    "t": "Jacky Liang Was Beaten To Death... This Incoming Socialist Congresswoman Calls It An \"Incident\"",
-    "tt": "Jacky Liang, Dövülerek Öldürüldü... Yeni Gelen Sosyalist Kongre Üyesi, Bunu Bir \"Olay\" Olarak Adlandırıyor",
-    "s": "Jacky Liang Was Beaten To Death... This Incoming Socialist Congresswoman Calls It An \"Incident\" Incoming New York congresswoman Darializa Avila Chevalier says prior police contact did nothing to stop the boys accused of beating Brooklyn chef Jacky Liang to death, and she blames adults for not teachi",
-    "ss": "Jacky Liang Ölene Kadar Dövüldü... Yeni Gelen Sosyalist Kongre Üyesi, Bunu Bir \"Olay\" Olarak Adlandırıyor New York'tan gelen Kongre üyesi Darializa Avila Chevalier, daha önce polisle yapılan temasların, Brooklyn'li şef Jacky Liang'ı öldüresiye dövmekle suçlanan çocukları durdurmak için hiçbir şey yapmadığını söylüyor ve yetişkinleri eğitim vermedikleri için suçluyor.",
-    "u": "https://www.zerohedge.com/political/jacky-liang-was-beaten-death-incoming-socialist-congresswoman-calls-it-incident",
-    "ts": 1798332600000,
-    "tags": []
-   },
-   {
-    "t": "\"Forgot To Photoshop Your Husband In\": McConnell Missing From Wife's Christmas Photo",
-    "tt": "\"Kocanıza Photoshop Yapmayı Unuttum\": McConnell Karısının Noel Fotoğrafında Kayboluyor",
-    "s": "\"Forgot To Photoshop Your Husband In\": McConnell Missing From Wife's Christmas Photo Elaine Chao wished everyone a merry Christmas with a photo of herself smiling beside a lit tree, and X users had one question: where is her husband, Sen. Mitch McConnell? The 84-year-old Kentucky Republican vanished",
-    "ss": "\"Kocanızı Photoshoplamayı Unuttum\": McConnell Karısının Noel Fotoğrafında Kayboluyor Elaine Chao, yanan bir ağacın yanında gülümsediği bir fotoğrafla herkese mutlu Noeller diledi ve X kullanıcılarının tek bir sorusu vardı: kocası Senatör Mitch McConnell nerede? 84 yaşındaki Kentucky Cumhuriyetçisi ortadan kayboldu",
-    "u": "https://www.zerohedge.com/political/forgot-photoshop-your-husband-mcconnell-missing-wifes-christmas-photo",
-    "ts": 1798330800000,
-    "tags": []
-   },
-   {
-    "t": "Suspected Russian Drone Crashes In Poland Just After First Holiday Ceasefire Round Ends",
-    "tt": "İlk Tatil Ateşkes Turunun Sona Ermesinden Hemen Sonra Polonya'da Şüpheli Rus İHA Düştü",
-    "s": "Suspected Russian Drone Crashes In Poland Just After First Holiday Ceasefire Round Ends The situation in Eastern Europe continues to grow more dangerous each week that the Ukraine war persists. On Saturday evening a drone believed to be of Russian origin crashed in a field in southeastern Poland , P",
-    "ss": "İlk Tatil Ateşkes Turunun Sona Ermesinden Hemen Sonra Polonya'da Şüpheli Rus İHA Düştü Doğu Avrupa'daki durum, Ukrayna savaşının devam ettiği her hafta daha da tehlikeli hale gelmeye devam ediyor. Cumartesi akşamı Rus menşeli olduğuna inanılan bir insansız hava aracı Polonya'nın güneydoğusundaki bir tarlaya düştü.",
-    "u": "https://www.zerohedge.com/geopolitical/suspected-russian-drone-crashes-poland-just-after-first-holiday-ceasefire-round-ends",
-    "ts": 1798323900000,
-    "tags": []
-   },
-   {
-    "t": "This NYC Democrat Voted To Crack Down On Squatters... Now She's Accused Of Being One",
-    "tt": "Bu New Yorklu Demokrat, Gecekondulara Karşı Darbe Oy Verdi... Şimdi O, O, Gecekondulardan Biri Olmakla Suçlanıyor",
-    "s": "This NYC Democrat Voted To Crack Down On Squatters... Now She's Accused Of Being One A New York state senator has been squatting in a $583-a-month Harlem apartment for eight years, according to her landlord. Democrat Cordell Cleare hasn't paid rent on the three-bedroom since November 2018 , his laws",
-    "ss": "Bu NYC Demokratı, Gecekondulara Karşı Darbe Oy Verdi... Şimdi O, Bir New York eyaleti senatörü olmakla suçlanıyor Ev sahibine göre, New York eyaleti senatörü sekiz yıldır Harlem'de ayda 583 dolar kazanan bir apartman dairesinde gecekonduda oturuyor. Demokrat Cordell Cleare, kanunlarına göre Kasım 2018'den bu yana üç yatak odalı dairenin kirasını ödemiyor",
-    "u": "https://www.zerohedge.com/political/nyc-democrat-voted-crack-down-squatters-now-shes-accused-being-one",
-    "ts": 1798322400000,
-    "tags": []
-   },
-   {
-    "t": "Israel Targets Top Hezbollah Commander In Massive Beirut Airstrike - First Escalation Under Eisenkot",
-    "tt": "İsrail, Beyrut'taki Büyük Hava Saldırısında Üst Düzey Hizbullah Komutanını Hedef Aldı - Eisenkot Yönetiminde İlk Gerilim Yükselişi",
-    "s": "Israel Targets Top Hezbollah Commander In Massive Beirut Airstrike - First Escalation Under Eisenkot Israel's military has conducted a huge airstrike near Beirut on Saturday, which marks the first such attack near the capital in several months. It comes as there's already political unrest and soarin",
-    "ss": "İsrail, Beyrut'taki Büyük Hava Saldırısında Üst Düzey Hizbullah Komutanını Hedef Aldı - Eisenkot Kapsamındaki İlk Gerilim İsrail ordusu Cumartesi günü Beyrut yakınlarında büyük bir hava saldırısı düzenledi; bu, birkaç aydan beri başkentin yakınında düzenlenen bu tür ilk saldırı oldu. Zaten siyasi huzursuzluk ve yükseliş olduğu için geliyor",
-    "u": "https://www.zerohedge.com/geopolitical/israel-targets-top-hezbollah-commander-massive-beirut-airstrike-first-major-escalation",
-    "ts": 1798320600000,
-    "tags": []
-   },
-   {
-    "t": "Treasury Reclassifies Tax Credit Refunds As Public Benefits, Shutting Out Illegals, And Gets Sued",
-    "tt": "Hazine, Vergi Kredisi İadelerini Kamu Yararı Olarak Yeniden Sınıflandırıyor, Yasadışılıkları Ortadan Kaldırıyor ve Dava Açılıyor",
-    "s": "Treasury Reclassifies Tax Credit Refunds As Public Benefits, Shutting Out Illegals, And Gets Sued Authored by Troy Myers via The Epoch Times , Nonprofit organizations sued the IRS and the Treasury Department to block their recent rules that prohibit illegal immigrants and certain noncitizens from ac",
-    "ss": "Hazine, Vergi Kredisi Geri Ödemelerini Kamu Yararı Olarak Yeniden Sınıflandırıyor, Yasadışıları Ortadan Kaldırıyor ve Dava Açılıyor Troy Myers tarafından The Epoch Times aracılığıyla, Kâr amacı gütmeyen kuruluşlar, yasadışı göçmenlerin ve vatandaş olmayan belirli kişilerin suç işlemesini yasaklayan son kurallarını engellemek için IRS ve Hazine Bakanlığı'na dava açtı.",
-    "u": "https://www.zerohedge.com/political/treasury-reclassifies-tax-credit-refunds-public-benefits-shutting-out-illegals-and-gets",
-    "ts": 1798318800000,
-    "tags": []
-   },
-   {
-    "t": "World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid",
-    "tt": "Dünyanın En Büyük Nükleer Santralinin Yeniden Açılması Onaylandı, Ancak Yedi Reaktörden Sadece Biri Şebekede",
-    "s": "World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid Authored by Felicity Bradstock via OilPrice.com , Japan aims to more than double nuclear power’s share of electricity generation to 20% by 2040. &nbsp;Slow reactor restarts, ageing infrastructure, and wor",
-    "ss": "Dünyanın En Büyük Nükleer Santrali Yeniden Açılması Onaylandı, Ancak Yedi Reaktörden Sadece Biri Şebekede Felicity Bradstock tarafından OilPrice.com aracılığıyla yazılan Japonya, nükleer enerjinin elektrik üretimindeki payını 2040 yılına kadar iki kattan fazla artırarak %20'ye çıkarmayı hedefliyor.",
-    "u": "https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid",
-    "ts": 1798317000000,
-    "tags": []
-   },
-   {
-    "t": "Stockman: Greenspan Lit The Fuse On America's Socialist Revival In 1987",
-    "tt": "Stockman: Greenspan, Amerika'nın 1987'deki Sosyalist Dirilişinin Sigortasını Yaktı",
-    "s": "Stockman: Greenspan Lit The Fuse On America's Socialist Revival In 1987 America's Socialist Revival: The Fetid Spawn Of A Rogue Central Bank Authored by David Stockman via International Man , Now that America's two most important cities - New York and Los Angeles - have socialist mayors and a handfu",
-    "ss": "Stockman: Greenspan, 1987'de Amerika'nın Sosyalist Dirilişinin Sigortasını Yaktı Amerika'nın Sosyalist Dirilişi: Sahtekar Bir Merkez Bankasının Kokuşmuş Doğuşu David Stockman tarafından International Man aracılığıyla yazılmıştır, Artık Amerika'nın en önemli iki şehri - New York ve Los Angeles - sosyalist belediye başkanlarına ve bir avuç dolusuna sahip",
-    "u": "https://www.zerohedge.com/economics/stockman-greenspan-lit-fuse-americas-socialist-revival-1987",
-    "ts": 1798315200000,
-    "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
+    "tt": null,
+    "s": "Rusya'dan sıvılaştırılmış doğal gaz (LNG) taşıyan tankerler, Avrupa Birliği'nin 1 Ocak'ta yürürlüğe girecek deniz yolu yasağı öncesinde yılbaşı gecesine kadar bölgeye ulaşmak için hızla ilerliyor.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+    "ts": 1798357380000,
+    "tags": []
+   },
+   {
+    "t": "Coinbase siber saldırısında hasar belli oldu",
+    "tt": null,
+    "s": "The Block'un doğruladığı bir analist raporuna göre, yaşanan siber saldırı sırasında 43 cüzdan aracılığıyla 81,4 milyon dolarlık USDC ve 5 milyon dolar değerinde Coinbase'in cbBTC'si çekildi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/coinbase-siber-saldirisinda-hasar-belli-oldu-3798994",
+    "ts": 1798356461000,
+    "tags": []
+   },
+   {
+    "t": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
+    "tt": null,
+    "s": "Caixin'in sektör kaynaklarına dayandırdığı haberine göre, yapay zeka araçlarını kullanan bilgisayar korsanları Çin'de 50'den fazla üçüncü taraf ödeme kuruluşuyla bağlantılı takas hesaplarına saldırı düzenledi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
+    "ts": 1798355986000,
+    "tags": []
+   },
+   {
+    "t": "Çin'de sanayi kârlarına yapay zeka desteği",
+    "tt": null,
+    "s": "Çin Ulusal İstatistik Bürosu'nun açıkladığı verilere göre, yapay zeka bağlantılı ekipmanlara yönelik süregelen talep sayesinde ülkenin sanayi kârları 2026 yılının ilk 11 ayında yıllık bazda %14,8 yükselerek 7,45 trilyon yuana (1,12 trilyon dolar) ulaştı.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/cin-de-sanayi-krlarina-yapay-zeka-destegi-3798992",
+    "ts": 1798355413000,
+    "tags": []
+   },
    {
     "t": "Avrupa'nın doğalgaz stoklarındaki erime yavaşladı",
     "tt": null,
@@ -685,42 +671,6 @@
     "ss": null,
     "u": "https://www.bloomberght.com/reuters-endonezya-turkiye-den-s-400-leri-alacagi-yonundeki-haberleri-yalanladi-3798986",
     "ts": 1798279333000,
-    "tags": []
-   },
-   {
-    "t": "Türk şirketlerinin 2027 refinansman sınavı",
-    "tt": null,
-    "s": "2028 yılında yoğunlaşan Eurobond itfaları, Türk şirketlerinin dış borçlanma maliyetlerini yeniden gündeme taşıyor. Mevcut borçların hangi faizlerle yenileneceği, şirketlerin borç servisine ve yeni yatırımlara ayırabilecekleri kaynakları etkileyecek.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
-    "ts": 1798278402000,
-    "tags": []
-   },
-   {
-    "t": "Yiyecek ve içecek sektörüne rekabet soruşturması",
-    "tt": null,
-    "s": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984",
-    "ts": 1798278041000,
-    "tags": []
-   },
-   {
-    "t": "Borsada geri alımlar son dört yılın toplamına ulaştı",
-    "tt": null,
-    "s": "Borsa İstanbul'da fon kriziyle birlikte yaşanan yüzde 30'a yakın düşüş şirketleri harekete geçirdi. Borsada oluşan piyasa değerlerinin gerçeği yansıtmadığını düşünen şirketler hem hisselerini desteklemek hem de yatırımcılarına güven vermek için hisse geri alımlarına yöneldi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
-    "ts": 1798273002000,
-    "tags": []
-   },
-   {
-    "t": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
-    "tt": null,
-    "s": "İran Dışişleri Bakanı Abbas Erakçi, ateşkes konusunda ABD'den ciddi bir girişim görülmediği belirtti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
-    "ts": 1798272439000,
     "tags": []
    }
   ]
