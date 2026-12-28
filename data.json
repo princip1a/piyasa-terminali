@@ -1,120 +1,120 @@
 {
- "generated": "2026-12-28T11:39:35.670162+00:00",
+ "generated": "2026-12-28T21:40:59.870289+00:00",
  "prices": [
   {
    "n": "S&P 500",
-   "p": 7430.93,
-   "c": 0.71,
-   "d": 52.49,
+   "p": 7418.97,
+   "c": -0.16,
+   "d": -11.96,
    "k": "idx"
   },
   {
    "n": "Nasdaq",
-   "p": 25187.15,
-   "c": 0.63,
-   "d": 158.189,
+   "p": 25090.63,
+   "c": -0.38,
+   "d": -96.52,
    "k": "idx"
   },
   {
    "n": "Dow",
-   "p": 50539.15,
-   "c": 0.86,
-   "d": 432.689,
+   "p": 50481.92,
+   "c": -0.11,
+   "d": -57.228,
    "k": "idx"
   },
   {
    "n": "VIX",
-   "p": 17.17,
-   "c": 15.86,
-   "d": 2.35,
+   "p": 15.43,
+   "c": 4.12,
+   "d": 0.61,
    "k": "idx"
   },
   {
    "n": "Altın",
-   "p": 3610.5,
-   "c": -0.99,
-   "d": -36.2,
+   "p": 3607.1,
+   "c": -1.09,
+   "d": -39.6,
    "k": "usd"
   },
   {
    "n": "Gümüş",
-   "p": 41.975,
-   "c": -1.06,
-   "d": -0.449,
+   "p": 42.055,
+   "c": -0.87,
+   "d": -0.369,
    "k": "usd"
   },
   {
    "n": "WTI",
-   "p": 81.32,
-   "c": 0.48,
-   "d": 0.39,
+   "p": 80.18,
+   "c": -0.93,
+   "d": -0.75,
    "k": "usd"
   },
   {
    "n": "Brent",
-   "p": 88.77,
-   "c": -2.24,
-   "d": -2.03,
+   "p": 88.12,
+   "c": -2.95,
+   "d": -2.68,
    "k": "usd"
   },
   {
    "n": "DXY",
-   "p": 106.411,
-   "c": 0.33,
-   "d": 0.351,
+   "p": 106.419,
+   "c": 0.34,
+   "d": 0.359,
    "k": "idx"
   },
   {
    "n": "ABD 10Y",
-   "p": 5.028,
-   "c": 0.0,
-   "d": 0.0,
+   "p": 5.036,
+   "c": 0.16,
+   "d": 0.008,
    "k": "yield"
   },
   {
    "n": "USD/TRY",
-   "p": 51.6477,
-   "c": 0.06,
-   "d": 0.031,
+   "p": 51.6419,
+   "c": 0.05,
+   "d": 0.025,
    "k": "idx"
   },
   {
    "n": "BIST 100",
-   "p": 11122.89,
-   "c": 0.45,
-   "d": 49.39,
+   "p": 11043.34,
+   "c": -0.46,
+   "d": -51.06,
    "k": "idx"
   }
  ],
  "crypto": [
   {
    "n": "BTC",
-   "p": 48297,
-   "c": -2.94,
+   "p": 48735,
+   "c": -1.57,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1536.73,
-   "c": -3.39,
+   "p": 1560.73,
+   "c": -1.38,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 58.72,
-   "c": -2.53,
+   "p": 59.38,
+   "c": -1.37,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.768151,
-   "c": -4.55,
+   "p": 0.766303,
+   "c": -3.89,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 456.12,
-   "c": -2.7,
+   "p": 460.76,
+   "c": -1.27,
    "k": "usd"
   }
  ],
@@ -138,6 +138,16 @@
    "actual": "",
    "ts": 1798464600000,
    "tr": "Pzt 28.12 16:30",
+   "reading": null
+  },
+  {
+   "title": "President Trump Speaks",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "ts": 1798468200000,
+   "tr": "Pzt 28.12 17:30",
    "reading": null
   },
   {
@@ -234,36 +244,27 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-    "tt": "ABD'nin Küba'ya Saldırısı Doları Yükseltti, Hisse Senedi Vadeli İşlemlerini Düşürdü",
-    "s": "The dollar rose after the US launched a “precision” strike on Cuba.",
-    "ss": "Dolar, ABD'nin Küba'ya \"hassas\" bir saldırı başlatmasının ardından yükseldi.",
-    "u": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
-    "ts": 1798457217000,
+    "t": "Trump Says “We’re Not Finished” After US Strikes",
+    "tt": null,
+    "s": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+    "ts": 1798494011000,
     "tags": []
    },
    {
-    "t": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-    "tt": "Hisse Senetleri Çip Kaygıları Nedeniyle Düştü, Hazine Tahvilleri Kazandı: Piyasalar İyileşiyor",
-    "s": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the last trading week of the year.",
-    "ss": "Asya hisseleri, çip ihracatı kısıtlamalarına ilişkin endişelerin yılın son işlem haftasının başlangıcındaki hissiyatı azaltmasıyla ABD hisse senedi endeks vadeli kontratları yanında düşüş yaşadı. Hazine tahvilleri güvenli liman talebiyle yükseldi.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-    "ts": 1798409088000,
+    "t": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
+    "tt": null,
+    "s": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+    "ts": 1798441357000,
     "tags": []
    },
    {
-    "t": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
-    "tt": "Küba Grevi ve Yapay Zeka Çipinin Kaldırılması Gelişmekte Olan Piyasa Hisse Senetlerini Düşürdü",
-    "s": "Emerging-market stocks and currencies fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
-    "ss": "Gelişmekte olan piyasa hisse senetleri ve para birimleri, ABD'nin Küba'ya saldırması ve Başkan Donald Trump'ın Çin'in yapay zeka çiplerine erişimini kısıtlayan bir yasa tasarısının yasalaşmasına izin vererek ticari gerilimleri yeniden canlandıracağının sinyalini vermesinin ardından düştü.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-    "ts": 1798455255000,
-    "tags": []
-   },
-   {
-    "t": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
+    "t": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
     "tt": "ABD'nin Küba'ya Saldırısı Cennet Talebini Tetiklerken Dolar Yükseliyor",
-    "s": "The dollar’s rally got a fresh boost from geopolitical tensions after a US airstrike on military sites in Cuba fueled demand for haven assets.",
+    "s": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
     "ss": "ABD'nin Küba'daki askeri tesislere düzenlediği hava saldırısının güvenli liman varlıklarına olan talebi artırmasının ardından, jeopolitik gerilimler doların yükselişine yeni bir ivme kazandırdı.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
     "ts": 1798446564000,
@@ -272,68 +273,90 @@
     ]
    },
    {
-    "t": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-    "tt": "Singapur'da Nvidia Saptırma Araştırmasında Megaspeed Yüklendi",
-    "s": "Singapore has brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
-    "ss": "Singapur, Megaspeed'e karşı suç duyurusunda bulundu ve şirketin bir sonraki duruşmadan önce sekiz haftalık uzatma talebini kabul etti. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
-    "ts": 1798450669000,
-    "tags": []
+    "t": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+    "tt": "Hisse Senetleri Çip Kaygıları Nedeniyle Düştü, Hazine Tahvilleri Kazandı: Piyasalar İyileşiyor",
+    "s": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
+    "ss": "Asya hisseleri, çip ihracatı kısıtlamalarına ilişkin endişelerin yılın son işlem haftasının başlangıcındaki hissiyatı azaltmasıyla ABD hisse senedi endeks vadeli kontratları yanında düşüş yaşadı. Hazine tahvilleri güvenli liman talebiyle yükseldi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+    "ts": 1798409088000,
+    "tags": [
+     "BTC ▼",
+     "Altcoin ▼",
+     "DXY ▼"
+    ]
    },
    {
-    "t": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+    "t": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
     "tt": "ABD Hisse Senedi Vadeli İşlemleri, Çin'in Kısıtlaması ve Küba Grevinin Duyguları Etkilemesiyle Düştü",
-    "s": "US equity futures fell after President Donald Trump said he won’t block new legislation that curbs China’s access to AI chips and on news that the US launched an airstrike on military sites in Cuba.",
+    "s": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
     "ss": "ABD hisse senedi vadeli işlemleri, Başkan Donald Trump'ın Çin'in yapay zeka çiplerine erişimini engelleyen yeni yasayı engellemeyeceğini söylemesi ve ABD'nin Küba'daki askeri bölgelere hava saldırısı başlattığı haberlerinin ardından düştü.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
     "ts": 1798450620000,
     "tags": []
    },
    {
-    "t": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
-    "tt": "Trump, ABD'nin Küba'ya 'Hassas Saldırı' Başlattığını Söyledi",
-    "s": "President Donald Trump said Monday the US launched an airstrike on military sites in Cuba to neutralize a perceived threat to national security, a move that follows months of escalating tensions. (Source: Bloomberg)",
-    "ss": "Başkan Donald Trump Pazartesi günü yaptığı açıklamada, ABD'nin aylardır artan gerilimlerin ardından, ulusal güvenliğe yönelik algılanan tehdidi etkisiz hale getirmek için Küba'daki askeri bölgelere hava saldırısı başlattığını söyledi. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
-    "ts": 1798447820000,
+    "t": "World is in a transitional moment: NASDAQ’s Friedman",
+    "tt": null,
+    "s": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Blo",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+    "ts": 1798490375000,
     "tags": []
    },
    {
-    "t": "Why We're Still Learning From Perry Mehrling (1959-2026)",
-    "tt": "Neden Hala Perry Mehrling'den Öğreniyoruz (1959-2026)",
-    "s": "Listen to Odd Lots on Apple PodcastsListen to Odd Lots on SpotifyWatch Odd Lots on YouTubeSubscribe to the newsletter",
-    "ss": "Apple Podcast'lerinde Odd Lots'u dinleyinSpotify'da Odd Lots'u dinleyinYouTube'da Odd Lots'u izleyinBültene abone olun",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026",
-    "ts": 1798448417000,
+    "t": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+    "tt": null,
+    "s": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+    "ts": 1798489277000,
     "tags": []
    },
    {
-    "t": "Odd Lots: Why We’re Still Learning From Perry Mehrling (Podcast)",
-    "tt": "Garip Sayılar: Neden Hala Perry Mehrling'den Öğreniyoruz (Podcast)",
-    "s": "Economist, historian, and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others (in academia, on Wall Street, and beyond) think about money and its central role in our world. Sadly, Perry passed away unexpected",
-    "ss": "Ekonomist, tarihçi ve profesör Perry Mehrling, Odd Lots'un arkadaşıydı. Hem bir öğretmen olarak hem de programın uzun süredir konuğu olarak, bizim ve diğerlerinin (akademik dünyada, Wall Street'te ve ötesinde) para ve paranın dünyamızdaki merkezi rolü hakkındaki düşüncelerimizi değiştirdi. Ne yazık ki Perry beklenmedik bir şekilde vefat etti",
-    "u": "https://www.bloomberg.com/news/audio/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-podcast",
-    "ts": 1798448400000,
+    "t": "Latest Oil Market News and Analysis for Dec. 28",
+    "tt": null,
+    "s": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+    "ts": 1798412758000,
     "tags": []
    },
    {
-    "t": "Equity Futures Fall, Dollar Gains as US Hits Cuba",
-    "tt": "Hisse Vadeli İşlemleri Düşüyor, ABD'nin Küba'ya Vuruşuyla Dolar Kazanıyor",
-    "s": "US equity futures declined and the dollar gained after the US launched a \"precision strike\" against Cuba. Bloomberg's David Savage breaks down the situation. (Source: Bloomberg)",
-    "ss": "ABD'nin Küba'ya karşı \"hassas bir saldırı\" başlatmasının ardından ABD hisse senedi vadeli işlemleri düştü ve dolar değer kazandı. Bloomberg'den David Savage durumu ayrıntılarıyla anlatıyor. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video",
-    "ts": 1798448201000,
+    "t": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+    "tt": null,
+    "s": "US natural gas futures plunged by as much as 15%, the biggest one-day decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+    "ts": 1798469925000,
+    "tags": []
+   },
+   {
+    "t": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
+    "tt": null,
+    "s": "Gold fell as the dollar strengthened and stocks slid after President Donald Trump said the US had launched a “precision strike” against Cuba.",
+    "ss": null,
+    "u": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+    "ts": 1798416415000,
     "tags": []
    }
   ],
   "CNBC": [
+   {
+    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "tt": null,
+    "s": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+    "ss": null,
+    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+    "ts": 1798479071000,
+    "tags": []
+   },
    {
     "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "tt": "Trump, Fed'in ABD'nin 'en tehlikeli düşmanı' olduğunu söyleyerek faizlerin düşürülmesi çağrısında bulundu",
     "s": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
     "ss": "Trump: \"Ülkemizin en büyük ve en tehlikeli düşmanı Çin, Rusya veya başkası değil, Federal Reserve\"",
     "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    "ts": 1798424942000,
+    "ts": 1798468405000,
     "tags": []
    },
    {
@@ -407,290 +430,290 @@
     "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
     "ts": 1797623660000,
     "tags": []
-   },
-   {
-    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "tt": "JPMorgan'ın ultra zenginlere yönelik bankacıları küçük bir yapay zeka ajanları ordusuna sahip oluyor",
-    "s": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-    "ss": "JPMorgan, yaklaşık 11.000 varlık danışmanının her birine, üst düzey bankacıların davranışlarını taklit etmek üzere tasarlanmış bir sistemden 25'ten fazla yapay zeka aracısı veriyor.",
-    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "ts": 1797517801000,
-    "tags": []
    }
   ],
   "MarketWatch": [
+   {
+    "t": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+    "tt": null,
+    "s": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "ts": 1798491540000,
+    "tags": [
+     "DXY ▲",
+     "Altın ▼",
+     "Gümüş ▼",
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
+   },
+   {
+    "t": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+    "tt": null,
+    "s": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+    "ts": 1798491300000,
+    "tags": []
+   },
+   {
+    "t": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+    "tt": null,
+    "s": "When picking dividend stocks, look beyond simply the yield",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+    "ts": 1798486260000,
+    "tags": []
+   },
+   {
+    "t": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+    "tt": null,
+    "s": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+    "ts": 1798485300000,
+    "tags": []
+   },
    {
     "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
     "tt": "Kardeşim babamızı yanına aldı; şimdi de kız kardeşlerimi ailemizin evinden çıkarıyor. Ne yapabilirim?",
     "s": "“He has given them until March 2027 to move out.”",
     "ss": "\"Onlara taşınmaları için Mart 2027'ye kadar süre verdi.\"",
     "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "ts": 1798453800000,
+    "ts": 1798484400000,
     "tags": []
    },
    {
-    "t": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-    "tt": "Jonathan Scott ve Zooey Deschanel'in Los Angeles'taki 9,5 milyon dolarlık evinin tatil dekoruna göz atın",
-    "s": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
-    "ss": "“Property Brothers” yıldızı Jonathan Scott, nişanlısı Zooey Deschanel ile paylaştığı Los Angeles'taki evinin kapılarını çiftin cömert Noel dekorasyonlarını sergilemek için açtı.",
-    "u": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-    "ts": 1798452120000,
+    "t": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+    "tt": null,
+    "s": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+    "ts": 1798481580000,
     "tags": []
    },
    {
-    "t": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-    "tt": "Şarkıcı James Taylor, Massachusetts'teki evini yok eden yangının olası nedenini açıkladı",
-    "s": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-    "ss": "Efsanevi şarkıcı James Taylor, uzun zamandır Massachusetts'teki evini bu ayın başlarında küle çeviren yıkıcı yangına neyin yol açtığına inandığını açıkladı.",
-    "u": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-    "ts": 1798451880000,
+    "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "tt": null,
+    "s": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "ts": 1798479900000,
     "tags": []
    },
    {
-    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "tt": "'Ben Warren Buffett değilim': Az önce bir mülkü 2,5 milyon dolara sattım. Yıllık 150.000$ kira gelirini nasıl yenileyebilirim?",
-    "s": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-    "ss": "“62 yaşında almaya başladığım SGK dışında başka bir gelirim yok.”",
-    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "ts": 1798419720000,
+    "t": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "tt": null,
+    "s": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "ts": 1798477560000,
     "tags": []
    },
    {
-    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "tt": "'Bu beni geceleri uyanık tutuyor': Sahtekar AI ajanları banka hesabımı ve hayat birikimlerimi boşaltabilir mi?",
-    "s": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "ss": "Ulusal Güvenlik Ajansı, yapay zekanın kendini geliştirme yeteneğinin mevcut güvenlik savunmalarını aşabileceği konusunda uyardı.",
-    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "ts": 1798417800000,
+    "t": "The retirement cost families aren’t talking about",
+    "tt": null,
+    "s": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+    "ts": 1798476900000,
     "tags": []
    },
    {
-    "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    "tt": "'Yanılmaktan yoruldum': Bir SUV satın almak 'fiyat kilidimi' kırabilir ve 1.700 dolarlık araba sigortamı ikiye katlayabilir. Ne yapabilirim?",
-    "s": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-    "ss": "\"Birkaç yıldır büyük bir araba sigorta şirketiyle fiyat kilitlenmesi altındayız.\"",
-    "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "ts": 1798416900000,
-    "tags": []
-   },
-   {
-    "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "tt": "Emekli olmaya hazır mısınız? İşten sonraki hayatınızın mutlu olduğundan emin olmak için bu 5 soruyu yanıtlayın.",
-    "s": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-    "ss": "Onlarca yıldır maaş çeki seni yataktan kaldırdı. Artık yeni bir nedene ihtiyacınız var.",
-    "u": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "ts": 1798412160000,
-    "tags": []
-   },
-   {
-    "t": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "tt": "'Yaşlandıkça ev düşmanca geliyor': 'Sonsuza kadar' evimizi emekliliğimiz için güvenli hale getirmek için 35.000 dolar harcadık",
-    "s": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-    "ss": "30 yıllık evimiz, yerinde yaşlanmak için uygun değil ama onu terk etmeye de gücümüz yetmez.",
-    "u": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "ts": 1798408440000,
-    "tags": []
-   },
-   {
-    "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-    "tt": "Borsa henüz dip yapmadı. İşte bu yüzden satın alıyorum.",
-    "s": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-    "ss": "Uyarı işaretleri ileride daha fazla düşüş yaşanacağını gösterse bile VIX 30'un üzerine çıktığında neden hisse senedi alıyorum?",
-    "u": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-    "ts": 1798396140000,
-    "tags": []
-   },
-   {
-    "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "tt": "2026'nın en popüler Paracı köşesi Walmart'ta çalışan 70'li yaşlarındaki bir adamdan geldi",
-    "s": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "ss": "Diğer popüler mektuplar Sosyal Güvenliğin geleceği ve İtalya'ya 8.000 dolarlık bir seyahatle ilgili evlilik anlaşmazlığıyla ilgiliydi.",
-    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "ts": 1798390800000,
+    "t": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+    "tt": null,
+    "s": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+    "ss": null,
+    "u": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "ts": 1798473480000,
     "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "Woke LA Therapist Tells Son JK Rowling Is \"Bad\" As NYT Frets Harry Potter Has Gone MAGA",
-    "tt": "Woke Los Angeles Terapisti Oğlu JK Rowling'in \"Kötü\" Olduğunu Söyledi, NYT Harry Potter'ın MAGA'ya Gitmesinden Endişe Ediyordu",
-    "s": "Woke LA Therapist Tells Son JK Rowling Is \"Bad\" As NYT Frets Harry Potter Has Gone MAGA Authored by Jonathan Turley via JonathanTurley.org , The NY Times is again playing the mob this week in attacks on famed author J.K. Rowling. Like the vast majority of citizens in this country, Rowling opposes so",
-    "ss": "Woke LA Terapisti Oğluna JK Rowling'in \"Kötü\" Olduğunu Söyledi, NYT Harry Potter'ın MAGA'yı Kaybetmesinden Endişeleniyor Jonathan Turley tarafından JonathanTurley.org aracılığıyla yazılan The NY Times, bu hafta ünlü yazar J.K.'ye yapılan saldırılarda yine mafyayı oynuyor. Rowling. Bu ülkedeki vatandaşların büyük çoğunluğu gibi Rowling de buna karşı çıkıyor",
-    "u": "https://www.zerohedge.com/political/woke-la-therapist-tells-son-jk-rowling-bad-nyt-frets-harry-potter-has-gone-maga",
-    "ts": 1798457400000,
+    "t": "Japanese Politician Kana Shindo Sparks Debate After Posing In Bra To Attract Voters",
+    "tt": null,
+    "s": "Japanese Politician Kana Shindo Sparks Debate After Posing In Bra To Attract Voters Japanese politician Kana Shindo has attracted widespread attention for her unconventional approach to political campaigning, which has included posing in a bra in an effort to engage younger voters and generate inter",
+    "ss": null,
+    "u": "https://www.zerohedge.com/markets/japanese-politician-kana-shindo-sparks-debate-after-posing-bra-attract-voters",
+    "ts": 1798494000000,
     "tags": []
    },
    {
-    "t": "Europe's Scam Capital: How Ukraine's $12BN Call Center Industry Robs The People Paying For Its War",
-    "tt": "Avrupa'nın Dolandırıcılık Başkenti: Ukrayna'nın 12 Milyar Dolarlık Çağrı Merkezi Sektörü, Savaşın Bedelini Ödeyen Halkı Nasıl Soyuyor?",
-    "s": "Europe's Scam Capital: How Ukraine's $12BN Call Center Industry Robs The People Paying For Its War In the 2024 movie The Beekeeper , a kindly older woman loses everything to a phone scam , and Jason Statham spends the next 90 minutes working his way up the call center's org chart in trademark Jason ",
-    "ss": "Avrupa'nın Dolandırıcılık Başkenti: Ukrayna'nın 12 Milyar Dolarlık Çağrı Merkezi Endüstrisi Savaşının Bedelini Ödeyen İnsanları Nasıl Soyuyor 2024 yapımı The Beekeeper filminde, yaşlı ve nazik bir kadın her şeyini bir telefon dolandırıcılığı yüzünden kaybediyor ve Jason Statham sonraki 90 dakikayı Jason markasıyla çağrı merkezinin organizasyon şemasında yukarılara doğru ilerlemeye çalışarak geçiriyor.",
-    "u": "https://www.zerohedge.com/markets/europes-scam-capital-how-ukraines-12bn-call-center-industry-robs-people-paying-its-war",
-    "ts": 1798454700000,
+    "t": "Kunstler: Democrats Promise To Remake The Country, But The DNI Report May Get There First",
+    "tt": null,
+    "s": "Kunstler: Democrats Promise To Remake The Country, But The DNI Report May Get There First Authored by James Howard Kunstler via Kunstler.com , Ill Will And Bad Faith \"Let them behave like there are no consequences and make them think they are winning. They ignored the fraud and the warnings and assu",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/kunstler-democrats-promise-remake-country-dni-report-may-get-there-first",
+    "ts": 1798492800000,
     "tags": []
    },
    {
-    "t": "'We Warned You': Saudi Officials Say They Cautioned Washington Before Iran Hit The Gulf",
-    "tt": "'Sizi Uyardık': Suudi Yetkililer, İran Körfez'e Vurmadan Önce Washington'u Uyardıklarını Söyledi",
-    "s": "'We Warned You': Saudi Officials Say They Cautioned Washington Before Iran Hit The Gulf Authored by Austin White via American Thinker , America's global power rests on more than military and economic strength. Its alliances extend Washington's influence, share security costs, and help confront threa",
-    "ss": "'Sizi Uyardık': Suudi Yetkililer, İran Körfez'e Vurmadan Önce Washington'u Uyardıklarını Söylediler Austin White'ın American Thinker aracılığıyla kaleme aldığı Amerika'nın küresel gücü, askeri ve ekonomik güçten daha fazlasına dayanıyor. İttifaklar Washington'un etkisini artırıyor, güvenlik maliyetlerini paylaşıyor ve tehditle mücadeleye yardımcı oluyor",
-    "u": "https://www.zerohedge.com/geopolitical/we-warned-you-saudi-officials-say-they-cautioned-washington-iran-hit-gulf",
-    "ts": 1798452000000,
+    "t": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives",
+    "tt": null,
+    "s": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives Authored by Jona Jaupi via Cointelegraph , The US took several steps toward integrating cryptocurrencies into the traditional financial sphere in 2026 , despite a difficult year for crypto investors and businesses as prices declined amid",
+    "ss": null,
+    "u": "https://www.zerohedge.com/crypto/trump-era-crypto-rules-face-democrat-reckoning-2027-arrives",
+    "ts": 1798490700000,
+    "tags": [
+     "BTC ▼",
+     "Altcoin ▼"
+    ]
+   },
+   {
+    "t": "\"Actual Spyware\"? Anthropic Busted Hiding Secret Scanner Inside Claude",
+    "tt": null,
+    "s": "\"Actual Spyware\"? Anthropic Busted Hiding Secret Scanner Inside Claude Anthropic was just busted using a hidden device scanner in Claude Desktop - the locally installed version of its AI - which could take a detailed inventory of a user's computer . The scanner, code named \"Umber Finch,\" was discove",
+    "ss": null,
+    "u": "https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught",
+    "ts": 1798490700000,
     "tags": []
    },
    {
-    "t": "\"This Is My New Home\": American Hacker Who Fled In Rented Plane Says Russia Granted Him Asylum",
-    "tt": "\"Burası Benim Yeni Evim\": Kiralık Uçakla Kaçan Amerikalı Hacker, Rusya'nın Kendisine Sığınma Hakkı Verdiğini Söyledi",
-    "s": "\"This Is My New Home\": American Hacker Who Fled In Rented Plane Says Russia Granted Him Asylum , the convicted hacker who vanished from New Hampshire in a rented plane on Dec. 13, says Russia has granted him asylum and he is settling in Moscow. \"This is my new home,\" the 31-year-old American told th",
-    "ss": "\"Burası Benim Yeni Yuvam\": Kiralık Uçakla Kaçan Amerikalı Hacker, Rusya'nın Kendisine Sığınma Hakkı Verdiğini Söyledi 13 Aralık'ta New Hampshire'dan kiralık bir uçakla ortadan kaybolan suçlu hacker, Rusya'nın kendisine sığınma hakkı verdiğini ve Moskova'ya yerleştiğini söylüyor. 31 yaşındaki Amerikalı, \"Burası benim yeni evim\" dedi.",
-    "u": "https://www.zerohedge.com/political/my-new-home-american-hacker-who-fled-rented-plane-says-russia-granted-him-asylum",
-    "ts": 1798449300000,
+    "t": "\"It's Racist & Un-American\": Somali Leaders In Minnesota Blast Trump's Plan To Block Remittances",
+    "tt": null,
+    "s": "\"It's Racist &amp; Un-American\": Somali Leaders In Minnesota Blast Trump's Plan To Block Remittances Summary: Somali Community Upset , Leaders Call Trump's Incoming EO On Remittances \" Racist \" and \" UnAmerican \" Trump To Pull Plug On Somali Remittances , Says Looted Welfare Billions End Up With \" R",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/trump-pull-plug-somali-remittances-says-looted-welfare-billions-end-radical-jihadists",
+    "ts": 1798490520000,
     "tags": []
    },
    {
-    "t": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War",
-    "tt": "\"Cevap Vermek Zorundayız\": Putin, Savaşa Gönüllü Olan Rus Sayısı Azaldıkça 286.000 Adamı Çağırdı",
-    "s": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War Vladimir Putin on Friday ordered 286,000 men drafted into the Russian military in 2027, the second-largest call-up in a decade, as fewer Russians sign up to fight in Ukraine for pay. The new target is 25,000 hi",
-    "ss": "\"Cevap Vermek Zorundayız\": Putin, Daha Az Rus Savaşa Gönüllü Olduğundan 286.000 Erkeği Çağırdı Vladimir Putin Cuma günü 2027'de 286.000 askerin Rus ordusuna çağrılması emrini verdi; bu, daha az Rus'un ücret karşılığında Ukrayna'da savaşmak için kaydolması nedeniyle on yıl içindeki en büyük ikinci çağrıydı. Yeni hedef 25.000 merhaba",
-    "u": "https://www.zerohedge.com/military/were-forced-respond-putin-calls-286000-men-fewer-russians-volunteer-war",
-    "ts": 1798446600000,
+    "t": "NatGas Crashes As Super El Nino Flips \"Widowmaker\" Spread Negative",
+    "tt": null,
+    "s": "NatGas Crashes As Super El Nino Flips \"Widowmaker\" Spread Negative US natural gas futures crashed as much as 15% on Monday, the largest intraday decline since early February, as the super El Niño keeps forecast temperatures across the Lower 48 well above the 30-year average through mid-January. Much",
+    "ss": null,
+    "u": "https://www.zerohedge.com/energy/natgas-crashes-super-el-nino-flips-widowmaker-spread-negative",
+    "ts": 1798489800000,
     "tags": []
    },
    {
-    "t": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates",
-    "tt": "ABD F-35'leri Küba'yı Saldırdı: Trump, Havana Drone Sahasının Yok Edildiğini Söyledi, Rejimin Misilleme Yapması Halinde \"Çok Daha Güçlü\" Bir Saldırı Uyardı",
-    "s": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates Summary: US Strikes Havana; Trump Says Cuban Drone, Missile Program \"Eliminated And Destroyed\" Trump Tells Fox News \"We Have A Chance To Free Cuba\" FAA 'Constrains' Florida Airspace&n",
-    "ss": "ABD F-35'leri Küba'yı Vurdu: Trump, Havana Drone Sahasının Yok Edildiğini Söyledi, Rejimin Misilleme Yapması Halinde \"Çok Daha Güçlü\" Saldırı Uyardı Özet: US Strikes Havana; Trump, Küba Drone ve Füze Programının \"Ortadan Kaldırıldığını ve Yok Edildiğini\" Söyledi Trump Fox News'a \"Küba'yı Özgürleştirme Şansımız Var\" FAA Florida Hava Sahasını 'Kısıtlıyor'",
-    "u": "https://www.zerohedge.com/geopolitical/us-military-buildup-accelerates-ngos-prep-nationwide-protests-over-cuba-spotlighting",
-    "ts": 1798445400000,
+    "t": "Do Young Socialists Realize Job-Creators Can Just Move To Lower-Tax States?",
+    "tt": null,
+    "s": "Do Young Socialists Realize Job-Creators Can Just Move To Lower-Tax States? Authored by Christian Milord via The Epoch Times , Isn't it ironic that just as a number of European and Latin American nations - such as Germany, Spain, Argentina, Bolivia, Chile, Colombia, Ecuador, El Salvador, and Hondura",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/do-young-socialists-know-job-creators-can-just-move-lower-tax-states",
+    "ts": 1798488900000,
     "tags": []
    },
    {
-    "t": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia",
-    "tt": "Kuala Lumpur'a Uçan British Airways Jeti Aniden Rusya'nın Üzerinde Olduğunu Sandı",
-    "s": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia Britain's six largest airlines were fed fake GPS positions 2,355 times in the past year, and Russia is the prime suspect, the Telegraph reported Saturday. A British Airways jet flying from London to Kuala Lumpur was over ",
-    "ss": "Telegraph'ın Cumartesi günkü haberine göre, Kuala Lumpur'a Uçan İngiliz Hava Yolları Jeti Aniden Rusya'nın Bittiğini Düşündü Britanya'nın en büyük altı havayoluna geçen yıl 2.355 kez sahte GPS konumları verildi ve baş şüpheli Rusya oldu. Londra'dan Kuala Lumpur'a uçan British Airways uçağının uçuşu sona erdi",
-    "u": "https://www.zerohedge.com/geopolitical/british-jets-were-told-they-were-somewhere-else-2355-times-russia-top-suspect",
-    "ts": 1798443900000,
+    "t": "From $75 To $140: Bank Maps Every Oil Scenario For The Iran Standoff",
+    "tt": null,
+    "s": "From $75 To $140: Bank Maps Every Oil Scenario For The Iran Standoff Authored by Tsvetana Paraskova via OilPrice.com , $80 Oil Could Be The New Normal In 2027 Brent Crude prices could remain in the $80 to $90 per barrel range in 2027 if the tense stalemate in the Iran war continues through most of n",
+    "ss": null,
+    "u": "https://www.zerohedge.com/energy/75-140-bank-maps-every-oil-scenario-iran-standoff",
+    "ts": 1798487100000,
     "tags": []
    },
    {
-    "t": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market",
-    "tt": "\"Bu Adamlar Ele Geçirdiler\": Afgan Çeteleri Londra'nın Ünlü Portobello Pazarını Ele Geçirmekle Suçlandı",
-    "s": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market Antiques dealers on London's Portobello Road say groups of men, mostly from Afghanistan, have taken over the famous street market, outbidding them for stalls to sell cheap watches . They also de",
-    "ss": "\"Bu Adamlar Ele Geçirdiler\": Afgan Çeteleri Londra'nın Ünlü Portobello Pazarını Ele Geçirmekle Suçlandı Londra'nın Portobello Yolu üzerindeki antika satıcıları, çoğunluğu Afganistan'dan gelen erkek gruplarının ünlü sokak pazarını ele geçirerek, ucuz saatler satmak için tezgahlarda daha fazla teklif verdiklerini söylüyor. Onlar da",
-    "u": "https://www.zerohedge.com/geopolitical/these-men-have-completely-taken-over-afghan-gangs-accused-seizing-londons-famous",
-    "ts": 1798441200000,
+    "t": "Air Force Was Unprepared For Iran, Secret RAND Study Finds",
+    "tt": null,
+    "s": "Air Force Was Unprepared For Iran, Secret RAND Study Finds The Air Force went into the war with Iran short of the staff, munitions planning and backup communications needed for a bombing campaign of that size , according to a classified RAND study that warns the same failures would leave the United ",
+    "ss": null,
+    "u": "https://www.zerohedge.com/geopolitical/air-force-was-unprepared-iran-secret-rand-study-finds",
+    "ts": 1798486200000,
     "tags": []
    },
    {
-    "t": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
-    "tt": "Yapay Zeka Potansiyel Araştırma Sahtekarlığını Ortaya Çıkarırken Harvard Dataverse ve Nature.Com Karanlıklaşıyor",
-    "s": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud If America's left-wing academic elite thought the Trump administration's dismantling of DEI was the greatest threat facing Ivy League institutions, the emergence of smart and smarter AI models may prove far more signifi",
-    "ss": "Yapay Zeka Potansiyel Araştırma Sahtekarlığını Ortaya Çıkarırken Harvard Dataverse ve Nature.Com Karanlıklaşıyor Amerika'nın sol görüşlü akademik seçkinleri, Trump yönetiminin DEI'yi ortadan kaldırmasının Ivy League kurumlarının karşı karşıya olduğu en büyük tehdit olduğunu düşündüyse, akıllı ve daha akıllı yapay zeka modellerinin ortaya çıkışı çok daha anlamlı olabilir.",
-    "u": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
-    "ts": 1798437600000,
-    "tags": []
-   },
-   {
-    "t": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida",
-    "tt": "Eski CIA Görevlisi, Yakıt İkmal Tankerlerinin Florida'yı Taşması Halinde Küba'nın Bir Tuzak Olduğu Uyardı",
-    "s": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida Authored by Larry C. Johnson via Sonar21 , Over Christmas, while the rest of the country was assembling toys, the Air Force was assembling a gas station in Florida. AFP counted at least 22 refueling tankers landing in Tampa and J",
-    "ss": "Eski CIA Memuru, Yakıt İkmali Tankerlerinin Florida'yı Taşması Halinde Küba'nın Bir Tuzak Olduğu Uyardı Larry C. Johnson, Sonar21 aracılığıyla, Noel'de ülkenin geri kalanı oyuncak toplarken, Hava Kuvvetleri de Florida'da bir benzin istasyonu inşa ediyordu. AFP, Tampa ve J'ye en az 22 yakıt ikmali tankerinin indiğini tespit etti",
-    "u": "https://www.zerohedge.com/geopolitical/ex-cia-officer-warns-cuba-trap-refueling-tankers-flood-florida",
-    "ts": 1798434900000,
+    "t": "How To Love The New Harry Potter Series If You're A Leftist",
+    "tt": null,
+    "s": "How To Love The New Harry Potter Series If You're A Leftist Authored by Andrea Widburg via American Thinker , On Dec. 26, I wrote a review of the first two episodes of the Harry Potter reboot that just premiered on HBO. My two main points were (a) that it's very good and, so far, not at all woke , a",
+    "ss": null,
+    "u": "https://www.zerohedge.com/political/how-love-new-harry-potter-series-if-youre-leftist",
+    "ts": 1798485300000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
    {
-    "t": "EKK toplandı",
+    "t": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için tedbirler getiriyor",
     "tt": null,
-    "s": "Ekonomi Koordinasyon Kurulu (EKK) Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplandı.",
+    "s": "Google, yapay zekanın, şifreleme sistemlerini kırmak için kullanılmasını önlemek amacıyla yeni güvenlik tedbirleri getiriyor. Söz konusu endişelerin kaynağı, Anthropic ve OpenAI tarafından yürütülen ve interneti koruyan bazı kriptografik sistemlerde zayıflıklar keşfedildiğini ortaya koyan araştırmal",
     "ss": null,
-    "u": "https://www.bloomberght.com/ekk-toplandi-3799024",
-    "ts": 1798442013000,
+    "u": "https://www.bloomberght.com/google-gemini-in-sifreleme-sistemlerini-kirmasini-onlemek-icin-tedbirler-getiriyor-3799103",
+    "ts": 1798493595000,
     "tags": []
    },
    {
-    "t": "Türkiye Sigorta Birliği'nden dolandırıcılık uyarısı",
+    "t": "Resmi Gazete'de bugün (29.12.2026)",
     "tt": null,
-    "s": "Türkiye Sigorta Birliği (TSB), vatandaşları, sigorta poliçelerine ilişkin ödeme veya prim iadesi yapılacağı vaadiyle gerçekleştirilen telefon dolandırıcılığına karşı uyardı.",
+    "s": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
     "ss": null,
-    "u": "https://www.bloomberght.com/turkiye-sigorta-birligi-nden-dolandiricilik-uyarisi-3799052",
-    "ts": 1798456653000,
+    "u": "https://www.bloomberght.com/resmi-gazete-de-bugun-29122026-3799102",
+    "ts": 1798492989000,
     "tags": []
    },
    {
-    "t": "Akkuyu NGS'de ilk elektrik Mart'ta",
+    "t": "Kamu konutlarında 2027 kira bedelleri açıklandı",
     "tt": null,
-    "s": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Mersin'deki Akkuyu Nükleer Güç Santrali'nde üretilen ilk elektriğin mart sonu ile nisan başı itibarıyla Türkiye'nin elektrik şebekesine verilmeye başlanmasını ümit ettiklerini bildirdi.",
+    "s": "Kamu konutlarında 2027 yılı aylık kira bedelleri, metrekare başına konutun özelliklerine göre 13,08 lira ile 26,81 lira arasında belirlendi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/akkuyu-ngs-de-ilk-elektrik-mart-ta-3799051",
-    "ts": 1798453743000,
+    "u": "https://www.bloomberght.com/kamu-konutlarinda-2027-kira-bedelleri-aciklandi-3799101",
+    "ts": 1798492484000,
     "tags": []
    },
    {
-    "t": "AVM'lerde cirolar enflasyona yenik düştü",
+    "t": "Claude'un masaüstü uygulamasında veri toplayan modül iddiası",
     "tt": null,
-    "s": "Kasım ayında AVM'lerin metrekare başına cirosu yıllık yüzde 19,1 artarken, enflasyondan arındırıldığında yüzde 8,5 geriledi.",
+    "s": "Claude'un masaüstü uygulamasında, kullanıcıların bilgisayarlarından sistem bilgileri toplayan bir modül bulunduğu iddia edildi.",
     "ss": null,
-    "u": "https://www.bloomberght.com/avmlerde-cirolar-enflasyona-yenik-dustu-3799050",
-    "ts": 1798452468000,
+    "u": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100",
+    "ts": 1798488917000,
     "tags": []
    },
    {
-    "t": "Japonya'da bankalara siber güvenlik önlemlerini artırma çağrısı",
+    "t": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
     "tt": null,
-    "s": "Japonya Merkez Bankası Başkanı Kazuo Ueda, bölgesel banka yöneticilerinden artan siber güvenlik risklerine karşı verdikleri yanıtları güçlendirmelerini istedi.",
+    "s": "Mackolik, Mynet'in sahibi MynetSPV'nin tamamını hakim ortağı Mediazz'dan satın almak için sözleşme imzaladı. Tahmini bedeli 450 milyon 180 bin lira olan işlemin nihai tutarı, kapanıştaki nakit ve borç durumuna göre belirlenecek.",
     "ss": null,
-    "u": "https://www.bloomberght.com/japonyada-bankalara-siber-guvenlik-onlemlerini-artirma-cagrisi-3799049",
-    "ts": 1798452453000,
+    "u": "https://www.bloomberght.com/mackolik-mynet-i-450-milyon-liraya-satin-aliyor-3799099",
+    "ts": 1798487716000,
     "tags": []
    },
    {
-    "t": "Çin, siber saldırılara karşı ödeme kontrollerini sıkılaştırıyor",
+    "t": "AB'den Küba saldırısı sonrası itidal ve diplomasi çağrısı",
     "tt": null,
-    "s": "Çin, milyonlarca yuanlık zarara yol açan siber saldırı dalgasının ardından, birçok Çinli banka ve şirketin doğrudan ödeme sistemlerine yönelik denetimleri sıkılaştırıyor.",
+    "s": "AB Komisyonu Başkanı Ursula von der Leyen, ABD'nin Küba'ya saldırısının ardından tarafları itidale ve uluslararası hukuka saygı göstermeye çağırdı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/cin-siber-saldirilara-karsi-odeme-kontrollerini-sikilastirdi-3799048",
-    "ts": 1798451654000,
+    "u": "https://www.bloomberght.com/ab-den-kuba-saldirisi-sonrasi-itidal-ve-diplomasi-cagrisi-3799098",
+    "ts": 1798481466000,
     "tags": []
    },
    {
-    "t": "Z kuşağı kısa, Y kuşağı kafa iznini tercih etti",
+    "t": "Tofaş, üretime geçici olarak ara verecek",
     "tt": null,
-    "s": "İnsan kaynakları platformu Kolay İK'nın 1,1 milyonu aşkın izin talebi üzerinden yaptığı araştırma, çalışanların izin kullanım alışkanlıklarının kuşaklara göre farklılaştığını ortaya koydu.",
+    "s": "Tofaş, yıl sonu envanter sayımı ve planlı bakım çalışmaları nedeniyle 31 Aralık 2026-10 Ocak 2027 tarihleri arasında üretime ara vereceğini açıkladı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/z-kusagi-kisa-y-kusagi-kafa-iznini-tercih-etti-3799047",
-    "ts": 1798449860000,
+    "u": "https://www.bloomberght.com/tofas-uretime-gecici-olarak-ara-verecek-3799097",
+    "ts": 1798478488000,
     "tags": []
    },
    {
-    "t": "Avrupa'da doğalgaz fiyatlarında ivme yukarı yönlü",
+    "t": "Pentagon, Çinli çip üreticisi CXMT'yi kara listeden çıkarıyor",
     "tt": null,
-    "s": "Avrupa'da doğalgaz fiyatları, önümüzdeki günlerde bölgenin bazı kesimlerinde havanın soğuyacağı beklentisiyle yükseldi.",
+    "s": "Pentagon, Çinli bellek çipi üreticisi CXMT'yi Çin ordusuna destek vermekle suçlanan şirketler listesinden çıkarma kararı aldı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/avrupa-da-dogalgaz-fiyatlarinda-ivme-yukari-yonlu-3799042",
-    "ts": 1798448361000,
+    "u": "https://www.bloomberght.com/pentagon-cinli-cip-ureticisi-cxmt-yi-kara-listeden-cikariyor-3799096",
+    "ts": 1798477789000,
     "tags": []
    },
    {
-    "t": "İmalat sanayisinde nitelikli işgücü açığı derinleşiyor",
+    "t": "Tüpraş'ın İzmit'teki dönüşüm tesisinde üretime 45 günlük ara",
     "tt": null,
-    "s": "Küresel imalat sektöründe üreticilerin yüzde 72'si ihtiyaç duyduğu nitelikli işgücünü bulmakta zorlanırken, çalışanların yüzde 60'ı son altı ayda herhangi bir mesleki beceri eğitimi almadığını belirtiyor.",
+    "s": "Tüpraş, İzmit Rafinerisi'ndeki dönüşüm tesisinde planlanan bakım nedeniyle aylık üretimin yaklaşık yüzde 10 azalabileceğini açıkladı. Şirket, bakımın yaklaşık 45 gün süreceğini öngörüyor.",
     "ss": null,
-    "u": "https://www.bloomberght.com/imalat-sanayisinde-nitelikli-isgucu-acigi-derinlesiyor-3799041",
-    "ts": 1798447968000,
+    "u": "https://www.bloomberght.com/tupras-in-izmit-teki-donusum-tesisinde-uretime-45-gunluk-ara-3799095",
+    "ts": 1798474934000,
     "tags": []
    },
    {
-    "t": "İhracat talep endeksinde yatay seyir",
+    "t": "Küba, ABD ile diplomatik ilişkilerini kestiğini açıkladı",
     "tt": null,
-    "s": "Türkiye İhracatçılar Meclisi (TİM) İhracat Pazar Monitörü'nün Kasım ayı sonuçlarına göre, İhracat Talep Endeksi 100, Pazar Dayanıklılık Endeksi ise 99,9 puan olarak gerçekleşti.",
+    "s": "Küba, ABD'nin hava saldırısının ardından Washington ile diplomatik ilişkilerini kestiğini açıkladı. Devlet Başkanı Miguel Diaz-Canel, halkı saldırıyı protesto etmek için Havana'da toplanmaya çağırdı.",
     "ss": null,
-    "u": "https://www.bloomberght.com/ihracat-talep-endeksinde-yatay-seyir-3799039",
-    "ts": 1798446283000,
+    "u": "https://www.bloomberght.com/kuba-abd-ile-diplomatik-iliskilerini-kestigini-acikladi-3799094",
+    "ts": 1798473849000,
     "tags": []
    }
   ]
@@ -707,6 +730,7 @@
   "fred:ICSA": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred:UMCSENT": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)",
   "fred": "boş sonuç",
+  "çeviri": "429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?cli",
   "haber:FXStreet": "403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
  }
 }
