@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:25:30.060742+00:00",
+ "generated": "2026-12-31T03:00:21.024467+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -31,9 +31,9 @@
   },
   {
    "n": "DXY",
-   "p": 106.949,
-   "c": 0.13,
-   "d": 0.139,
+   "p": 106.988,
+   "c": -0.01,
+   "d": -0.012,
    "k": "idx"
   },
   {
@@ -45,48 +45,48 @@
   },
   {
    "n": "USD/TRY",
-   "p": 51.6051,
-   "c": -0.09,
-   "d": -0.049,
+   "p": 51.8283,
+   "c": 0.26,
+   "d": 0.135,
    "k": "idx"
   },
   {
    "n": "BIST 100",
    "p": 11516.85,
-   "c": 4.29,
-   "d": 473.55,
+   "c": 0.36,
+   "d": 40.95,
    "k": "idx"
   }
  ],
  "crypto": [
   {
    "n": "BTC",
-   "p": 49722,
-   "c": 3.14,
+   "p": 50989,
+   "c": 5.82,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1587.68,
-   "c": 2.93,
+   "p": 1648.01,
+   "c": 6.74,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 60.09,
-   "c": 0.95,
+   "p": 61.46,
+   "c": 3.54,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.755968,
-   "c": 0.52,
+   "p": 0.770583,
+   "c": 2.7,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 463.29,
-   "c": 0.97,
+   "p": 473.42,
+   "c": 3.78,
    "k": "usd"
   }
  ],
@@ -216,12 +216,46 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+    "t": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+    "tt": "Petrol Piyasası Krizlerle Geçen Bir Yılın Ardından 2027 Fazlasına Hazırlanıyor",
+    "s": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+    "ss": "Petrol fiyatları son beş yılın en büyük yıllık artışını kapatırken, tüccarlar hem arz fazlasını hem de kargaşayı aynı ölçüde tehdit eden bir 2027'ye hazırlanıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+    "ts": 1798671719000,
+    "tags": []
+   },
+   {
+    "t": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+    "tt": "Hindistan Rupisi, Dolar Talebiyle 25 Yılın En Uzun Kayıp Serisini Yazdı",
+    "s": "Despite the recent slide, the rupee remains Asia’s best-performing currency this quarter.",
+    "ss": "Son düşüşe rağmen rupi bu çeyrekte Asya'nın en iyi performans gösteren para birimi olmaya devam ediyor.",
+    "u": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+    "ts": 1798684417000,
+    "tags": [
+     "DXY ▼"
+    ]
+   },
+   {
+    "t": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
     "tt": "Asya Hisse Senetleri Şahin Fed Tutanaklarının Ardından Düşecek: Piyasalar Sarıldı",
-    "s": "Asian stocks were poised to decline after the latest Federal Reserve minutes signaled broad support for further interest-rate hikes, while the threat of Chinese retaliation against US chip export restrictions clouded the outlook for tech firms.",
+    "s": "Asian stocks slipped in thin year-end trading as the prospect of higher interest rates and lingering concerns about the technology sector damped sentiment. Oil rallied on geopolitical tensions.",
     "ss": "Asya hisse senetleri, Fed'in son tutanaklarının daha fazla faiz artırımına geniş destek sinyali vermesinin ardından düşüşe hazırlanırken, Çin'in ABD çip ihracat kısıtlamalarına karşı misilleme tehdidinin teknoloji firmalarının görünümünü gölgelemesi üzerine.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
     "ts": 1798668988000,
+    "tags": [
+     "Petrol ▲",
+     "DXY ▲",
+     "Altın ▼",
+     "BTC ▼"
+    ]
+   },
+   {
+    "t": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+    "tt": "Altın, Savaş ve Faiz Artışlarının Etkisi Olarak 2013'ten Bu Yana En Kötü Yıla Girdi",
+    "s": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
+    "ss": "Altın, ABD-İran savaşının, yapay zeka bahislerinin çözülmesinin ve daha sıkı para politikasına doğru küresel yönelimin değerli metallerde olağanüstü bir tersine dönüşü körüklediği çalkantılı bir yılı geride bırakarak 2013'ten bu yana en büyük yıllık kaybına doğru ilerliyordu.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+    "ts": 1798676531000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
@@ -229,6 +263,51 @@
      "BTC ▼",
      "Altcoin ▼"
     ]
+   },
+   {
+    "t": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+    "tt": "Savaşın Talebi Kısıtlamasıyla Çin'in LNG İthalatı Sekiz Yılın En Düşük Seviyesine Düştü",
+    "s": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+    "ss": "Çin'in sıvılaştırılmış doğal gaz ithalatı, ABD-İran savaşının tetiklediği yüksek fiyatların dünyanın en büyük alıcılarından birinin talebini kısıtlamasının ardından sekiz yılın en düşük seviyesine düşmeye hazırlanıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+    "ts": 1798683145000,
+    "tags": []
+   },
+   {
+    "t": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+    "tt": "Bakır, 2022'den Bu Yana İlk Yıllık Düşüşle Çalkantılı Yılı Doruğa Ulaştırdı",
+    "s": "Copper is heading for its first annual decline since 2022, even as buyers scramble for supplies, capping a turbulent year in which trade barriers and wild swings in enthusiasm over artificial intelligence have upended the global market.",
+    "ss": "Bakır, alıcıların tedarik için çabaladığı bir dönemde bile 2022'den bu yana ilk yıllık düşüşünü yaşıyor. Bu durum, ticari engellerin ve yapay zeka konusundaki coşkunun küresel piyasayı altüst ettiği çalkantılı bir yılı geride bırakıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+    "ts": 1798678735000,
+    "tags": []
+   },
+   {
+    "t": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+    "tt": "ABD Gösterge Getirisi Yılı 25 Yılın Zirvesinde Bitirecek",
+    "s": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
+    "ss": "ABD Hazine tahvili getirisi, yılı 2001'den bu yana ilk kez %5'in üzerinde tamamlayacak ve bu, enflasyon kaygısı ve yüksek faiz oranlarının neden olduğu yıllık artışı sınırlayacak.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+    "ts": 1798676608000,
+    "tags": []
+   },
+   {
+    "t": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+    "tt": "Singapur, Aklamanın Önlenmesindeki Hatalardan Dolayı CIMB'ye 1,7 Milyon Dolar Ceza Verdi",
+    "s": "The Monetary Authority of Singapore has fined CIMB Bank Bhd’s Singapore branch S$2.2 million ($1.7 million) for breaching “anti-money laundering and countering the financing of terrorism” rules.",
+    "ss": "Singapur Para Otoritesi, CIMB Bank Bhd'nin Singapur şubesini \"kara para aklamayı önleme ve terörizmin finansmanına karşı koyma\" kurallarını ihlal ettiği için 2,2 milyon S$ (1,7 milyon $) para cezasına çarptırdı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+    "ts": 1798675277000,
+    "tags": []
+   },
+   {
+    "t": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+    "tt": "Çin Hisse Senetleri Yapay Zeka Artışının Azalması ve Harcamalarda Gecikmelerin Yaşanmasıyla En Çok Düşen Yılı Kapattı",
+    "s": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+    "ss": "Çin hisse senetleri, yapay zeka kaynaklı kazanımların körüklediği ilk iyimserliğin yerini durgun ekonominin, jeopolitik kaygıların ve diğer Asya pazarlarından gelen sert rekabetin baskısına bırakmasıyla, yılı olumsuz bir notla kapatıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+    "ts": 1798675200000,
+    "tags": []
    },
    {
     "t": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
@@ -238,99 +317,18 @@
     "u": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
     "ts": 1798668065000,
     "tags": []
-   },
-   {
-    "t": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
-    "tt": "Yatırımcılar Daha Fazla Kazanç Görürken Dolar 2024'ten Bu Yana En İyi Yılı Kaptı",
-    "s": "The dollar is wrapping up its best year since 2024 and investors are positioned for more strength ahead on expectations of a hawkish Federal Reserve and solid economic growth.",
-    "ss": "Dolar 2024'ten bu yana en iyi yılını tamamlıyor ve yatırımcılar, şahin bir Fed ve sağlam ekonomik büyüme beklentileri karşısında daha fazla güçlenmeye hazırlanıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-    "ts": 1798588634000,
-    "tags": [
-     "DXY ▲",
-     "Altın ▼",
-     "Gümüş ▼",
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
-   },
-   {
-    "t": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-    "tt": "ABD Hisse Senetleri Artan Yapay Zeka Endişesi Üzerine Teknolojinin Düşüşüyle ​​Üçüncü Gün Düştü",
-    "s": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&amp;P 500",
-    "ss": "ABD hisse senetleri, Nvidia Corp. ve Meta Platforms Inc. gibi teknoloji devlerinin düşüşünün etkisiyle Çarşamba günü üçüncü günde de düşüş yaşadı. Tatil nedeniyle kısalan haftada hacim hafifti. Artan arzla birlikte düşen petrol fiyatları, enflasyonda olası bir rahatlamanın yaşanabileceğine işaret ediyor. Nasdaq 100 Endeksi ve S&P 500",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-    "ts": 1798665650000,
-    "tags": []
-   },
-   {
-    "t": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
-    "tt": "Önümüzdeki Fed Tutanaklarıyla Hisse Senetleri Yıl Sonuna Kadar Zayıflıyor: Piyasalar Sarıldı",
-    "s": "Stocks slid on Wednesday, as technology shares weakened and minutes from the Federal Reserve’s monetary policy meeting showed broad support for future interest rate increases.",
-    "ss": "Hisse senetleri yılın sondan bir önceki işlem gününde düşüş yaşadı; yatırımcılar, ABD faiz oranlarının görünümüne ilişkin ipuçları için Fed'in Çarşamba günü ilerleyen saatlerde açıklayacağı son politika toplantısı tutanaklarını beklerken.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-    "ts": 1798582855000,
-    "tags": []
-   },
-   {
-    "t": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
-    "tt": "ABD Hisse Senetleri, Artan Yapay Zeka Kaynaklı Gerginliklerin Teknolojinin Düşüşüyle ​​Kaymasını Sağladı",
-    "s": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
-    "ss": "ABD hisse senetleri, Nvidia Corp gibi teknoloji devlerinin düşüşünün etkisiyle erken seans kazançlarını sildi. Tatil nedeniyle kısalan haftada hacim hafifti. Artan arzla birlikte düşen petrol fiyatları, enflasyonda olası bir rahatlamanın yaşanabileceğine işaret ediyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-    "ts": 1798634916000,
-    "tags": []
-   },
-   {
-    "t": "Fed Minutes Show All Officials Supported December Rate Hike",
-    "tt": "Fed Tutanakları Tüm Yetkililerin Aralık Faiz Artışını Desteklediğini Gösteriyor",
-    "s": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants judged that further increases in the target range for the federal funds rate would",
-    "ss": "Tüm Federal Rezerv yetkilileri Aralık ayındaki politika toplantısında faiz oranlarının artırılmasını destekledi ve neredeyse tamamı temel durum görünümlerinde ilave artışların gerekli olacağı konusunda hemfikirdi. “Neredeyse tüm katılımcılar, federal fon oranı hedef aralığındaki daha fazla artışın,",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-    "ts": 1798663332000,
-    "tags": [
-     "DXY ▲",
-     "Altın ▼",
-     "Gümüş ▼",
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
-   },
-   {
-    "t": "Latest Oil Market News and Analysis for Dec. 30",
-    "tt": "30 Aralık Ayı Son Petrol Piyasası Haberleri ve Analizleri",
-    "s": "Oil extended declines as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
-    "ss": "Petrol, tüccarların Orta Doğu'daki bir dizi gemi saldırısını görmezden gelmesi ve ABD'deki stoklarda önemli bir artış olduğunu gösteren bir raporla düşüşlerini sürdürdü.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-    "ts": 1798585989000,
-    "tags": []
-   },
-   {
-    "t": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
-    "tt": "Protein Çılgınlığı Bir Zamanların Mütevazı Süt Ürünlerine Olan Talebi Arttırdı",
-    "s": "A fitness and dietary fad for protein has turned a once-boring dairy ingredient into one of the most sought after agricultural commodities.",
-    "ss": "Proteine ​​yönelik bir fitness ve beslenme modası, bir zamanlar sıkıcı olan bir süt malzemesini en çok aranan tarım ürünlerinden birine dönüştürdü.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
-    "ts": 1798660800000,
-    "tags": []
-   },
-   {
-    "t": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
-    "tt": "Rosengren: 2027'de Fed'in Üç Faiz Artırımı Olasılığı İkiden Daha Yüksek",
-    "s": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)",
-    "ss": "Boston Federal Rezerv Bankası eski başkanı Eric Rosengren, Bloomberg Televizyonu'na verdiği röportajda Fed'in 2027'deki üç faiz artışının muhtemelen kalıcı enflasyondan kaynaklanacağını söyledi. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
-    "ts": 1798660690000,
-    "tags": [
-     "DXY ▲",
-     "Altın ▼",
-     "Gümüş ▼",
-     "BTC ▼",
-     "Altcoin ▼"
-    ]
    }
   ],
   "CNBC": [
+   {
+    "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "tt": "Bu küçük Asya ülkesi, turistleri hava taksileriyle uçuran ilk ülke olacak",
+    "s": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    "ss": "Çinli hava taksi şirketi Ehang, Çarşamba günü Çin dışında ilk kez Sri Lanka'dan hava operatörü sertifikası aldı.",
+    "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    "ts": 1798672394000,
+    "tags": []
+   },
    {
     "t": "Prediction market traders are split on rate outlook for 2027",
     "tt": "Tahmin piyasası tüccarları 2027 faiz görünümü konusunda bölünmüş durumda",
@@ -417,18 +415,54 @@
     "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
     "ts": 1797887155000,
     "tags": []
-   },
-   {
-    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "tt": "Maduro baskınına ilişkin Polymarket bahis davasında ABD askeri dolandırıcılıktan suçlu bulundu",
-    "s": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    "ss": "Gannon Ken Van Dyke, yapmakla suçlandığı takaslarla ilgili diğer dört suçlamadan da beraat etti.",
-    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    "ts": 1797654526000,
-    "tags": []
    }
   ],
   "MarketWatch": [
+   {
+    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "tt": "Rahmetli ağabeyim mirasının %70'ini sevdiği hayır kurumlarına bıraktı. Bunu nasıl geri alabilirim?",
+    "s": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    "ss": "“İki erkek kardeşim de yaşamları boyunca akıl hastalıklarıyla mücadele etti.”",
+    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "ts": 1798683300000,
+    "tags": []
+   },
+   {
+    "t": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+    "tt": "Ağabeyim babamızı yanına aldı ama şimdi iki kız kardeşimi ailemizin evinden çıkarıyor. Ne yapabilirim?",
+    "s": "“He has given them until March 2027 to move out.”",
+    "ss": "\"Onlara taşınmaları için Mart 2027'ye kadar süre verdi.\"",
+    "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "ts": 1798682400000,
+    "tags": []
+   },
+   {
+    "t": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+    "tt": "'Onu Japonya gezisini araştırırken buldum': 62 yaşındaki kocam emekli olmak istiyor. Ondan beklemesini istemek bencillik mi?",
+    "s": "“I don’t like the idea of him being retired while I’m still working.”",
+    "ss": "“Ben hâlâ çalışırken onun emekli olması fikrinden hoşlanmıyorum.”",
+    "u": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "ts": 1798681500000,
+    "tags": []
+   },
+   {
+    "t": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    "tt": "Kering CEO'sunun 'çılgın' tüketicilerle ilgili sözleri lüks sektörünün yolunu kaybettiğini gösteriyor",
+    "s": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+    "ss": "Gucci'nin ana şirketi Kering'in CEO'su Luca de Meo'nun yorumları, lüks mal sektörünün en zengin müşterilerini pek umursamadığını gösteriyor.",
+    "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    "ts": 1798676520000,
+    "tags": []
+   },
+   {
+    "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+    "tt": "Siber güvenlik hisseleri 2027'de yeniden yükselişe geçecek gibi görünüyor, çünkü yakın zamandaki yapay zeka bağlantılı ihlaller 'buzdağının görünen kısmı' olabilir",
+    "s": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    "ss": "Palo Alto ve CrowdStrike hisseleri 2026'da üç haneli yüzdesel artışlar kaydetti ve siber tehditler beklenenden çok daha hızlı bir şekilde hızlandığından Okta hisseleri neredeyse üç katına çıktı.",
+    "u": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+    "ts": 1798670520000,
+    "tags": []
+   },
    {
     "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
     "tt": "Hisse senetleri 2026'da düşmeden ucuzladı. Ama henüz çok heyecanlanmayın.",
@@ -466,15 +500,6 @@
     "tags": []
    },
    {
-    "t": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-    "tt": "'Onu Japonya gezisini araştırırken buldum': 62 yaşındaki kocam emekli olmak istiyor. Ondan beklemesini istemek bencillik mi?",
-    "s": "“I don’t like the idea of him being retired while I’m still working.”",
-    "ss": "“Ben hâlâ çalışırken onun emekli olması fikrinden hoşlanmıyorum.”",
-    "u": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-    "ts": 1798660800000,
-    "tags": []
-   },
-   {
     "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
     "tt": "Fed yetkilileri, enflasyon mücadelesinin 'durması'nın ardından 2027'de daha agresif faiz artışlarını destekledi",
     "s": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
@@ -488,112 +513,93 @@
      "BTC ▼",
      "Altcoin ▼"
     ]
-   },
-   {
-    "t": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-    "tt": "10 yıllık Hazine tahvili getirisi, 2001'den bu yana ilk kez yılı %5'in üzerinde tamamlama yolunda ilerliyor. Hisse senetlerinin genel performansı şöyle:",
-    "s": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-    "ss": "10 yıllık ve 30 yıllık Hazine tahvilleri bu ay genellikle uzun süreli bir getiri artışı gördü.",
-    "u": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-    "ts": 1798659660000,
-    "tags": []
-   },
-   {
-    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "tt": "'Bu beni geceleri uyanık tutuyor': Sahtekar AI ajanları banka hesabımı ve hayat birikimlerimi boşaltabilir mi?",
-    "s": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "ss": "Ulusal Güvenlik Ajansı, yapay zekanın kendini geliştirme yeteneğinin mevcut güvenlik savunmalarını aşabileceği konusunda uyardı.",
-    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "ts": 1798659000000,
-    "tags": []
-   },
-   {
-    "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-    "tt": "35 yaşında bir mobil ev satın almalı mı? Asansörü tamir etmediği için ev sahibinize dava açabilir misiniz? Bunlar 2026'nın en çok okunan Dolar İşaretleri sütunlarımızdı.",
-    "s": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-    "ss": "Yüksek konut maliyetleri ve sinir bozucu iş arkadaşlarıyla başa çıkmak bu yılın sorularında öne çıkan konulardı",
-    "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-    "ts": 1798658880000,
-    "tags": []
-   },
-   {
-    "t": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-    "tt": "VIX Ekim ayından bu yana en düşük seviyesinde - ve bu yeni yılda hisse senetleri için sorun yaratabilir",
-    "s": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
-    "ss": "Ekonomik veri seli yaklaşırken Wall Street'in 'korku endeksi' kayıtsızlığını gösteriyor",
-    "u": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-    "ts": 1798657260000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "Buried Girls, A Baby Farm, And A UFO: New Mexico's Final Report On Epstein Ranch Claims Just Dropped",
-    "tt": "Gömülü Kızlar, Bir Bebek Çiftliği ve Bir UFO: New Mexico'nun Epstein Çiftliği İddialarına İlişkin Nihai Raporu Az Önce Düşürüldü",
-    "s": "Buried Girls, A Baby Farm, And A UFO: New Mexico's Final Report On Epstein Ranch Claims Just Dropped The FBI was warned about Jeffrey Epstein's Zorro Ranch in 2006, 2011 and 2019, yet no police agency searched the place until March of this year, according to New Mexico lawmakers who released their f",
-    "ss": "Gömülü Kızlar, Bir Bebek Çiftliği ve Bir UFO: New Mexico'nun Epstein Çiftliği İddialarına İlişkin Nihai Raporu Az Önce Düşürüldü FBI, Jeffrey Epstein'ın Zorro Çiftliği hakkında 2006, 2011 ve 2019'da uyarıldı, ancak New Mexico milletvekillerinin raporlarını yayınlayan New Mexico milletvekillerine göre, bu yılın Mart ayına kadar hiçbir polis teşkilatı bölgeyi aramadı.",
-    "u": "https://www.zerohedge.com/political/buried-girls-baby-farm-and-ufo-new-mexicos-final-report-epstein-ranch-just-dropped",
-    "ts": 1798669200000,
+    "t": "Shin Bet Officials Warn Of 'Revolt' As Violence Escalates At Pro-Netanyahu Protests",
+    "tt": "Shin Bet Yetkilileri Netanyahu Protestolarında Şiddet Artarken 'İsyan' Uyarısında Bulundu",
+    "s": "Shin Bet Officials Warn Of 'Revolt' As Violence Escalates At Pro-Netanyahu Protests Via The Cradle Senior officials in Israel’s Shin Bet security service are pushing for the agency to intervene in the protests and riots taking place against Prime Minister Gadi Eisenkot’s government in order to preve",
+    "ss": "Shin Bet Yetkilileri, Beşik Üzerindeki Netanyahu Yanlısı Protestolarda Şiddet Artarken 'İsyan' Uyarısında Bulundu İsrail'in Shin Bet güvenlik teşkilatındaki üst düzey yetkililer, teşkilatın Başbakan Gadi Eisenkot hükümetine karşı meydana gelen protestolara ve ayaklanmalara müdahale etmesi için baskı yapıyor.",
+    "u": "https://www.zerohedge.com/geopolitical/shin-bet-officials-warn-revolt-violence-escalates-pro-netanyahu-riots",
+    "ts": 1798685100000,
     "tags": []
    },
    {
-    "t": "'Brazenly Improper': Dem Who'll Oversee Federal Buildings Threatens To Block Trump's Red Cross Deal",
-    "tt": "'Utanmazca Uygunsuz': Federal Binaları Denetleyecek Dem, Trump'ın Kızıl Haç Anlaşmasını Engellemekle Tehdit Ediyor",
-    "s": "'Brazenly Improper': Dem Who'll Oversee Federal Buildings Threatens To Block Trump's Red Cross Deal Authored by Tom Gantert via The Epoch Times , An Oregon senator has called on the Trump administration to halt the proposed sale of the American Red Cross headquarters in Washington to the Donald J. T",
-    "ss": "'Utanmazca Uygunsuz': Federal Binaları Denetleyecek Dem, Trump'ın Kızıl Haç Anlaşmasını Engellemekle Tehdit Ediyor Tom Gantert tarafından The Epoch Times aracılığıyla yazılmıştır, Oregonlu bir senatör, Trump yönetimine, Washington'daki Amerikan Kızıl Haç genel merkezinin Donald J. T'ye önerilen satışını durdurma çağrısında bulundu.",
-    "u": "https://www.zerohedge.com/political/brazenly-improper-dem-wholl-oversee-federal-buildings-threatens-block-trumps-red-cross",
-    "ts": 1798668000000,
+    "t": "David Sacks Crowns 2026's Biggest Business Winner... Then Takes A Blowtorch To Him",
+    "tt": "David Sacks, 2026'nın En Büyük İş Kazananı'nı Kazandı... Sonra Ona Kaynak Feneri Götürdü",
+    "s": "David Sacks Crowns 2026's Biggest Business Winner... Then Takes A Blowtorch To Him Former White House AI czar David Sacks declared Anthropic CEO Dario Amodei the biggest business winner of 2026 , crediting the woke tech billionaire with building an AI powerhouse while accusing him of manipulating pu",
+    "ss": "David Sacks Crowns 2026'nın En Büyük İş Kazananı... Sonra Ona El Feneri Aldı Eski Beyaz Saray AI çarı David Sacks, Antropik CEO'su Dario Amodei'yi 2026'nın en büyük iş kazananı ilan etti ve uyanık teknoloji milyarderini bir yapay zeka santrali inşa ettiğine inandırırken, onu bilgi teknolojilerini manipüle etmekle suçladı",
+    "u": "https://www.zerohedge.com/political/david-sacks-crowns-2026s-biggest-business-winner-then-takes-blowtorch-him",
+    "ts": 1798683600000,
     "tags": []
    },
    {
-    "t": "Forget Hormuz? Trump's Cuba Strikes Put Caribbean Chokepoints On The Map",
-    "tt": "Hürmüz'ü unuttun mu? Trump'ın Küba Saldırıları Karayipler'deki Dar Noktaları Haritaya Koyuyor",
-    "s": "Forget Hormuz? Trump's Cuba Strikes Put Caribbean Chokepoints On The Map Following a year of disruptions to critical maritime chokepoints through the Strait of Hormuz and the Black Sea, President Trump's military operation against Cuba has brought two new strategic shipping chokepoints into focus, t",
-    "ss": "Hürmüz'ü unuttun mu? Trump'ın Küba Saldırıları, Karayipler'deki Dar Noktaları Haritaya Koyuyor Hürmüz Boğazı ve Karadeniz'deki kritik deniz geçiş noktalarında bir yıl süren kesintilerin ardından, Başkan Trump'ın Küba'ya yönelik askeri operasyonu, iki yeni stratejik nakliye geçiş noktasını odak noktasına getirdi:",
-    "u": "https://www.zerohedge.com/energy/forget-hormuz-trumps-cuba-strikes-put-caribbean-chokepoints-map",
-    "ts": 1798666800000,
-    "tags": []
-   },
-   {
-    "t": "Medicaid Work Requirement Starts Friday, And An Obama-Appointed Judge Just Blew Four Holes In It",
-    "tt": "Medicaid Çalışma Gereksinimi Cuma Başlıyor ve Obama'nın Atandığı Yargıç Dört Delik Açtı",
-    "s": "Medicaid Work Requirement Starts Friday, And An Obama-Appointed Judge Just Blew Four Holes In It Judge Throws Out Rules Related To Medicaid Work Requirements &nbsp; Authored by Lawrence Wilson via The Epoch Times , A federal judge has struck down four federal regulations concerning the Medicaid expa",
-    "ss": "Medicaid Çalışma Gereksinimi Cuma Başlıyor ve Obama Tarafından Atanan Bir Yargıç Az Önce Dört Delik Açtı Yargıç, Medicaid Çalışma Gereksinimleriyle İlgili Kuralları Attı   The Epoch Times aracılığıyla Lawrence Wilson tarafından yazılan bir federal yargıç, Medicaid expa ile ilgili dört federal düzenlemeyi iptal etti",
-    "u": "https://www.zerohedge.com/political/medicaid-work-requirement-starts-friday-and-obama-appointed-judge-just-blew-four-holes-it",
-    "ts": 1798665600000,
-    "tags": []
-   },
-   {
-    "t": "Did Schumer Just Set The Stage For A Democratic Party Civil War Over Israel?",
-    "tt": "Schumer İsrail Üzerinde Demokrat Parti İç Savaşına Zemin mi Hazırladı?",
-    "s": "Did Schumer Just Set The Stage For A Democratic Party Civil War Over Israel? Incoming Senate Majority Leader Chuck Schumer (D-NY) on Tuesday gave Sen. John Fetterman (D-PA) a seat on the Senate Foreign Relations Committee, drawing backlash from Democrats and liberal activists days before the party t",
-    "ss": "Schumer İsrail Üzerinde Demokrat Parti İç Savaşına Zemin mi Hazırladı? Salı günü göreve gelen Senato Çoğunluk Lideri Chuck Schumer (D-NY), Senatör John Fetterman'a (D-PA) Senato Dış İlişkiler Komitesi'nde bir sandalye verdi ve bu durum, partinin açılışına günler kala Demokratların ve liberal aktivistlerin tepkisine yol açtı.",
-    "u": "https://www.zerohedge.com/political/did-schumer-just-set-stage-democratic-party-civil-war-over-israel",
-    "ts": 1798663200000,
-    "tags": []
-   },
-   {
-    "t": "\"May Be Too Late\": Hawkish FOMC Minutes Show \"Almost All\" Fed Officials See More Hikes, Inflation Fears Soar",
-    "tt": "\"Çok Geç Olabilir\": Şahin FOMC Tutanakları \"Neredeyse Tüm\" Fed Yetkililerinin Daha Fazla Artış Gördüğünü, Enflasyon Korkularının Yükseldiğini Gösteriyor",
-    "s": "\"May Be Too Late\": Hawkish FOMC Minutes Show \"Almost All\" Fed Officials See More Hikes, Inflation Fears Soar Tl;dr: Hawkish , and already outdated . \"Almost all\" participants see further hikes, a couple saw \"some merit\" in going 50bps , and of those who opined, \"none\" thought financial conditions we",
-    "ss": "\"Çok Geç Olabilir\": Şahin FOMC Tutanakları \"Neredeyse Tümü\" Fed Yetkililerinin Daha Fazla Artış Gördüğünü, Enflasyon Korkularının Yükseldiğini Gösteriyor Tl;dr: Hawkish ve zaten modası geçmiş. \"Neredeyse tüm\" katılımcılar daha fazla artış öngörüyor, bir çift 50 baz puana çıkmanın \"bir miktar fayda\" olduğunu düşünüyor ve bu görüşte olanlardan \"hiçbiri\" finansal koşulların daha iyi olduğunu düşünüyor",
-    "u": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps",
-    "ts": 1798663200000,
+    "t": "Oil Jumps As Trump Seriously Weighs Major New Iran Strikes, Just Two Days After Bombing Cuba",
+    "tt": "Petrol, Trump'ın Küba'yı Bombalamasından Sadece İki Gün Sonra İran'ın Büyük Yeni Saldırılarını Ciddi Şekilde Tartmasıyla Yükseldi",
+    "s": "Oil Jumps As Trump Seriously Weighs Major New Iran Strikes, Just Two Days After Bombing Cuba President Trump is apparently seriously weighing a new round of major military strikes on Iran, according to the New York Times reporting tonight (just two days after he bombed the port of Havana). His natio",
+    "ss": "New York Times'ın bu geceki haberine göre (Havana limanını bombalamasından sadece iki gün sonra), Trump, Küba'nın Bombalanmasından Sadece İki Gün Sonra, Trump'ın İran'a Yönelik Yeni Büyük Askeri Saldırıları Ciddi Şekilde Tartmasıyla Petrol Sıçradı. Onun milleti",
+    "u": "https://www.zerohedge.com/markets/oil-jumps-trump-seriously-weighs-major-new-iran-strikes-just-two-days-after-bombing-cuba",
+    "ts": 1798683300000,
     "tags": [
+     "Petrol ▲",
      "DXY ▲",
      "Altın ▼",
-     "Gümüş ▼",
-     "BTC ▼",
-     "Altcoin ▼"
+     "BTC ▼"
     ]
    },
    {
-    "t": "'Godfather Of AI' Warns It Might Take Cyber 'Chernobyl' To Wake Us Up...",
-    "tt": "'Yapay zekanın vaftiz babası' bizi uyandırmanın siber 'Çernobil' gerektirebileceği konusunda uyardı...",
-    "s": "'Godfather Of AI' Warns It Might Take Cyber 'Chernobyl' To Wake Us Up... Authored by Frank Camp via Townhall , Artificial intelligence expert Geoffrey Hinton - frequently referred to as the \"Godfather of AI\" - believes it might take a cyber \"Chernobyl\" before political leaders get serious about the ",
-    "ss": "'Yapay Zekanın Vaftiz Babası' Bizi Uyandırmak İçin Siber 'Çernobil' Gerekebileceği Uyardı... Frank Camp via Townhall tarafından yazılan, sıklıkla \"Yapay Zekanın Vaftiz Babası\" olarak anılan yapay zeka uzmanı Geoffrey Hinton, siyasi liderlerin bu konuda ciddileşmeleri için bir siber \"Çernobil\" gerekebileceğine inanıyor",
-    "u": "https://www.zerohedge.com/ai/godfather-ai-warns-it-might-take-cyber-chernobyl-wake-us",
-    "ts": 1798662300000,
+    "t": "Treasury Exposes Hundreds Of Millions In Iranian Gas Dressed Up As Omani Through Chinese Fronts",
+    "tt": "Hazine, Çin Cephesi Üzerinden Umman Kılığına Girmiş Yüz Milyonlarca İran Gazını İfşa Etti",
+    "s": "Treasury Exposes Hundreds Of Millions In Iranian Gas Dressed Up As Omani Through Chinese Fronts Authored by Charles Davis via The Epoch Times , China is building more than alternative trade routes. It is becoming an alternative risk environment - one in which cargo, vessels, and companies can someti",
+    "ss": "Hazine, Umman Kılığına Girmiş Yüz Milyonlarca İran Gazını Çin Cephesi Yoluyla Ortaya Çıkardı Charles Davis tarafından The Epoch Times aracılığıyla yazılmıştır. Çin, alternatif ticaret yollarından daha fazlasını inşa ediyor. Kargoların, gemilerin ve şirketlerin bazı durumlarda risk alabileceği alternatif bir risk ortamı haline geliyor.",
+    "u": "https://www.zerohedge.com/geopolitical/treasury-exposes-hundreds-millions-iranian-gas-dressed-omani-through-chinese-fronts",
+    "ts": 1798682100000,
+    "tags": []
+   },
+   {
+    "t": "Bitcoin Soars Above $51,000 As Rival Developers Agree On A Quantum Fix",
+    "tt": "Rakip Geliştiricilerin Kuantum Düzeltmesi Üzerinde Anlaşmasıyla Bitcoin 51.000 Doların Üzerine Çıktı",
+    "s": "Bitcoin Soars Above $51,000 As Rival Developers Agree On A Quantum Fix Bitcoin has spent most of December falling on cryptography headlines. On Wednesday afternoon it finally got one it liked. The world's largest cryptocurrency jumped from around $48,200 at 4pm ET to $51,331 four hours later, up 6.3",
+    "ss": "Rakip Geliştiriciler Kuantum Düzeltme Üzerinde Anlaşırken Bitcoin 51.000 Doların Üzerine Çıktı Bitcoin, Aralık ayının çoğunu kriptografi manşetlerinde düşerek geçirdi. Çarşamba öğleden sonra nihayet beğendiği bir tanesine kavuştu. Dünyanın en büyük kripto para birimi TSİ 16.00'da 48.200 dolardan dört saat sonra 6,3 artışla 51.331 dolara sıçradı.",
+    "u": "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix",
+    "ts": 1798680864000,
+    "tags": []
+   },
+   {
+    "t": "O-Negative Needed: Canada's Blood Agency Begs For Walk-Ins As Booking System Goes Dark",
+    "tt": "O-Negatif Gerekli: Rezervasyon Sistemi Karanlık Olduğunda Kanada Kan Ajansı, Başvuru İçin Yalvarıyor",
+    "s": "O-Negative Needed: Canada's Blood Agency Begs For Walk-Ins As Booking System Goes Dark Authored by The Canadian Press via The Epoch Times , Canadian Blood Services is making an urgent appeal for walk-in blood donations as a cybersecurity incident disrupts its operations during the holiday season. Th",
+    "ss": "O-Negatif Gerekli: Rezervasyon Sistemi Karanlık Olduğunda Kanada Kan Kurumu, Randevu Almamak İçin Yalvarıyor Kanada Basını tarafından The Epoch Times aracılığıyla yazılan Kanada Kan Hizmetleri, bir siber güvenlik olayının tatil sezonu boyunca operasyonlarını kesintiye uğratması nedeniyle, izinsiz kan bağışı için acil bir çağrıda bulunuyor. Bu",
+    "u": "https://www.zerohedge.com/geopolitical/o-negative-needed-canadas-blood-agency-begs-walk-ins-booking-system-goes-dark",
+    "ts": 1798679100000,
+    "tags": []
+   },
+   {
+    "t": "\"Monster Loans Will Get Everyone Paid\": Ex-TV Anchor Behind $65 Million COVID Fraud Loses Her Appeal",
+    "tt": "\"Canavar Krediler Herkese Ödeme Alacak\": 65 Milyon Dolarlık COVID Dolandırıcılığının Arkasındaki Eski TV Sunucusu İtirazını Kaybetti",
+    "s": "\"Monster Loans Will Get Everyone Paid\": Ex-TV Anchor Behind $65 Million COVID Fraud Loses Her Appeal A former Phoenix TV anchor who co-founded a pandemic loan company has lost her appeal, and so has her husband. Both are stuck with 10-year prison sentences for a fraud that cost taxpayers more than $",
+    "ss": "\"Canavar Kredileri Herkese Ödeme Alacak\": 65 Milyon Dolarlık COVID Dolandırıcılığının Arkasındaki Eski TV Sunucusu İtirazını Kaybetti Pandemik bir kredi şirketinin kurucu ortağı olan eski Phoenix TV sunucusu, kocasıyla birlikte çekiciliğini kaybetti. Her ikisine de vergi mükelleflerine dolardan fazlaya mal olan dolandırıcılık suçundan 10 yıl hapis cezası verildi",
+    "u": "https://www.zerohedge.com/covid-19/monster-loans-will-get-everyone-paid-ex-tv-anchor-behind-65-million-covid-fraud-loses-her",
+    "ts": 1798677600000,
+    "tags": []
+   },
+   {
+    "t": "Homeowners Fear Losing Their Homes As HOA Fee Explodes From $158 To $2,500 A Month",
+    "tt": "HOA Ücreti Aylık 158 Dolardan 2.500 Dolara Çıktığında Ev Sahipleri Evlerini Kaybetmekten Korkuyor",
+    "s": "Homeowners Fear Losing Their Homes As HOA Fee Explodes From $158 To $2,500 A Month A North Carolina homeowners association is about to charge $2,500 a month in a subdivision where homeowners say the fee was $158 about five years ago. Much of the increase is to pay the legal bills from its court figh",
+    "ss": "HOA Ücreti Ayda 158 Dolardan 2.500 Dolara Çıktığında Ev Sahipleri Evlerini Kaybetmekten Korkuyor Kuzey Carolina'daki bir ev sahipleri derneği, ev sahiplerinin ücretin yaklaşık beş yıl önce 158 dolar olduğunu söylediği bir alt bölümde ayda 2.500 dolar talep etmek üzere. Artışın büyük kısmı mahkeme kavgasından kaynaklanan yasal faturalardan kaynaklanıyor",
+    "u": "https://www.zerohedge.com/personal-finance/homeowners-fear-losing-their-homes-hoa-fee-explodes-158-2500-month",
+    "ts": 1798677000000,
+    "tags": []
+   },
+   {
+    "t": "\"Deeply Shaken\" Microsoft AI Boss Says \"Alien Intelligence\" Is Coming: His 15 Predictions For 2027",
+    "tt": "Microsoft Yapay Zeka Patronu \"Derinden Sarsıldı\": \"Uzaylı Zekası\"nın Geleceğini Söyledi: 2027 İçin 15 Tahmini",
+    "s": "\"Deeply Shaken\" Microsoft AI Boss Says \"Alien Intelligence\" Is Coming: His 15 Predictions For 2027 Mustafa Suleyman, who runs AI at Microsoft, says his industry is building an \"alien intelligence\" that's on track to be far smarter than any human by the end of 2027 . He also says he feels \"deeply sha",
+    "ss": "Microsoft Yapay Zeka Patronu \"Derinden Sarsıldı\": \"Uzaylı Zekası\" Geliyor: 2027 İçin 15 Tahmini Microsoft'ta yapay zekayı yöneten Mustafa Süleyman, sektörünün 2027 sonuna kadar herhangi bir insandan çok daha akıllı olma yolunda ilerleyen bir \"uzaylı zekası\" inşa ettiğini söylüyor. Ayrıca \"derinden sha\" hissettiğini söylüyor",
+    "u": "https://www.zerohedge.com/ai/deeply-shaken-microsoft-ai-boss-says-alien-intelligence-coming-his-15-predictions-2027",
+    "ts": 1798676100000,
     "tags": []
    },
    {
@@ -602,25 +608,7 @@
     "s": "Cuba's Díaz-Canel Vows \"Never Surrender\" After Report Says Trump Was Rebuffed On Billions In Real Estate, Assets Cuba's President Miguel Díaz-Canel has spoken out again on Wednesday, a few days after the US bombed the naval shipyard in Havana, issuing a firmly defiant statement in the face of the po",
     "ss": "Kübalı Díaz-Canel, Trump'ın Milyarlarca Dolarlık Gayrimenkulden Reddedildiğini Söyleyen Raporun Ardından \"Asla Teslim Olmama\" Yemini Verdi Küba Devlet Başkanı Miguel Díaz-Canel, ABD'nin Havana'daki tersaneyi bombalamasından birkaç gün sonra Çarşamba günü tekrar konuştu ve po'ya karşı sert bir şekilde meydan okuyan bir açıklama yaptı.",
     "u": "https://www.zerohedge.com/geopolitical/cubas-diaz-canel-vows-never-surrender-after-report-says-trump-rebuffed-billions-real",
-    "ts": 1798661400000,
-    "tags": []
-   },
-   {
-    "t": "Record Holiday Binge, Meet The Hangover: 18.6% Of It Is Expected Back",
-    "tt": "Tatil Alemini Rekora Alın, Akşamdan Kalmayla Tanışın: %18,6'sının Geri Dönmesi Bekleniyor",
-    "s": "Record Holiday Binge, Meet The Hangover: 18.6% Of It Is Expected Back Authored by Morgan Sweeney via The Center Square , Following a record holiday shopping season in stores and online, retailers are preparing for an influx of merchandise returns, with holiday return rates expected to exceed last ye",
-    "ss": "Rekor Tatil Eğlencesi, Akşamdan Kalmayla Tanışın: Beklenen Oranın %18,6'sı Geri Yazan Morgan Sweeney, The Center Square aracılığıyla , Mağazalarda ve internette rekor bir tatil alışveriş sezonunun ardından perakendeciler, tatil iade oranlarının geçen yılı aşması beklenen bir ürün iadesi akınına hazırlanıyor",
-    "u": "https://www.zerohedge.com/personal-finance/record-holiday-binge-meet-hangover-186-it-expected-back",
-    "ts": 1798660500000,
-    "tags": []
-   },
-   {
-    "t": "Cops Allegedly Stalked Exes With Flock Cameras, And Nobody Watching The System Noticed",
-    "tt": "Polislerin Eski Sevgilileri Sürü Kameralarıyla Takip Ettiği İddia Edildi ve Sistemi İzleyen Kimse Fark Etmedi",
-    "s": "Cops Allegedly Stalked Exes With Flock Cameras, And Nobody Watching The System Noticed Authored by Ken Macon via Reclaim The Net , December was a particularly bad month for police officers and Flock license plate cameras. One after another, they were accused of using the system to follow people in t",
-    "ss": "Polislerin Eski Eşleri Sürü Kameralarıyla Takip Ettiği İddia Edildi ve Kimsenin Sistemi İzlemediği Fark Edildi Ken Macon tarafından Reclaim The Net aracılığıyla yazılmıştır , Aralık ayı polis memurları ve Sürü plaka kameraları için özellikle kötü bir aydı. Birbiri ardına insanları takip etmek için sistemi kullanmakla suçlandılar.",
-    "u": "https://www.zerohedge.com/technology/cops-allegedly-stalked-exes-flock-cameras-and-nobody-watching-system-noticed",
-    "ts": 1798658700000,
+    "ts": 1798676100000,
     "tags": []
    }
   ],
