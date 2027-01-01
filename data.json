@@ -1,92 +1,92 @@
 {
- "generated": "2026-12-31T18:49:59.885812+00:00",
+ "generated": "2026-12-31T23:57:53.062664+00:00",
  "prices": [
   {
    "n": "S&P 500",
-   "p": 7234.79,
-   "c": -1.32,
-   "d": -96.65,
+   "p": 7265.61,
+   "c": -0.9,
+   "d": -65.83,
    "k": "idx"
   },
   {
    "n": "Nasdaq",
-   "p": 24350.88,
-   "c": -1.53,
-   "d": -378.94,
+   "p": 24493.168,
+   "c": -0.96,
+   "d": -236.652,
    "k": "idx"
   },
   {
    "n": "Dow",
-   "p": 49350.5,
-   "c": -1.22,
-   "d": -612.012,
+   "p": 49520.78,
+   "c": -0.88,
+   "d": -441.732,
    "k": "idx"
   },
   {
    "n": "VIX",
-   "p": 18.63,
-   "c": 10.76,
-   "d": 1.81,
+   "p": 17.69,
+   "c": 5.17,
+   "d": 0.87,
    "k": "idx"
   },
   {
    "n": "DXY",
-   "p": 107.417,
-   "c": 0.39,
-   "d": 0.417,
+   "p": 107.447,
+   "c": 0.42,
+   "d": 0.447,
    "k": "idx"
   },
   {
    "n": "ABD 10Y",
-   "p": 5.204,
-   "c": 2.93,
-   "d": 0.148,
+   "p": 5.2,
+   "c": 2.85,
+   "d": 0.144,
    "k": "yield"
   },
   {
    "n": "USD/TRY",
-   "p": 51.8325,
-   "c": 0.27,
-   "d": 0.139,
+   "p": 51.8294,
+   "c": 0.26,
+   "d": 0.136,
    "k": "idx"
   },
   {
    "n": "BIST 100",
    "p": 11762.39,
-   "c": 2.13,
-   "d": 245.49,
+   "c": 2.5,
+   "d": 286.49,
    "k": "idx"
   }
  ],
  "crypto": [
   {
    "n": "BTC",
-   "p": 49059,
-   "c": 1.37,
+   "p": 49351,
+   "c": -1.19,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1579.19,
-   "c": 1.18,
+   "p": 1598.12,
+   "c": 0.21,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 59.13,
-   "c": 0.48,
+   "p": 59.79,
+   "c": -0.95,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.737191,
-   "c": -0.91,
+   "p": 0.739336,
+   "c": -2.33,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 460.81,
-   "c": 1.14,
+   "p": 463.17,
+   "c": 0.0,
    "k": "usd"
   }
  ],
@@ -216,47 +216,61 @@
  "news": {
   "Bloomberg": [
    {
-    "t": "The CEO Job Is Being Rewritten",
-    "tt": "CEO Mesleği Yeniden Yazılıyor",
-    "s": "The job of a corporate leader is no longer just about delivering business results. Ivanhoe Electric Executive Chairman Robert Friedland, HealthEquity CEO Scott Cutler and BHS CEO Bess Freedman discuss the rising demands on corporate leaders and what it takes to lead today. (Source: Bloomberg)",
-    "ss": "Kurumsal bir liderin işi artık sadece iş sonuçları sunmaktan ibaret değil. Ivanhoe Electric İcra Kurulu Başkanı Robert Friedland, HealthEquity CEO'su Scott Cutler ve BHS CEO'su Bess Freedman, kurumsal liderlere yönelik artan talepleri ve bugün lider olmanın neleri gerektirdiğini tartışıyor. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
-    "ts": 1798741888000,
+    "t": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+    "tt": "87'deki Borsa Çöküşü Nasıl Evlenme Teklifine Yol Açtı?",
+    "s": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal. (Source: Bloomberg)",
+    "ss": "Baş ekonomist Lou Crandall, 1987'de borsanın çöktüğünü gördüğü günü ve bunun onu nasıl karısına evlenme teklif etmeye yönelttiğini hatırlıyor. Odd Lots'un bu bölümünde Tracy Alloway ve Joe Wiesenthal ile yaptığı konuşmanın tamamını dinleyin. (Kaynak: Bloomberg)",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+    "ts": 1798758005000,
     "tags": []
    },
    {
-    "t": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
-    "tt": "Hisse Senetleri Enflasyon Korkuları Nedeniyle 1996'dan Bu Yana En Kötü Son İşlem Gününü Görüyor",
-    "s": "US stocks were on track for their worst closing day of the year in three decades as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. A spike in T",
-    "ss": "ABD hisse senetleri, yatırımcıların yeni enflasyon tetikleyicileri dalgasını değerlendirmeleri, bakır fiyatlarının yeni ABD tarifeleri üzerine yükselmesi ve petrolün Başkan Donald Trump'ın İran'a yeni bir askeri saldırı yapmayı düşündüğüne dair bir raporla sıçraması ile birlikte, yılın en kötü kapanış gününü gerçekleştirme yolunda ilerliyor. T'de bir artış",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-    "ts": 1798721058000,
-    "tags": [
-     "Petrol ▲",
-     "DXY ▲",
-     "Altın ▼",
-     "BTC ▼"
-    ]
+    "t": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+    "tt": "Bahislerinizi Dağıtın Yeniden Yatırım Yapmak Dalgalı Bir Yılda Hisse Senetlerini Geride Bırakıyor",
+    "s": "The “bear market in diversification” continues to live up to its name.",
+    "ss": "“Çeşitlendirmeli ayı piyasası” ismine yakışır şekilde yaşamaya devam ediyor.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+    "ts": 1798753444000,
+    "tags": []
    },
    {
-    "t": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-    "tt": "Altın, Savaş ve Faiz Artışlarının Etkisi Olarak 2013'ten Bu Yana En Kötü Yıla Girdi",
-    "s": "Gold is headed for its biggest annual loss since 2013, capping a tumultuous year in which war in the Middle East, a global shift toward tighter monetary policy and the unraveling of artificial intelligence bets fueled an extraordinary reversal for precious metals.",
-    "ss": "Altın, Orta Doğu'daki savaşın, daha sıkı para politikasına doğru küresel yönelimin ve yapay zeka bahislerinin çözülmesinin değerli metallerde olağanüstü bir tersine dönüşü körüklediği çalkantılı bir yılı geride bırakarak 2013'ten bu yana en büyük yıllık kaybına doğru gidiyor.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-    "ts": 1798676531000,
+    "t": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+    "tt": "Gelişen Hisse Senetleri, Petrol Riskin Habercisi Olduğunda Dördüncü Yıldaki Kazançlarını Yakaladı",
+    "s": "An index of emerging-market stocks posted a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
+    "ss": "Yükselen piyasa hisse senetleri endeksi, 2026 yılı yaklaşırken art arda dördüncü yıllık kazancını kaydetti, ancak artan petrol fiyatları yeni risklerin sinyalini verdi.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+    "ts": 1798713748000,
+    "tags": []
+   },
+   {
+    "t": "Stocks Slide as Oil Surges on Fresh War Worries",
+    "tt": "Petrol Yeni Savaş Endişeleriyle Yükselirken Hisse Senetleri Kayıyor",
+    "s": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&amp;P 500 Index fell 0.9% to notch a four-month losing streak,",
+    "ss": "ABD hisse senetleri ve Hazine tahvilleri, Orta Doğu'daki gerginlikler, teknoloji sektörüne ilişkin şüpheler ve Fed'in olası faiz artırımlarının 2027 görünümünü gölgelemesi nedeniyle ham petrol yılın son gününde tırmanırken düşüş yaşadı. S&P 500 Endeksi %0,9 düşerek dört aydır kayıp serisine devam etti.",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+    "ts": 1798753373000,
     "tags": [
      "DXY ▲",
      "Altın ▼",
      "Gümüş ▼",
      "BTC ▼",
-     "Altcoin ▼"
+     "Altcoin ▼",
+     "Petrol ▲"
     ]
    },
    {
-    "t": "Stocks Extend Losses as Oil Surges on War Fears: Markets Wrap",
+    "t": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+    "tt": "Hisse Senetleri Enflasyon Korkuları Nedeniyle 1996'dan Bu Yana En Kötü Son İşlem Gününü Görüyor",
+    "s": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in Treasury yields added to pressures.",
+    "ss": "ABD hisse senetleri, yatırımcıların yeni enflasyon tetikleyicileri dalgasını değerlendirmeleri, bakır fiyatlarının yeni ABD tarifeleri üzerine yükselmesi ve petrolün Başkan Donald Trump'ın İran'a yeni bir askeri saldırı yapmayı düşündüğüne dair bir raporla sıçraması ile birlikte, yılın en kötü kapanış gününü gerçekleştirme yolunda ilerliyor. T'de bir artış",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+    "ts": 1798721058000,
+    "tags": []
+   },
+   {
+    "t": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
     "tt": "Asya Hisse Senetleri Şahin Fed Tutanaklarının Ardından Düşecek: Piyasalar Sarıldı",
-    "s": "US stocks and Treasuries slid further as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+    "s": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
     "ss": "Asya hisse senetleri, Fed'in son tutanaklarının daha fazla faiz artırımına geniş destek sinyali vermesinin ardından düşüşe hazırlanırken, Çin'in ABD çip ihracat kısıtlamalarına karşı misilleme tehdidinin teknoloji firmalarının görünümünü gölgelemesi üzerine.",
     "u": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
     "ts": 1798668988000,
@@ -270,39 +284,21 @@
     ]
    },
    {
-    "t": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-    "tt": "Yeni İran Saldırılarına İlişkin Spekülasyonlar Orta Doğu'da Savaş Riskini Artırıyor",
-    "s": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Prime Minister Gadi Eisenkot chaired a security cabinet meeting on Thursday followi",
-    "ss": "ABD'nin İran'a yönelik yeni saldırıları değerlendirdiği, İsrail'in üst düzey güvenlik yetkililerini bir araya getirdiği ve Tahran'ın herhangi bir yeni saldırıya misilleme yapma sözü vermesiyle Orta Doğu, yeni bir savaş riskiyle karşı karşıya. İsrail Başbakanı Gadi Eisenkot Perşembe günü güvenlik kabinesi toplantısına başkanlık etti.",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-    "ts": 1798739552000,
+    "t": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+    "tt": "Gary Gensler: Trump'ın Yapay Zeka Ticareti Üzerindeki Baskısından 'Endişeli'",
+    "s": "The S&amp;P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&amp;P 500 dropped in September, October, November and December in data back to 1941. Equities were in lin",
+    "ss": "S&P 500 tarihsel olarak zayıf bir yıl sonuna doğru ilerliyor. Gösterge öğlen itibarıyla ay başından bu yana yaklaşık %1,5 düşüş gösterdi; ayı düşüşle kapatırsa S&P 500 1941 yılına ait verilerde Eylül, Ekim, Kasım ve Aralık aylarında ilk kez düşüş yaşayacak.",
+    "u": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+    "ts": 1798749799000,
     "tags": []
    },
    {
-    "t": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
-    "tt": "Exxon, Gaz ve Enerji Ticaretine Liderlik Etmek İçin Petrol Kıdemli Tucker'ı Seçeceğini Söyledi",
-    "s": "ExxonMobil Holdings Corp. is set to name seasoned oil trader Matt Tucker as global head of natural gas and power trading, according to people with direct knowledge of the moves, an area where the company is seeking to boost revenue and tackle high attrition.",
-    "ss": "ExxonMobil Holdings Corp., tecrübeli petrol tüccarı Matt Tucker'ı, doğal gaz ve enerji ticaretinin küresel başkanı olarak atamaya hazırlanıyor; bu hamleler hakkında doğrudan bilgisi olan kaynaklara göre, bu alan şirketin gelirini artırmaya ve yüksek kayıplarla mücadele etmeye çalıştığı bir alan.",
-    "u": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
-    "ts": 1798738994000,
-    "tags": []
-   },
-   {
-    "t": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-    "tt": "Madencilik Ustası, Trump'ın Bakır Tarifelerinin Etkilerini Tartışıyor",
-    "s": "President Donald Trump is imposing a 15% tariff on refined copper imports starting Jan. 1. Ivanhoe Electric Executive Chairman Robert Friedland discusses what the tariffs mean for the mining industry. (Source: Bloomberg)",
-    "ss": "Başkan Donald Trump, 1 Ocak'tan itibaren rafine bakır ithalatına %15 gümrük vergisi uyguluyor. Ivanhoe Electric İcra Kurulu Başkanı Robert Friedland, gümrük vergilerinin madencilik sektörü için ne anlama geldiğini tartışıyor. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
-    "ts": 1798737721000,
-    "tags": []
-   },
-   {
-    "t": "Health-Care Costs Are at an Unsustainable Rate, HealthEquity CEO Warns",
-    "tt": "HealthEquity CEO'su, Sağlık Hizmetleri Maliyetlerinin Sürdürülemez Bir Oranda Olduğu Uyardı",
-    "s": "HealthEquity President and CEO Scott Cutler says health-care costs have been rising for years, affecting individuals, families and employers. The HealthEquity affordability survey found that nearly four in 10 American workers delayed or avoided needed care because of cost in the past six months, onl",
-    "ss": "HealthEquity Başkanı ve CEO'su Scott Cutler, sağlık bakım maliyetlerinin yıllardır arttığını, bunun bireyleri, aileleri ve işverenleri etkilediğini söylüyor. HealthEquity'nin satın alınabilirlik araştırması, yaklaşık 10 Amerikalı çalışandan dördünün son altı ay içinde maliyet nedeniyle gerekli bakımı geciktirdiğini veya kaçındığını ortaya çıkardı.",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video",
-    "ts": 1798736966000,
+    "t": "Bloomberg Screentime: Streaming, AI & Creators",
+    "tt": "Bloomberg Screentime: Yayın, Yapay Zeka ve İçerik Oluşturucular",
+    "s": "Entertainment leaders examine how streaming, AI, and the creator economy are reshaping Hollywood and the future of media. Guests include Ted Sarandos, Donna Langley, Ben Affleck, & Conan O'Brien. (Source: Bloomberg)",
+    "ss": "Eğlence liderleri; yayın, yapay zeka ve içerik oluşturucu ekonomisinin Hollywood'u ve medyanın geleceğini nasıl yeniden şekillendirdiğini inceliyor. Konuklar arasında Ted Sarandos, Donna Langley, Ben Affleck ve Conan O'Brien bulunmaktadır. (Kaynak: Bloomberg)",
+    "u": "https://www.bloomberg.com/news/videos/2026-10-30/bloomberg-screentime-streaming-ai-creators-video",
+    "ts": 1793397947000,
     "tags": []
    },
    {
@@ -315,12 +311,12 @@
     "tags": []
    },
    {
-    "t": "Big Take: What’s driving US consumer resilience",
-    "tt": "Büyük Çıkarım: ABD tüketici direncini artıran şey nedir?",
-    "s": "Despite high gas prices, stubborn inflation and a low-hire, low-fire job market, Americans spent this year. Sarah Holder hits the streets to talk to holiday shoppers about how the economic vibes squared with their budgets. And Bloomberg reporters Josyana Joshua and Julia Fanzeres unpack what those t",
-    "ss": "Yüksek benzin fiyatlarına, inatçı enflasyona ve düşük işe alım, düşük ateşli iş piyasasına rağmen Amerikalılar bu yılı geçirdi. Sarah Holder, tatil alışverişi yapanlarla ekonomik gidişatın bütçeleriyle nasıl örtüştüğü hakkında konuşmak için sokaklara çıkıyor. Ve Bloomberg muhabirleri Josyana Joshua ve Julia Fanzeres bunların neler olduğunu açıklıyor",
-    "u": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
-    "ts": 1798736406000,
+    "t": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+    "tt": "Sona Erme Yaklaşırken S&P 500 Temel Opsiyonlar Seviyesine Düşüyor",
+    "s": "The drop in stocks Thursday took the S&amp;P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+    "ss": "Hisse senetlerindeki Perşembe günü yaşanan düşüş, S&P 500'ü seans sonunda vadesi dolacak büyük bir opsiyon pozisyonuna düşürdü ve potansiyel olarak zaten zayıf olan yıl sonu ticaretinde volatiliteyi artırdı.",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+    "ts": 1798732621000,
     "tags": []
    }
   ],
@@ -424,6 +420,69 @@
   ],
   "MarketWatch": [
    {
+    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "tt": "Emekliler 401(k)'lerinin kuruyacağından korkuyor. Peki neden geri kalanımız maaş çeklerimize sonsuz muamelesi yapıyor?",
+    "s": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    "ss": "\"Bir yığın parayla geçinmek, o parayı kazanıp kazanamayacağınızı merak etmekten çok daha kolaydır.\"",
+    "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "ts": 1798760700000,
+    "tags": []
+   },
+   {
+    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "tt": "Yılın en popüler Paracı mektubu 70'li yaşlarındaki bir Walmart çalışanından geldi",
+    "s": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "ss": "Diğer popüler mektuplar Sosyal Güvenliğin geleceği ve İtalya'ya 8.000 dolarlık bir seyahatle ilgili evlilik anlaşmazlığıyla ilgiliydi.",
+    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "ts": 1798759860000,
+    "tags": []
+   },
+   {
+    "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+    "tt": "Mali danışmanım 60'lı yaşlarımda çift haneli bir getiri hedefliyor. Şüphelenmeli miyim?",
+    "s": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+    "ss": "\"Bir müşterinin portföyünün büyüklüğüne bağlı olarak değerinin %0,75 ila %1'i arasında ücret alıyor.\"",
+    "u": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+    "ts": 1798758900000,
+    "tags": []
+   },
+   {
+    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+    "tt": "Akranlarınıza göre finansal olarak nasıl bir durumdasınız? En çok okunan para hikayelerimiz bu soruyu yanıtlıyor ve 2027'de sorulmaya değer dokuz hikayemiz daha var.",
+    "s": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+    "ss": "MarketWatch'un bu yılki en iyi 10 kişisel finans öyküsünden dördü ev satın alma, satma veya sahip olmayla ilgiliydi. En popüler olanlar okuyuculara servetlerinin nasıl biriktiğini görmeleri için bir yol sundu.",
+    "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "ts": 1798758420000,
+    "tags": []
+   },
+   {
+    "t": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+    "tt": "Sosyal Güvenliğin geleceği, Dolly Parton'ın mülkü ve üniversiteli çocukların emeklilik topluluklarına taşınması: İşte 2026'nın en popüler emeklilik hikayeleri",
+    "s": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+    "ss": "Okuyucular vergi beyanı ve Medicare Advantage ve Sosyal Güvenlik ile ilgili ortaya çıkan sorunlar hakkında bilgi edinmek istediler",
+    "u": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+    "ts": 1798750740000,
+    "tags": []
+   },
+   {
+    "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "tt": "Nvidia'nın hisseleri 2022'den bu yana en kötü yılını geçirdi. Analistler neden 2027'de büyük bir geri dönüş olacağını tahmin ediyorlar?",
+    "s": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+    "ss": "Yonga üreticisi, rekabet endişeleri ve ulusal güvenlik skandalı nedeniyle baskı altındaydı ancak Nvidia'nın son hamleleri durumu tersine çevirmek için yeterli olabilir.",
+    "u": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    "ts": 1798749300000,
+    "tags": []
+   },
+   {
+    "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+    "tt": "Konut alıcıları için zor bir yıl olan ipotek oranları %7 sınırının üzerinde kaldı. 2027 çok daha iyi olmayabilir.",
+    "s": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+    "ss": "2026 yılının konut piyasası için bir sıfırlama olması gerekiyordu. Değildi.",
+    "u": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+    "ts": 1798744860000,
+    "tags": []
+   },
+   {
     "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
     "tt": "Tahvil piyasası 2027 öncesinde hisse senetleri ve ekonomi için %5 uyarısı veriyor",
     "s": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
@@ -442,15 +501,6 @@
     "tags": []
    },
    {
-    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "tt": "Emekliler 401(k)'lerinin kuruyacağından korkuyor. Peki neden geri kalanımız maaş çeklerimize sonsuz muamelesi yapıyor?",
-    "s": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-    "ss": "\"Bir yığın parayla geçinmek, o parayı kazanıp kazanamayacağınızı merak etmekten çok daha kolaydır.\"",
-    "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "ts": 1798740900000,
-    "tags": []
-   },
-   {
     "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
     "tt": "İnternet erişimi \"yaşam için gerekli bir araçtır\" - ancak maliyeti yaşlı insanları çevrimdışı tutmak ve onları riske atmaktır",
     "s": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
@@ -458,88 +508,61 @@
     "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
     "ts": 1798740060000,
     "tags": []
-   },
-   {
-    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "tt": "Yılın en popüler Paracı mektubu 70'li yaşlarındaki bir Walmart çalışanından geldi",
-    "s": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "ss": "Diğer popüler mektuplar Sosyal Güvenliğin geleceği ve İtalya'ya 8.000 dolarlık bir seyahatle ilgili evlilik anlaşmazlığıyla ilgiliydi.",
-    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "ts": 1798740000000,
-    "tags": []
-   },
-   {
-    "t": "Want to work less but not ready to retire? Here’s how to make the shift.",
-    "tt": "Daha az çalışmak istiyorsunuz ancak emekli olmaya hazır değil misiniz? İşte geçişin nasıl yapılacağı.",
-    "s": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-    "ss": "\"The Shift Playbook\" kitabının yazarı ve geçiş yapan diğer kişiler, bu büyük hamleyle ilgili tavsiyelerini paylaşıyor.",
-    "u": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-    "ts": 1798739820000,
-    "tags": []
-   },
-   {
-    "t": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-    "tt": "'Onu Japonya gezisini araştırırken buldum': 62 yaşındaki kocam emekli olmak istiyor. Ondan beklemesini istemek bencillik mi?",
-    "s": "“I don’t like the idea of him being retired while I’m still working.”",
-    "ss": "“Ben hâlâ çalışırken onun emekli olması fikrinden hoşlanmıyorum.”",
-    "u": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-    "ts": 1798739100000,
-    "tags": []
-   },
-   {
-    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "tt": "Rahmetli ağabeyim mirasının %70'ini sevdiği hayır kurumlarına bıraktı. Bunu nasıl geri alabilirim?",
-    "s": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-    "ss": "“İki erkek kardeşim de yaşamları boyunca akıl hastalıklarıyla mücadele etti.”",
-    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "ts": 1798738200000,
-    "tags": []
-   },
-   {
-    "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-    "tt": "Mali danışmanım 60'lı yaşlarımda çift haneli bir getiri hedefliyor. Şüphelenmeli miyim?",
-    "s": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-    "ss": "\"Bir müşterinin portföyünün büyüklüğüne bağlı olarak değerinin %0,75 ila %1'i arasında ücret alıyor.\"",
-    "u": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "ts": 1798736160000,
-    "tags": []
-   },
-   {
-    "t": "Three big things that will shape the U.S. economy in 2027",
-    "tt": "2027'de ABD ekonomisini şekillendirecek üç büyük şey",
-    "s": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-    "ss": "Enflasyon yavaşlayacak mı? Yapay zeka patlaması bitti mi? Peki ya “düşük işe alım, düşük ateş” işgücü piyasası?",
-    "u": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-    "ts": 1798735920000,
-    "tags": []
    }
   ],
   "ZeroHedge": [
    {
-    "t": "Heavy Weapons, K-9s And A \"Massive\" Police Presence: NYPD Braces Times Square For Iran-Era Ball Drop",
-    "tt": "Ağır Silahlar, K-9'lar ve \"Devasa\" Polis Varlığı: NYPD, İran Dönemi Top Düşüşü İçin Times Meydanı'nı Hazırlıyor",
-    "s": "Heavy Weapons, K-9s And A \"Massive\" Police Presence: NYPD Braces Times Square For Iran-Era Ball Drop Authored by Craig Shoup via The Epoch Times , Thousands of police officers will deploy to Times Square on New Year's Eve as New York City faces a heightened threat environment due to the conflict wit",
-    "ss": "Ağır Silahlar, K-9'lar ve \"Devasa\" Polis Varlığı: NYPD, Times Meydanı'nı İran Dönemi Top Düşüşü İçin Hazırlıyor Craig Shoup tarafından The Epoch Times aracılığıyla yazıldı. New York şehri çatışma zekası nedeniyle artan bir tehdit ortamıyla karşı karşıya olduğundan binlerce polis memuru yılbaşı gecesi Times Meydanı'na konuşlandırılacak",
-    "u": "https://www.zerohedge.com/political/heavy-weapons-k-9s-and-massive-police-presence-nypd-braces-times-square-iran-era-ball",
-    "ts": 1798742400000,
+    "t": "56% Of Washington Voters Banned Boys From Girls' Sports, One Judge Just Blocked It Anyway",
+    "tt": "Washington Seçmenlerinin %56'sı Erkek Çocukları Kız Sporlarından Yasakladı, Bir Yargıç Yine de Engelledi",
+    "s": "56% Of Washington Voters Banned Boys From Girls' Sports, One Judge Just Blocked It Anyway Authored by Steve Watson via Modernity.news , Washington voters delivered a clear message in November: keep biological males out of girls' sports. Initiative 638 passed with 56% support statewide - an 11-point ",
+    "ss": "Washington Seçmenlerinin %56'sı Erkek Çocukları Kız Sporlarından Yasakladı, Bir Yargıç Yine de Engelledi Steve Watson tarafından Modernity.news aracılığıyla yazılmıştır, Washington seçmenleri Kasım ayında net bir mesaj verdi: Biyolojik erkekleri kız sporlarından uzak tutun. Girişim 638 eyalet çapında %56 destekle geçti - 11 puan",
+    "u": "https://www.zerohedge.com/political/56-washington-voters-banned-boys-girls-sports-one-judge-just-blocked-it-anyway",
+    "ts": 1798761600000,
     "tags": []
    },
    {
-    "t": "AI Spyware Fiasco Explodes: Anthropic Sued Over Claude's Secret Scanner... And Now ChatGPT Caught Uploading Private Code",
-    "tt": "Yapay Zeka Casus Yazılımı Fiyaskosu Patladı: Antropik, Claude'un Gizli Tarayıcısı Nedeniyle Dava Açtı... Ve Şimdi ChatGPT Özel Kod Yüklerken Yakalandı",
-    "s": "AI Spyware Fiasco Explodes: Anthropic Sued Over Claude's Secret Scanner... And Now ChatGPT Caught Uploading Private Code Two Claude subscribers are suing Anthropic, accusing it of secretly inspecting customers' computers - just as its biggest rival got caught helping itself to users' files too. Chat",
-    "ss": "AI Casus Yazılım Fiyaskosu Patladı: Anthropic, Claude'un Gizli Tarayıcısı Üzerinden Dava Açtı... Ve Şimdi ChatGPT, Özel Kod Yüklerken Yakalandı İki Claude abonesi, Anthropic'i müşterilerin bilgisayarlarını gizlice incelemekle suçlayarak dava ediyor - tıpkı en büyük rakibinin, kullanıcıların dosyalarına da yardım ederken yakalanması gibi. Sohbet",
-    "u": "https://www.zerohedge.com/ai/ai-spyware-fiasco-explodes-anthropic-sued-over-claudes-secret-scanner-and-now-chatgpt-caught",
-    "ts": 1798741200000,
+    "t": "Trump Revives Communist Control Act Of 1954, Orders DoJ To Go After Cuban Regime Allies",
+    "tt": "Trump, 1954 Komünist Kontrol Yasasını Yeniden Canlandırdı, DoJ'a Küba Rejimi Müttefiklerinin Peşine Gitme Emri Verdi",
+    "s": "Trump Revives Communist Control Act Of 1954, Orders DoJ To Go After Cuban Regime Allies Update (1830ET): Well, that was fast... Just hours after we noted that the White House was dusting off the Communist Control Act of 1954, \"mulling\" has become official policy, courtesy of a presidential memorandu",
+    "ss": "Trump, 1954 Komünist Kontrol Yasasını Yeniden Canlandırdı, Küba Rejimi Müttefikler Güncellemesinin (1830ET) Ardından Adalet Bakanlığı'na Devam Etmesini Emretti: Evet, bu çok hızlıydı... Beyaz Saray'ın 1954 Komünist Kontrol Yasası'nın tozunu aldığını fark etmemizden yalnızca birkaç saat sonra, bir başkanlık muhtırası sayesinde \"düşünme\" resmi politika haline geldi",
+    "u": "https://www.zerohedge.com/political/trump-reportedly-mulls-bringing-back-communist-control-act-1954",
+    "ts": 1798760700000,
     "tags": []
    },
    {
-    "t": "\"Deeply And Regretfully Sorry\": NYC Gay Bar Grovels After Harry Potter Happy Hour Sparks Death Threats",
-    "tt": "\"Çok Üzgünüm\": NYC Gay Barı, Harry Potter Happy Hour'un Ölüm Tehditlerini Kıvılcımından Sonra Yere Yattı",
-    "s": "\"Deeply And Regretfully Sorry\": NYC Gay Bar Grovels After Harry Potter Happy Hour Sparks Death Threats A New York gay bar has published a four-page apology for showing HBO's new Harry Potter series on its TVs - after a backlash over author J.K. Rowling's views on transgender issues that resulted in ",
-    "ss": "\"Çok Üzgünüm\": New York Gay Barı, Harry Potter Happy Hour'un Ölüm Tehditlerini Kıvılcımından Sonra Yere Çöktü New York'taki bir gay bar, yazar J.K. Rowling'in transeksüellik sorunlarına ilişkin görüşleri",
-    "u": "https://www.zerohedge.com/political/deeply-and-regretfully-sorry-nyc-gay-bar-grovels-after-harry-potter-happy-hour-sparks",
-    "ts": 1798740000000,
+    "t": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
+    "tt": "2026'nın En Büyük Hit'leri: Geçen Yılın En Popüler Makaleleri ve Geleceğe Bir Bakış",
+    "s": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead One year ago, when looking at the 20 most popular stories of 2025 , we wrote that it was \"likely only a matter of time\" before the situation in Iran would turn into \"an even more serious conflict in 2026 and beyond.\" We ",
+    "ss": "2026'nın En Çok Okunanları: Geçen Yılın En Popüler Makaleleri ve Geleceğe Bir Bakış Bir yıl önce, 2025'in en popüler 20 haberine bakarken, İran'daki durumun \"2026 ve sonrasında daha da ciddi bir çatışmaya\" dönüşmesinin \"muhtemelen sadece bir zaman meselesi\" olduğunu yazmıştık. Biz",
+    "u": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+    "ts": 1798759200000,
+    "tags": []
+   },
+   {
+    "t": "\"You Do Not Talk About Fight Club\": Emails Expose Ad Giant's Secret Blacklist Of Conservative Media",
+    "tt": "\"Dövüş Kulübü Hakkında Konuşmayın\": E-postalar, Reklam Devinin Muhafazakar Medyanın Gizli Kara Listesini Ortaya Çıkarıyor",
+    "s": "\"You Do Not Talk About Fight Club\": Emails Expose Ad Giant's Secret Blacklist Of Conservative Media The makers of Dove, Snickers and Tide helped run an advertising alliance whose biggest ad buyer, GroupM, kept the Daily Wire on a blacklist - and said of Breitbart, \"we hated their ideology.\" The alli",
+    "ss": "\"Dövüş Kulübü Hakkında Konuşmazsınız\": E-postalar, Reklam Devinin Muhafazakar Medyaya İlişkin Gizli Kara Listesini Açığa Çıkarıyor Dove, Snickers ve Tide'ın yapımcıları, en büyük reklam alıcısı GroupM'nin Daily Wire'ı kara listede tuttuğu bir reklam ittifakının kurulmasına yardımcı oldular ve Breitbart için \"onların ideolojisinden nefret ediyorduk\" dedi. Alli",
+    "u": "https://www.zerohedge.com/political/you-do-not-talk-about-fight-club-emails-expose-ad-giants-blacklist-conservative-sites",
+    "ts": 1798757825000,
+    "tags": []
+   },
+   {
+    "t": "\"'They' Wanted Their Way\": Mayor Johnson Turns Chicago Budget Loss Into Attack On Israel's Backers",
+    "tt": "\"'Onlar' Kendi Yollarını İstediler\": Belediye Başkanı Johnson, Chicago Bütçe Kaybını İsrail'in Destekçilerine Saldırıya Dönüştürdü",
+    "s": "\"'They' Wanted Their Way\": Mayor Johnson Turns Chicago Budget Loss Into Attack On Israel's Backers \"'They' Wanted Their Way\": Chicago Mayor Johnson Lashes Out At Supporters Of Israel In Budget Fight Authored by Jonathan Turley via JonathanTurley.org , \"'They' wanted 'their way.'\" Those words from Ch",
+    "ss": "\"'Onlar' Kendi Yollarını İstediler\": Belediye Başkanı Johnson, Chicago Bütçe Kaybını İsrail'in Destekçilerine Saldırıya Dönüştürdü \"'Onlar' Kendi Yollarını İstediler\": Chicago Belediye Başkanı Johnson, Bütçe Mücadelesinde İsrail Destekçilerine Saldırdı Jonathan Turley tarafından JonathanTurley.org aracılığıyla yazılmıştır, \"'Onlar' 'kendi yollarını' istediler.\" Ch'den bu sözler",
+    "u": "https://www.zerohedge.com/political/they-wanted-their-way-mayor-johnson-turns-chicago-budget-loss-attack-israels-backers",
+    "ts": 1798757100000,
+    "tags": []
+   },
+   {
+    "t": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture",
+    "tt": "Karar Vermek İçin 26 Dakika: Pentagon, Çin'in \"Uyarı Halinde Fırlatma\" Nükleer Duruşuna Yaklaştığını Söyledi",
+    "s": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture In 1960, America's early warning radar reported a Soviet missile strike. It was the Moon. Luckily, nobody pushed the button back then. We mention it because the Pentagon now thinks China is getting clo",
+    "ss": "Karar Vermek İçin 26 Dakika: Pentagon, Çin'in \"Uyarı Halinde Fırlatma\" Nükleer Duruşuna Yaklaştığını Söyledi 1960 yılında, Amerika'nın erken uyarı radarı bir Sovyet füze saldırısı bildirdi. Bu Ay'dı. Şans eseri o zamanlar kimse düğmeye basmadı. Bundan bahsediyoruz çünkü Pentagon artık Çin'in kapandığını düşünüyor",
+    "u": "https://www.zerohedge.com/military/26-minutes-decide-pentagon-says-china-getting-closer-launch-warning-nuclear-posture",
+    "ts": 1798755000000,
     "tags": []
    },
    {
@@ -548,7 +571,7 @@
     "s": "\"This Is Very Significant\": NSA Reveals The Encryption To Drop \"Immediately\" After Secret AI Discoveries The NSA and four other federal agencies on Wednesday revealed the encryption methods they say are at risk following various breakthroughs from American frontier AI labs. Three of them are red ale",
     "ss": "\"Bu Çok Önemli\": NSA, Gizli Yapay Zeka Keşiflerinden Sonra Şifrelemenin \"Hemen\" Kaldırılacağını Açıkladı NSA ve diğer dört federal kurum Çarşamba günü, Amerika'nın sınır yapay zeka laboratuvarlarında gerçekleştirilen çeşitli ilerlemelerin ardından risk altında olduğunu söyledikleri şifreleme yöntemlerini açıkladı. Bunlardan üçü kırmızı bira",
     "u": "https://www.zerohedge.com/ai/nsa-names-encryption-drop-immediately-after-ai-labs-secret-discoveries",
-    "ts": 1798739100000,
+    "ts": 1798752000000,
     "tags": []
    },
    {
@@ -557,56 +580,65 @@
     "s": "Watch: Sign Language Interpreter Goes Viral As LA Tells Residents Not To Fire Guns In A Storm Los Angeles is bracing for flash floods, mudslides and possibly tornadoes over New Year's. In response, and this is very important for whatever reason, county officials are warning residents not to shoot th",
     "ss": "İzleyin: Los Angeles Sakinlerine Fırtınada Silah Ateşlememelerini Söylerken İşaret Dili Tercümanı Viral Oluyor Los Angeles, Yeni Yıl boyunca ani sellere, toprak kaymalarına ve muhtemelen kasırgalara hazırlanıyor. Buna cevaben ve bu her ne sebeple olursa olsun çok önemli, ilçe yetkilileri sakinleri ateş etmemeleri konusunda uyarıyor.",
     "u": "https://www.zerohedge.com/weather/watch-sign-language-interpreter-goes-viral-la-tells-residents-not-fire-guns-storm",
-    "ts": 1798737600000,
+    "ts": 1798750800000,
     "tags": []
    },
    {
-    "t": "Starter Homes Were The Housing Market's Last Bright Spot, Until Now",
-    "tt": "Başlangıç ​​Evleri Şimdiye Kadar Konut Piyasasının Son Parlak Noktasıydı",
-    "s": "Starter Homes Were The Housing Market's Last Bright Spot, Until Now Authored by Bill Pan via The Epoch Times , U.S. starter-home sales fell by 6.9 percent from a year earlier in the three months through November, according to a report from Redfin. It was the third straight month of annual declines a",
-    "ss": "Başlangıç ​​Evleri, Şimdiye Kadar Konut Piyasasının Son Parlak Noktasıydı Bill Pan tarafından The Epoch Times aracılığıyla yazılan Redfin'in bir raporuna göre, ABD'de başlangıç ​​ev satışları Kasım ayına kadar olan üç ayda bir önceki yıla göre yüzde 6,9 ​​düştü. Bu, yıllık düşüşlerin üst üste üçüncü ayıydı",
-    "u": "https://www.zerohedge.com/personal-finance/starter-homes-were-housing-markets-last-bright-spot-until-now",
-    "ts": 1798736400000,
+    "t": "Nick Shirley Says Somali Daycare Fraudsters Never Left, They Just Changed The Names",
+    "tt": "Nick Shirley, Somalili Kreş Dolandırıcılarının Asla Gitmediğini, Sadece İsimlerini Değiştirdiklerini Söyledi",
+    "s": "Nick Shirley Says Somali Daycare Fraudsters Never Left, They Just Changed The Names Authored by Debra Heine via American Greatness , Independent journalist Nick Shirley has revisited some of the daycare fraud sites he uncovered in Minneapolis, Minnesota, last year, and found that much of the fraud h",
+    "ss": "Nick Shirley, Somalili Gündüz Bakımı Dolandırıcılarının Asla Gitmediğini, Sadece İsimleri Değiştirdiğini Söyledi Debra Heine'nin American Greatness aracılığıyla yazdığı Bağımsız gazeteci Nick Shirley, geçen yıl Minneapolis, Minnesota'da ortaya çıkardığı bazı kreş dolandırıcılığı sitelerini tekrar ziyaret etti ve dolandırıcılıkların çoğunun...",
+    "u": "https://www.zerohedge.com/political/nick-shirley-says-somali-daycare-fraudsters-never-left-they-just-changed-names",
+    "ts": 1798749600000,
     "tags": []
    },
    {
-    "t": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
-    "tt": "Xi, Yeni Yılda Çip Yasası ve \"Donroe Doktrini\"nin Dünyayı Yükseliş Merdivenini İlerlettiği Tayvan'ın Yeniden Birleşmesi Konuşmasıyla Başlıyor",
-    "s": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill &amp; \"Donroe Doctrine\" Push World Up Escalation Ladder Chinese President Xi Jinping's latest call for reunification with Taiwan came during his New Year's Eve address, in which he said: We hope that more of our fellow compatriots in T",
-    "ss": "Xi, Yeni Yıla Tayvan'ın Yeniden Birleşme Konuşmasıyla Giriyor, Çip Tasarısı ve \"Donroe Doktrini\" Dünyayı Yükseliş Merdivenini Yukarıya Taşıyor Çin Devlet Başkanı Xi Jinping'in Tayvan'la yeniden birleşme yönündeki son çağrısı, Yeni Yıl Arifesi konuşmasında geldi ve şunları söyledi: Türkiye'deki yurttaşlarımızın sayısının artması gerektiğini umuyoruz.",
-    "u": "https://www.zerohedge.com/geopolitical/xi-rings-new-year-taiwan-reunification-talk-chip-bill-donroe-doctrine-push-world",
-    "ts": 1798735200000,
-    "tags": []
-   },
-   {
-    "t": "Widow Vindicates Late Husband Against University That Fired Him Over A Class Anecdote",
-    "tt": "Dul Kadın, Bir Sınıf Anekdotu Nedeniyle Kendisini Kovan Üniversiteye Karşı Rahmetli Kocasını Temize Çıkardı",
-    "s": "Widow Vindicates Late Husband Against University That Fired Him Over A Class Anecdote Authored by Jonathan Turley via JonathanTurley.org , In 2021, I criticized the suspension of Professor Richard Paxton at Pacific University for allegedly violating the \"civil rights\" of students under Title IX afte",
-    "ss": "Dul Kadın, Jonathan Turley tarafından JonathanTurley.org aracılığıyla yazılan bir Sınıf Anekdotuyla Üniversiteye Karşı Ölen Kocasını Beraat Ediyor , 2021'de, Profesör Richard Paxton'ın Pasifik Üniversitesi'nden uzaklaştırılmasını, daha sonra Başlık IX kapsamında öğrencilerin \"medeni haklarını\" ihlal ettiği iddiasıyla eleştirmiştim.",
-    "u": "https://www.zerohedge.com/political/widow-vindicates-late-husband-against-university-fired-him-over-class-anecdote",
-    "ts": 1798734000000,
-    "tags": []
-   },
-   {
-    "t": "Nobody Has Answered For Freeing The Illegal Alien Who Paralyzed A Marine",
-    "tt": "Bir Denizciyi Felç Eden Yasadışı Uzaylının Serbest Bırakılması Konusunda Kimse Cevap Vermedi",
-    "s": "Nobody Has Answered For Freeing The Illegal Alien Who Paralyzed A Marine Authored by David Manney via PJ Media , On May 4, 2025, Jimmy Friesenhahn was working the door at El Patio Sports Bar on San Antonio's West Side when a pat-down turned up a gun in a customer's pocket . He tried taking it away, ",
-    "ss": "Bir Denizciyi Felç Eden Yasadışı Uzaylıyı Serbest Bırakmak İçin Kimse Cevap Vermedi PJ Media aracılığıyla David Manney tarafından yazıldı, 4 Mayıs 2025'te Jimmy Friesenhahn, San Antonio'nun Batı Yakası'ndaki El Patio Sports Bar'ın kapısında çalışırken, bir müşterinin cebindeki silah bir arama sırasında ortaya çıktı. Onu götürmeye çalıştı,",
-    "u": "https://www.zerohedge.com/political/nobody-has-answered-freeing-illegal-alien-who-paralyzed-marine",
-    "ts": 1798731600000,
-    "tags": []
-   },
-   {
-    "t": "'DEATH BETS' Act: Tens Of Millions Wagered On Fate Of Iran's Supreme Leader, Now Trump Has Banned Bets Like It",
-    "tt": "'ÖLÜM BAHİSLERİ' Yasası: On Milyonlarca Kişi İran'ın Dini Liderinin Kaderi Üzerine Bahse Girdi, Şimdi Trump Benzeri Bahisleri Yasakladı",
-    "s": "'DEATH BETS' Act: Tens Of Millions Wagered On Fate Of Iran's Supreme Leader, Now Trump Has Banned Bets Like It Authored by Travis Gillmore via The Epoch Times , President Donald Trump signed legislation banning prediction markets from listing contracts pertaining to tragic circumstances, the adminis",
-    "ss": "'ÖLÜM BAHİSLERİ' Yasası: On Milyonlarca Kişi İran'ın Dini Liderinin Kaderi Üzerine Bahse Girdi, Şimdi Trump Benzeri Bahisleri Yasakladı The Epoch Times aracılığıyla Travis Gillmore tarafından yazılan Başkan Donald Trump, tahmin piyasalarının trajik koşullarla ilgili sözleşmeleri listelemesini yasaklayan yasayı imzaladı.",
-    "u": "https://www.zerohedge.com/political/death-bets-act-tens-millions-wagered-fate-irans-supreme-leader-now-trump-has-banned-bets",
-    "ts": 1798729200000,
+    "t": "Pentagon Quietly Drills For Nightmare Scenario On American Soil As Mystery Surrounds Key Details",
+    "tt": "Pentagon Sessizce Amerikan Topraklarında Kabus Senaryosu İçin Çalışıyor, Gizem Önemli Ayrıntıları Çevreliyor",
+    "s": "Pentagon Quietly Drills For Nightmare Scenario On American Soil As Mystery Surrounds Key Details The Department of Defense has quietly completed a national security exercise testing how quickly federal agencies could identify those responsible for a nuclear terror attack on U.S. soil and advise the ",
+    "ss": "Pentagon Sessizce Amerikan Toprağıyla İlgili Kabus Senaryosu İçin Çalışıyor, Temel Detaylar Gizemle Çevreleniyor Savunma Bakanlığı, federal kurumların ABD topraklarına yapılacak bir nükleer terör saldırısından sorumlu olanları ne kadar hızlı tespit edip yetkililere tavsiyede bulunabileceklerini test eden bir ulusal güvenlik tatbikatını sessizce tamamladı.",
+    "u": "https://www.zerohedge.com/political/pentagon-quietly-drills-nightmare-scenario-american-soil-mystery-surrounds-key-details",
+    "ts": 1798748400000,
     "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Patent başvurularında 2027 ücretleri belli oldu",
+    "tt": null,
+    "s": "Türk Patent ve Marka Kurumu'nca (TÜRKPATENT), 2027'de uygulanacak ücret tarifesi belli oldu.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
+    "ts": 1798748422000,
+    "tags": []
+   },
+   {
+    "t": "SPK'dan gayrimenkul değerleme ücretlerine yeni tarife",
+    "tt": null,
+    "s": "Gayrimenkul değerleme hizmetlerinde 2027 yılı asgari ücret tarifesi, Resmi Gazete'de yayımlandı. Brüt alanı 1-149 metrekare olan bağımsız bölüm niteliğindeki konut, ofis ve büroların değerleme ücreti 21 bin 450 lira olarak belirlendi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/spk-dan-gayrimenkul-degerleme-ucretlerine-yeni-tarife-3799410",
+    "ts": 1798747670000,
+    "tags": []
+   },
+   {
+    "t": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+    "tt": null,
+    "s": "BDDK, Kapital Faktoring A.Ş.'nin faaliyet iznini şirketin kendi talebi üzerine iptal etti.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409",
+    "ts": 1798744792000,
+    "tags": []
+   },
+   {
+    "t": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+    "tt": null,
+    "s": "İtalya'da bankalara dijital altyapı sağlayan CSE, artan siber saldırılara karşı güvenlik önlemlerini güçlendirmek amacıyla çevrimiçi hizmetlerini 4 Ocak'a kadar durdurdu.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
+    "ts": 1798744220000,
+    "tags": []
+   },
    {
     "t": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
     "tt": null,
@@ -659,42 +691,6 @@
     "ss": null,
     "u": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402",
     "ts": 1798736733000,
-    "tags": []
-   },
-   {
-    "t": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kaldırıldı",
-    "tt": null,
-    "s": "Hazine ve Maliye Bakanlığı, mükelleflerin ek uyum maliyetlerini önlemek ve uygulama birliğini sağlamak amacıyla yerel ve küresel asgari tamamlayıcı kurumlar vergisinde yeminli mali müşavir tasdiki zorunluluğunu kaldırdı.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kaldirildi-3799401",
-    "ts": 1798735529000,
-    "tags": []
-   },
-   {
-    "t": "KDV uygulamalarına ilişkin yeni düzenleme",
-    "tt": null,
-    "s": "Hazine ve Maliye Bakanlığı, savunma sanayisi projelerinden nükleer enerji yatırımlarına, konut teslimlerinden ticari plaka satışlarına kadar birçok alanda KDV uygulamalarını yeniden düzenlerken, KDV iade sınırını 206 bin 900 liraya yükseltti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/kdv-uygulamalarina-iliskin-yeni-duzenleme-3799400",
-    "ts": 1798735269000,
-    "tags": []
-   },
-   {
-    "t": "2027 gelir vergisi dilimleri belli oldu",
-    "tt": null,
-    "s": "Hazine ve Maliye Bakanlığı, 2027 yılında uygulanacak gelir vergisi tarifesi ile vergi istisnası ve indirim tutarlarını yeniden belirledi. Gelir vergisinde ilk dilim 240 bin liraya yükseltildi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399",
-    "ts": 1798734964000,
-    "tags": []
-   },
-   {
-    "t": "Veraset ve intikal vergisinde istisna tutarları artırıldı",
-    "tt": null,
-    "s": "Veraset ve intikal vergisinde istisna tutarları yüzde 27,83 artırılırken, 2027 yılında çocuklar ve eşin her birine düşen miras paylarında vergi istisnası 3 milyon 716 bin 191 lira olarak belirlendi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/veraset-ve-intikal-vergisinde-istisna-tutarlari-artirildi-3799398",
-    "ts": 1798734137000,
     "tags": []
    }
   ]
