@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:59:36.727795+00:00",
+ "generated": "2027-01-02T08:55:13.694413+00:00",
  "prices": [
   {
    "n": "S&P 500",
@@ -61,32 +61,32 @@
  "crypto": [
   {
    "n": "BTC",
-   "p": 47148,
-   "c": -4.1,
+   "p": 46816,
+   "c": -5.17,
    "k": "usd"
   },
   {
    "n": "ETH",
-   "p": 1546.8,
-   "c": -2.56,
+   "p": 1519.77,
+   "c": -5.03,
    "k": "usd"
   },
   {
    "n": "SOL",
-   "p": 58.12,
-   "c": -2.39,
+   "p": 57.42,
+   "c": -4.63,
    "k": "usd"
   },
   {
    "n": "XRP",
-   "p": 0.721202,
-   "c": -2.41,
+   "p": 0.716138,
+   "c": -3.65,
    "k": "usd"
   },
   {
    "n": "BNB",
-   "p": 447.97,
-   "c": -3.04,
+   "p": 445.5,
+   "c": -3.71,
    "k": "usd"
   }
  ],
@@ -211,10 +211,92 @@
    "ts": 1798808400000,
    "tr": "Cum 01.01 16:00",
    "reading": null
+  },
+  {
+   "title": "President Trump Speaks",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "ts": 1798898400000,
+   "tr": "Cmt 02.01 17:00",
+   "reading": null
   }
  ],
  "news": {
   "Bloomberg": [
+   {
+    "t": "US Suspends Hormuz Transit Support as Iran Strikes Resume",
+    "tt": "İran'ın Saldırıları Devam Ederken ABD Hürmüz Transit Desteğini Askıya Aldı",
+    "s": "The US military has suspended security support for vessels seeking to cross the Strait of Hormuz in the aftermath of Washington’s latest airstrikes on Iran, raising the risk of fresh disruption to oil and gas flows from the region.",
+    "ss": "ABD ordusu, Washington'un İran'a düzenlediği son hava saldırılarının ardından Hürmüz Boğazı'nı geçmeye çalışan gemilere yönelik güvenlik desteğini askıya aldı ve bu durum bölgeden petrol ve gaz akışında yeni bir kesinti riskini artırdı.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+    "ts": 1798875877000,
+    "tags": []
+   },
+   {
+    "t": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
+    "tt": "BAE, İran'daki Çatışmanın Artmasının Ardından Hava Sahasını Kısmen Kapattı",
+    "s": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet.",
+    "ss": "Birleşik Arap Emirlikleri, ABD ve İsrail'in İran'a yönelik yeni saldırılarının İslam Cumhuriyeti'nin misilleme saldırılarına yol açmasının ardından birkaç aydan bu yana ilk kez hava sahasını kısmen kapattı ve bu da gezegende en çok kullanılan hava koridorlarından birinin yeniden aksama riskiyle karşı karşıya kaldı.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+    "ts": 1798868473000,
+    "tags": []
+   },
+   {
+    "t": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+    "tt": "İran'daki çatışma alevlenirken Hint Havayolları aksamalarla karşı karşıya",
+    "s": "India’s two largest carriers, IndiGo and Air India Ltd., reported disruptions to international flights Saturday as renewed hostilities in the Middle East raised concerns over the safety of millions of Indians living in the region and the country’s energy security.",
+    "ss": "Hindistan'ın en büyük iki taşıyıcısı IndiGo ve Air India Ltd., Orta Doğu'da yeniden başlayan düşmanlıkların bölgede yaşayan milyonlarca Hintlinin güvenliği ve ülkenin enerji güvenliğine ilişkin endişeleri artırması nedeniyle Cumartesi günü uluslararası uçuşlarda kesintiler yaşandığını bildirdi.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+    "ts": 1798861519000,
+    "tags": []
+   },
+   {
+    "t": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+    "tt": "İran, Yenilenen ABD-İsrail Saldırısının Ardından Körfez Petrol Limanlarını Tehdit Ediyor",
+    "s": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that plunged the region back into crisis.",
+    "ss": "İran, petrol tankerlerinin Basra Körfezi içinde ve çevresinde yükleme yapmasını yasakladığını ve direktifi ihlal eden limanları hedef alacağını, bölgeyi yeniden krize sokan yeni hava saldırılarının ardından bölgedeki nakliye riskini artıracağını söyledi.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+    "ts": 1798867512000,
+    "tags": []
+   },
+   {
+    "t": "US, Israel Reignite Iran Conflict: What We Know So Far",
+    "tt": "ABD ve İsrail İran Çatışmasını Yeniden Ateşledi: Şu ana Kadar Bildiklerimiz",
+    "s": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year. President Donald Trump said the US had hit Iran in a “missile, aerial, and drone attack, and c",
+    "ss": "ABD ve İsrail, İran geneline yeni hava saldırıları düzenleyerek bölgeyi yeniden kargaşaya sürükledi ve Tahran'daki hükümeti yaklaşık bir yıl sonra teslim olmaya zorlamayı başaramayan çatışmayı yeniden alevlendirdi. Başkan Donald Trump, ABD'nin İran'ı \"füze, hava ve insansız hava aracı saldırısıyla\" vurduğunu söyledi.",
+    "u": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+    "ts": 1798869267000,
+    "tags": []
+   },
+   {
+    "t": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+    "tt": "Endonezyalı Prabowo, Yakıt Görüşmeleri İçin Ambani Rafinerisi'ni Ziyaret Edecek",
+    "s": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
+    "ss": "Konuyu bilen kaynaklara göre Endonezya Devlet Başkanı Prabowo Subianto, Güneydoğu Asya'nın en büyük ekonomisinin yakıt tedarikini güvence altına almak ve Yeni Delhi ile ekonomik bağlarını derinleştirmek istemesi nedeniyle bu ay milyarder Mukesh Ambani'nin batı Hindistan'daki rafineri kompleksini ziyaret etmeyi planlıyor.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+    "ts": 1798869252000,
+    "tags": []
+   },
+   {
+    "t": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+    "tt": "Analistler: Asya Hisse Senetleri Baskıyla Karşı Karşıya, Dolar İran Üzerinde Kazanabilir",
+    "s": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
+    "ss": "Analistlere göre, ABD-İsrail'in İran'a yönelik son saldırısının ardından Pazartesi günü Asya hisse senetlerinin açılışta satış dalgasıyla karşı karşıya kalması bekleniyor ve analistler, saldırının petrol piyasası üzerindeki etkisinin geri çekilmenin süresini ve yoğunluğunu belirlemesi muhtemel.",
+    "u": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+    "ts": 1798862830000,
+    "tags": []
+   },
+   {
+    "t": "US and Israel Reignite Iran Conflict",
+    "tt": "ABD ve İsrail İran Çatışmasını Yeniden Ateşledi",
+    "s": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
+    "ss": "ABD ve İsrail, İran genelinde yeni hava saldırıları düzenleyerek bölgeyi kargaşaya sürükleyen ancak yaklaşık bir yıl sonra Tahran'daki hükümeti teslim olmaya zorlamayı başaramayan çatışmayı yeniden alevlendirdi. (Kaynak: Bloomberg)",
+    "u": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+    "ts": 1798856337000,
+    "tags": []
+   },
    {
     "t": "Odd Lots: The Story of the Year That Was Overblown",
     "tt": "Tuhaf Lotlar: Yılın Abartılı Hikayesi",
@@ -231,78 +313,6 @@
     "ss": "Çok stratejili hedge fon devi D.E. Shaw & Co. geçen yıl en iyi yıllık kazançlarından birini elde ederken, benzerlerinin çoğu değişken tahvil piyasaları ve yapay zeka stoklarındaki patlamaya ilişkin artan şüpheler nedeniyle darbe aldı.",
     "u": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
     "ts": 1798816607000,
-    "tags": []
-   },
-   {
-    "t": "Odd Lots: What's One Topic That Needs A Deep Dive?",
-    "tt": "Garip Sayılar: Derinlemesine İnceleme Gereken Bir Konu Nedir?",
-    "s": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your podcasts (Source: Bloomberg)",
-    "ss": "Odd Lots'un bu bölümünde hayranlar Tracy Alloway ve Joe Weisenthal'a sorular yöneltti. İlk olarak: Joe ve Tracy'nin ele almak isteyeceği ancak devam eden haber döngüsü sırasında zamanları olmayan bir konu nedir? Podcast'lerinizi nereden alırsanız alın dinleyin (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
-    "ts": 1798812017000,
-    "tags": []
-   },
-   {
-    "t": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
-    "tt": "Gana, 3 Milyar Dolarlık Otoyol İnşa Etmek İçin Çinli Firmayı Seçti",
-    "s": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.",
-    "ss": "Gana, Batı Afrika ülkesi ekonomik büyümeyi teşvik etmek için altyapı yatırımlarını hızlandırırken, en büyük iki şehrini birbirine bağlayan 3 milyar dolarlık bir otoyol inşa etmesi için Çin Demiryolu No. 5 Engineering Group Co. ile sözleşme imzaladı.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
-    "ts": 1798811050000,
-    "tags": []
-   },
-   {
-    "t": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
-    "tt": "Hintli Şirketler RBI Takas Penceresi Kapsamında 33,9 Milyar Dolar Topladı",
-    "s": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
-    "ss": "Hindistan devleti tarafından işletilen şirketler ve bankalar, yurt dışı borçlanmalarındaki riskten korunma maliyetlerini azaltan özel bir merkez bankası olanağı aracılığıyla yedi ayda 33,9 milyar dolar topladı ve bu da offshore borç satışlarında rekor bir artışa yardımcı oldu.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
-    "ts": 1798805096000,
-    "tags": []
-   },
-   {
-    "t": "India Deploys Rescue Helicopters in Kashmir Avalanche",
-    "tt": "Hindistan, Keşmir Çığında Kurtarma Helikopterlerini Konuşlandırıyor",
-    "s": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
-    "ss": "Keşmir çığında ölü sayısı artarken Hindistan Hava Kuvvetleri kurtarma çalışmalarına yardımcı oluyor. (Kaynak: Bloomberg)",
-    "u": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
-    "ts": 1798803167000,
-    "tags": []
-   },
-   {
-    "t": "Indonesia Launches New Export System to Boost Trade Oversight",
-    "tt": "Endonezya Ticaret Gözetimini Artırmak İçin Yeni İhracat Sistemini Başlatıyor",
-    "s": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
-    "ss": "Endonezya, önemli emtia ihracatlarının gözetimini güçlendirmek ve daha fazla gelir elde etmek amacıyla Cuma günü palm yağı, kömür ve ferroalyaj sevkiyatları için yeni bir izleme sistemi başlattı.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
-    "ts": 1798798014000,
-    "tags": []
-   },
-   {
-    "t": "The Odd Lots 2026 AMA Episode",
-    "tt": "The Odd Lots 2026 AMA Bölümü",
-    "s": "Joe and Tracy answer listener questions.",
-    "ss": "Joe ve Tracy dinleyicilerin sorularını yanıtlıyor.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
-    "ts": 1798794017000,
-    "tags": []
-   },
-   {
-    "t": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-    "tt": "Wall Street'in 2027'de Yapay Zeka Kaosundan Borç Krizine Kadar Karşılaşacağı Riskler",
-    "s": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
-    "ss": "Wall Street'in 2027 için pek çok tahmini var. En önemli olanı, bu tahminlerde eksik olan senaryolardır.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-    "ts": 1798784100000,
-    "tags": []
-   },
-   {
-    "t": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
-    "tt": "Çin Mahkemesi Evergrande'nin Ana Kara Biriminin İflas Ettiğini Açıkladı",
-    "s": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
-    "ss": "Bir Çin mahkemesi, Çin Evergrande Grubu'nun karadaki ana emlak biriminin iflas ettiğini ilan ederek, bir zamanlar ülkenin en büyük emlak geliştiricilerinden biri olan şirketin dağıtılmasında yeni bir adıma işaret etti.",
-    "u": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-    "ts": 1798778114000,
     "tags": []
    }
   ],
@@ -406,13 +416,18 @@
   ],
   "MarketWatch": [
    {
-    "t": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
     "tt": "ABD ve İsrail İran'a yeni saldırılar başlatırken petrol fiyatları tırmanıyor, Bitcoin düşüyor",
     "s": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
     "ss": "ABD piyasaları Yeni Yıl tatili nedeniyle kapalı olmasına rağmen Hyperliquid gibi offshore platformlarda ham petrol fiyatları yükselişe geçti.",
     "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-    "ts": 1798852560000,
-    "tags": []
+    "ts": 1798856760000,
+    "tags": [
+     "Petrol ▲",
+     "DXY ▲",
+     "Altın ▼",
+     "BTC ▼"
+    ]
    },
    {
     "t": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -498,6 +513,87 @@
   ],
   "ZeroHedge": [
    {
+    "t": "Undercover Reporter Quoted $30,000 For Device That Makes Ghost Ships Appear",
+    "tt": "Gizli Muhabir, Hayalet Gemilerin Ortaya Çıkmasını Sağlayan Cihaz İçin 30.000 Dolar Teklif Etti",
+    "s": "Undercover Reporter Quoted $30,000 For Device That Makes Ghost Ships Appear A Turkish company's sales representative told a reporter posing as a customer from a Russian tanker business that a device able to hide a ship's real position and fill the map with fake ones costs about $30,000. Tankers movi",
+    "ss": "Gizli Muhabir, Hayalet Gemileri Ortaya Çıkaran Cihaz İçin 30.000 Dolar Teklif Etti Bir Türk şirketinin satış temsilcisi, Rus tanker işletmesinden bir müşteri gibi davranan bir muhabire, bir geminin gerçek konumunu gizleyebilen ve haritayı sahte konumlarla doldurabilen bir cihazın maliyetinin yaklaşık 30.000 dolar olduğunu söyledi. Tankerler filmi",
+    "u": "https://www.zerohedge.com/geopolitical/undercover-reporter-quoted-30000-device-makes-ghost-ships-appear",
+    "ts": 1798877700000,
+    "tags": []
+   },
+   {
+    "t": "Sweden Pours Another €430,000 Into Racism Research, This Time Targeting Who Swedes Choose To Sleep With",
+    "tt": "İsveç, Irkçılık Araştırmalarına 430.000 Avro Daha Akıttı, Bu Kez İsveçlilerin Kimlerle Yatmayı Seçtiğini Hedefliyor",
+    "s": "Sweden Pours Another €430,000 Into Racism Research, This Time Targeting Who Swedes Choose To Sleep With Authored by Remix News Staff via Remix News , A research project examining so-called sexual racism among adolescents and young adults has been awarded approximately €430,000 by the Swedish Researc",
+    "ss": "İsveç, Irkçılık Araştırmasına 430.000 Avro Daha Akıttı, Bu Kez İsveçlilerin Kimlerle Uyumayı Seçtiğini Hedefliyor Remix Haber Ekibi tarafından Remix News aracılığıyla yazıldı. Ergenler ve genç yetişkinler arasındaki sözde cinsel ırkçılığı inceleyen bir araştırma projesi, İsveç Araştırmaları tarafından yaklaşık 430.000 Avro ile ödüllendirildi",
+    "u": "https://www.zerohedge.com/political/sweden-pours-another-eur430000-racism-research-time-targeting-who-swedes-choose-sleep",
+    "ts": 1798875000000,
+    "tags": []
+   },
+   {
+    "t": "Le Pen's Odds Drove France's Risk Premium. Now It's The Mayor Of Cannes",
+    "tt": "Le Pen'in Oranları Fransa'nın Risk Primini Artırdı. Artık Cannes Belediye Başkanı",
+    "s": "Le Pen's Odds Drove France's Risk Premium. Now It's The Mayor Of Cannes There are many sophisticated ways to measure how worried investors are about French public finances. UBS found a simpler one: check Polymarket. In a note published last month (see \" Estimating France's fiscal risk premium \"), th",
+    "ss": "Le Pen'in Oranları Fransa'nın Risk Primini Artırdı. Artık Cannes Belediye Başkanı Yatırımcıların Fransız kamu maliyesi konusunda ne kadar endişeli olduklarını ölçmenin birçok karmaşık yolu var. UBS daha basit bir yol buldu: Polymarket'ı kontrol edin. Geçen ay yayınlanan bir notta (bkz. \"Fransa'nın mali risk priminin tahmin edilmesi\"),",
+    "u": "https://www.zerohedge.com/markets/le-pens-odds-drove-frances-risk-premium-now-its-mayor-cannes",
+    "ts": 1798871400000,
+    "tags": []
+   },
+   {
+    "t": "Israel's Military Unleashes Huge First Strikes Of New Year, Killing 20 In Gaza",
+    "tt": "İsrail Ordusu Yeni Yılın İlk Büyük Saldırısını Düzenleyerek Gazze'de 20 Kişiyi Öldürdü",
+    "s": "Israel's Military Unleashes Huge First Strikes Of New Year, Killing 20 In Gaza Israel's military has kicked off 2027 with a series of fresh airstrikes on Gaza, and the death toll has been climbing on Friday. \"Hamas-linked health officials in Gaza have updated the death toll from today’s Israelis str",
+    "ss": "İsrail Ordusu Yeni Yılın İlk Büyük Saldırısını Düzenledi, Gazze'de 20 Öldü İsrail ordusu 2027 yılına Gazze'ye bir dizi yeni hava saldırısıyla başladı ve ölü sayısı Cuma günü artıyor. \"Gazze'deki Hamas bağlantılı sağlık yetkilileri, bugünkü İsraillilerin ölü sayısını güncelledi.",
+    "u": "https://www.zerohedge.com/geopolitical/israels-military-unleashes-huge-first-strikes-new-year-killing-20-gaza",
+    "ts": 1798867800000,
+    "tags": []
+   },
+   {
+    "t": "Canada Euthanizes One Person Every 29 Minutes As American Democrats Push Medicare For All",
+    "tt": "Amerikalı Demokratlar Herkes İçin Medicare'i Zorlarken Kanada Her 29 Dakikada Bir Kişiye Ötenazi Yapıyor",
+    "s": "Canada Euthanizes One Person Every 29 Minutes As American Democrats Push Medicare For All Democrats are moving to expand government control of American health care after the 2026 midterm elections, but are ignoring warning signs from Canada's single-payer system . Bernie Sanders (Manuel Balce Ceneta",
+    "ss": "Amerikalı Demokratlar Herkes İçin Medicare'i Zorlarken, Kanada Her 29 Dakikada Bir Kişiye Ötenazi Yapıyor Demokratlar, 2026 ara seçimlerinden sonra Amerikan sağlık hizmetleri üzerindeki hükümet kontrolünü genişletmek için harekete geçiyor, ancak Kanada'nın tek ödemeli sisteminden gelen uyarı işaretlerini görmezden geliyor. Bernie Sanders (Manuel Balce Ceneta)",
+    "u": "https://www.zerohedge.com/political/canada-euthanizes-one-person-every-29-minutes-american-democrats-push-medicare-all",
+    "ts": 1798865400000,
+    "tags": []
+   },
+   {
+    "t": "Sketch Him, Don't Simulate Him: Australian State Threatens Jail For Photorealistic Satire Of Politicians",
+    "tt": "Onu Çizin, Onu Taklit Etmeyin: Avustralya Devleti, Politikacıların Fotogerçekçi Hicivi İçin Hapishaneyle Tehdit Ediyor",
+    "s": "Sketch Him, Don't Simulate Him: Australian State Threatens Jail For Photorealistic Satire Of Politicians Authored by Steve Watson via Modernity , New South Wales has quietly erected a fresh barrier around its politicians. Under amendments to the Electoral Act 2017, publishing realistic AI-generated ",
+    "ss": "Onu Çizin, Onu Simüle Etmeyin: Avustralya Devleti, Politikacıların Fotogerçekçi Hicivi İçin Hapis Tehdidi Veriyor Steve Watson tarafından Modernity aracılığıyla yazılmıştır, Yeni Güney Galler, politikacılarının etrafına sessizce yeni bir bariyer dikti. 2017 Seçim Yasasında yapılan değişiklikler uyarınca, yapay zeka tarafından üretilen gerçekçi yayınlar",
+    "u": "https://www.zerohedge.com/political/sketch-him-dont-simulate-him-australian-state-threatens-jail-photorealistic-satire",
+    "ts": 1798863300000,
+    "tags": []
+   },
+   {
+    "t": "Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday",
+    "tt": "Diri Doğmuş Bill Pazar Günü Öldü. Buna 'Zalim' diyen Demokrat Doktor Pazartesi günü Senatör Oluyor",
+    "s": "Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday The Minnesota Democratic Rep. and OB-GYN who fought against a bill to protect babies who survive abortions - calling it \"cruel\" - is about to become a US senator . And when Democrats take over the House a",
+    "ss": "Diri Doğmuş Bill Pazar Günü Öldü. Buna 'Zalim' diyen Demokrat Doktor Pazartesi Senatör Oldu Kürtajdan kurtulan bebekleri korumaya yönelik bir yasa tasarısına karşı mücadele eden ve bunu \"zalim\" olarak nitelendiren Minnesota Demokrat Temsilcisi ve OB-GYN, ABD senatörü olmak üzere. Ve Demokratlar Meclisi ele geçirdiğinde",
+    "u": "https://www.zerohedge.com/markets/born-alive-bill-dies-sunday-democrat-doctor-who-called-it-cruel-becomes-senator-monday",
+    "ts": 1798861200000,
+    "tags": []
+   },
+   {
+    "t": "The Real Reason Your Hospital Won't Tell You The Price",
+    "tt": "Hastanenizin Size Fiyatı Söylememesinin Gerçek Nedeni",
+    "s": "The Real Reason Your Hospital Won't Tell You The Price Authored by Jeffrey A. Tucker via The Epoch Times , For years, people have observed how crazy it is that vast swaths of our medical system have no posted prices for anything . You are at the doctor and he tells you to get an MRI on your ankle. H",
+    "ss": "Hastanenizin Size Fiyatı Söylememesinin Gerçek Sebebi Jeffrey A. Tucker tarafından The Epoch Times aracılığıyla yazılmıştır: Yıllardır insanlar, tıbbi sistemimizin geniş bir bölümünde hiçbir şey için fiyat ilan edilmemesinin ne kadar çılgınca olduğunu gözlemlediler. Doktordasın ve sana ayak bileğine MR çektirmeni söylüyor. H",
+    "u": "https://www.zerohedge.com/medical/real-reason-your-hospital-wont-tell-you-price",
+    "ts": 1798859100000,
+    "tags": []
+   },
+   {
+    "t": "Trump Confirms Massive US Strikes On Iran: Supreme Leader's Hidden Location & Pickaxe Mountain Targeted",
+    "tt": "\"Bu Kanser Ortadan Kaldırılmalı\": Trump, ABD'nin İran'a Büyük Saldırısını Doğruladı",
+    "s": "Trump Confirms Massive US Strikes On Iran: Supreme Leader's Hidden Location &amp; Pickaxe Mountain Targeted Summary: Supreme Leader's hidden bunker allegedly targeted in massive strike: NYT US Bombers Drop ' Mother Of All Bombs ' On Iran Resumption Of Operation Epic Fury White House Declassifies Ira",
+    "ss": "\"Bu Kanser Ortadan Kaldırılmalı\": Trump, ABD'nin İran'a Yönelik Büyük Saldırılarını Doğruladı Özet: ABD Bombacıları İran'a 'Tüm Bombaların Anasını' Attı Operasyonun Yeniden Başlaması Destansı Öfke Beyaz Saray, İran Tehditlerinin Gizliliğini Kaldırdı ABD CENTCOM, İran Saldırılarını \"Büyük Operasyon\" Olarak Tanımladı   ABD Hedefleri arasında İran Nükleeri de yer alıyor",
+    "u": "https://www.zerohedge.com/geopolitical/iran-hosts-6-nation-summit-bypass-us-economic-siege-more-tankers-burn-hormuz",
+    "ts": 1798856700000,
+    "tags": []
+   },
+   {
     "t": "This State Banks Nearly Every Newborn's Blood, And Researchers Tap Two Decades Of It Without Asking",
     "tt": "Bu Eyalet Neredeyse Her Yeni Doğan Kanını Depoluyor ve Araştırmacılar Sormadan Yirmi Yıldır Bu Kanı Kullanıyor",
     "s": "This State Banks Nearly Every Newborn's Blood, And Researchers Tap Two Decades Of It Without Asking Authored by Jon Fleetwood via Modernity.news , The Michigan Department of Health and Human Services (MDHHS) has stockpiled newborn blood samples from more than 4 million people and allows researchers ",
@@ -505,90 +601,81 @@
     "u": "https://www.zerohedge.com/medical/state-banks-nearly-every-newborns-blood-and-researchers-tap-two-decades-it-without-asking",
     "ts": 1798854900000,
     "tags": []
-   },
-   {
-    "t": "Will 2027 Be The Year Consumers Unleash AI Agents To Haggle Big-Ticket Items?",
-    "tt": "2027, Tüketicilerin Büyük Biletli Ürünlerde Pazarlık Yapmak İçin Yapay Zeka Temsilcilerini Serbest Bıraktığı Yıl mı Olacak?",
-    "s": "Will 2027 Be The Year Consumers Unleash AI Agents To Haggle Big-Ticket Items? The relentless barrage of doom and gloom from AI doomers about societal collapse and humanity's extinction sounds like it was copied from the \" climate crisis \" information operations playbook, with AI safety nonprofits an",
-    "ss": "2027, Tüketicilerin Büyük Biletli Ürünlerde Pazarlık Yapmak İçin Yapay Zeka Temsilcilerini Serbest Bıraktığı Yıl mı Olacak? Yapay zekalıların toplumsal çöküş ve insanlığın yok oluşu hakkındaki amansız felaket ve karamsarlık yaylım ateşi, sanki yapay zeka güvenlik kar amacı gütmeyen kuruluşları ve \"iklim krizi\" bilgi operasyonları taktik kitabından kopyalanmış gibi geliyor.",
-    "u": "https://www.zerohedge.com/personal-finance/will-2027-be-year-consumers-unleash-ai-agents-haggle-big-ticket-items",
-    "ts": 1798852800000,
-    "tags": []
-   },
-   {
-    "t": "Two Women In Their 70s Take Detroit To Court Over Abortion 'Bubble Zone'",
-    "tt": "70'li Yaşlarındaki İki Kadın, Kürtaj 'Kabarcık Bölgesi' Nedeniyle Detroit'i Mahkemeye Çıkardı",
-    "s": "Two Women In Their 70s Take Detroit To Court Over Abortion 'Bubble Zone' Authored by Scott McClallen via Townhall , Two Catholic women in their 70s who counsel pregnant mothers outside abortion facilities have sued the City of Detroit in federal court over alleged free speech violations, with repres",
-    "ss": "70'li Yaşlarındaki İki Kadın, Detroit'i Kürtaj 'Kabarcık Bölgesi' Nedeniyle Mahkemeye Çıkardı Yazan: Scott McClallen, Townhall aracılığıyla, Hamile annelere kürtaj tesisleri dışında danışmanlık yapan 70'li yaşlarındaki iki Katolik kadın, ifade özgürlüğünün ihlal edildiği iddiası nedeniyle Detroit Şehri'ne federal mahkemede dava açtı.",
-    "u": "https://www.zerohedge.com/political/two-women-their-70s-take-detroit-court-over-abortion-bubble-zone",
-    "ts": 1798850700000,
-    "tags": []
-   },
-   {
-    "t": "DOJ Reveals 14 More Iranians Smuggled In, Including One Who Played On IRGC Soccer Team",
-    "tt": "DOJ, Biri IRGC Futbol Takımında Oynayan Biri Dahil 14 İranlının Daha Kaçak Olduğunu Açıkladı",
-    "s": "DOJ Reveals 14 More Iranians Smuggled In, Including One Who Played On IRGC Soccer Team Authored by Ken Silva via Headline USA , An Iranian national helped smuggle at least 17 other Iranians into the U.S. from 2021 to 2025, according to the Justice Department. The Iranian national, Sharon Gohari, was",
-    "ss": "DOJ, Biri IRGC Futbol Takımında Oynayan Biri Dahil 14 İranlının Daha Kaçırıldığını Açıkladı Ken Silva tarafından Headline USA aracılığıyla yazılmıştır. Adalet Bakanlığı'na göre, bir İran vatandaşı 2021'den 2025'e kadar en az 17 İranlının ABD'ye kaçırılmasına yardım etti. İran uyruklu Sharon Gohari,",
-    "u": "https://www.zerohedge.com/political/doj-reveals-14-more-iranians-smuggled-including-one-who-played-irgc-soccer-team",
-    "ts": 1798848600000,
-    "tags": []
-   },
-   {
-    "t": "\"This Cancer Must Be Eradicated\": Trump Confirms Massive US Strikes On Iran",
-    "tt": "\"Bu Kanser Ortadan Kaldırılmalı\": Trump, ABD'nin İran'a Büyük Saldırısını Doğruladı",
-    "s": "\"This Cancer Must Be Eradicated\": Trump Confirms Massive US Strikes On Iran Summary: US Bombers Drop ' Mother Of All Bombs ' On Iran Resumption Of Operation Epic Fury White House Declassifies Iran Threats US CENTCOM Describes Iran Strikes As \"Major Operation\" &nbsp; US Targets Include Iranian Nuclea",
-    "ss": "\"Bu Kanser Ortadan Kaldırılmalı\": Trump, ABD'nin İran'a Yönelik Büyük Saldırılarını Doğruladı Özet: ABD Bombacıları İran'a 'Tüm Bombaların Anasını' Attı Operasyonun Yeniden Başlaması Destansı Öfke Beyaz Saray, İran Tehditlerinin Gizliliğini Kaldırdı ABD CENTCOM, İran Saldırılarını \"Büyük Operasyon\" Olarak Tanımladı   ABD Hedefleri arasında İran Nükleeri de yer alıyor",
-    "u": "https://www.zerohedge.com/geopolitical/iran-hosts-6-nation-summit-bypass-us-economic-siege-more-tankers-burn-hormuz",
-    "ts": 1798846590000,
-    "tags": []
-   },
-   {
-    "t": "US Army Wants To Break Ground On First Base Data Center In 2027",
-    "tt": "ABD Ordusu 2027'de İlk Üs Veri Merkezinde Temel Atmak İstiyor",
-    "s": "US Army Wants To Break Ground On First Base Data Center In 2027 By Hope Hodge Seck of MilitaryTimes As citizen objections to AI data center projects slow down development plans in some regions, the Army is opening its bases to the centers, citing the service’s own AI needs. Meta Prometheus Campus in",
-    "ss": "ABD Ordusu 2027'de İlk Üs Veri Merkezinde Temel Atmak İstiyor MilitaryTimes'tan Hope Hodge Seck tarafından Vatandaşların yapay zeka veri merkezi projelerine itirazları bazı bölgelerdeki kalkınma planlarını yavaşlatırken, Ordu, hizmetin kendi yapay zeka ihtiyaçlarını öne sürerek üslerini merkezlere açıyor. Meta Prometheus Kampüsü",
-    "u": "https://www.zerohedge.com/technology/us-army-wants-break-ground-first-base-data-center-2027",
-    "ts": 1798844400000,
-    "tags": []
-   },
-   {
-    "t": "US Positions Military Assets For Potential Second Strike As Focus Shifts To East Cuba",
-    "tt": "Odak Doğu Küba'ya Kayarken ABD Potansiyel İkinci Saldırı İçin Askeri Varlıkları Konumlandırıyor",
-    "s": "US Positions Military Assets For Potential Second Strike As Focus Shifts To East Cuba Just days after President Trump declared \" We're not finished \" following Monday's US airstrikes on military facilities in Havana, The Wall Street Journal reported Friday evening that the Department of War is prepa",
-    "ss": "Odak Doğu Küba'ya Kayarken ABD, Askeri Varlıkları Potansiyel İkinci Saldırı İçin Konumlandırıyor Başkan Trump'ın Pazartesi günü Havana'daki askeri tesislere düzenlenen hava saldırılarının ardından \"Bitirmedik\" açıklamasından birkaç gün sonra, The Wall Street Journal Cuma akşamı Savaş Bakanlığı'nın hazırlık yaptığını bildirdi.",
-    "u": "https://www.zerohedge.com/geopolitical/us-positions-military-assets-potential-second-strike-focus-shifts-east-cuba",
-    "ts": 1798843800000,
-    "tags": []
-   },
-   {
-    "t": "Unhinged Black Panthers Acolyte Asks Followers If They're \"Ready Now\" To Take Out Trump, Then Confesses: \"I Needed The Publicity\"",
-    "tt": "Akılsız Kara Panterler Yardımcısı, Takipçilerine Trump'ı Ortadan Kaldırmaya \"Şimdi Hazır\" Olup Olmadıklarını Soruyor, Sonra İtiraf Ediyor: \"Tanıtıma İhtiyacım Vardı\"",
-    "s": "Unhinged Black Panthers Acolyte Asks Followers If They're \"Ready Now\" To Take Out Trump, Then Confesses: \"I Needed The Publicity\" In a video this week, a left-wing influencer asked his 330,000 Instagram followers whether they were \"ready now\" to take out President Trump , then urged that it be done ",
-    "ss": "Akılsız Kara Panterler Yardımcısı, Takipçilerine Trump'ı Alaşağı Etmeye \"Şimdi Hazır\" Olup Olmadıklarını Soruyor, Sonra İtiraf Ediyor: \"Tanıtımına İhtiyacım Vardı\" Bu hafta yayınlanan bir videoda, sol görüşlü bir fenomen, 330.000 Instagram takipçisine Başkan Trump'ı devirmeye \"şimdi hazır\" olup olmadıklarını sordu ve ardından bunun yapılmasını istedi.",
-    "u": "https://www.zerohedge.com/political/make-it-gory-unhinged-black-panthers-acolyte-asks-followers-if-theyre-ready-now-take-out",
-    "ts": 1798842600000,
-    "tags": []
-   },
-   {
-    "t": "The Push To Fight Trump's Deportation Of Illegal Aliens Now Includes Anthropic",
-    "tt": "Trump'ın Yasadışı Uzaylıları Sınır Dışı Etmesine Karşı Mücadeleye Yönelik Baskı Artık Antropikleri de Kapsıyor",
-    "s": "The Push To Fight Trump's Deportation Of Illegal Aliens Now Includes Anthropic Conservative investigative journalist Natalie Winters released a report detailing that Anthropic has been working with an anti-deportation immigration nonprofit that has questionable ties to super-lefty foundations .&nbsp",
-    "ss": "Trump'ın Yasadışı Uzaylıları Sınır Dışı Etmesine Karşı Mücadeleye Artık Antropik Muhafazakâr araştırmacı gazeteci Natalie Winters da dahil, Anthropic'in aşırı solcu vakıflarla şüpheli bağları olan, sınır dışı edilmeye karşı göçmenlik karşıtı kar amacı gütmeyen bir kuruluşla çalıştığını ayrıntılarıyla anlatan bir rapor yayınladı.",
-    "u": "https://www.zerohedge.com/technology/push-fight-trumps-deportation-illegal-aliens-now-includes-anthropic",
-    "ts": 1798840800000,
-    "tags": []
-   },
-   {
-    "t": "\"We Will Stop You Before You Get Here\": DHS Chief Warns Cubans As Flotilla Sails For US",
-    "tt": "\"Buraya Gelmeden Sizi Durduracağız\": Filo ABD'ye Doğru Yola Çıkırken DHS Şefi Kübalıları Uyardı",
-    "s": "\"We Will Stop You Before You Get Here\": DHS Chief Warns Cubans As Flotilla Sails For US Authored by Zachary Stieber via The Epoch Times , Cubans who come to the United States will be deported if they lack legal status, border czar Thomas Homan has said in a new interview. \"You're not going to be all",
-    "ss": "\"Siz Buraya Gelmeden Sizi Durduracağız\": DHS Şefi, Filo ABD'ye Doğru Yol Alırken Kübalıları Uyardı Zachary Stieber tarafından The Epoch Times aracılığıyla yazılan sınır çarı Thomas Homan, ABD'ye gelen Kübalıların yasal statüleri yoksa sınır dışı edileceklerini söyledi. \"Hepiniz olmayacaksınız",
-    "u": "https://www.zerohedge.com/political/we-will-stop-you-you-get-here-dhs-chief-warns-cubans-flotilla-sails-us",
-    "ts": 1798839000000,
-    "tags": []
    }
   ],
   "Bloomberg HT": [
+   {
+    "t": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir",
+    "tt": null,
+    "s": "ABD ve İsrail'in İran'a yeniden saldırmasının ardından değerlendirme yayımlayan Bloomberg uzmanları, çatışmaların tırmanma senaryosuna geçmesi halinde petrol fiyatlarının ilk çeyrekte varil başına 130 dolara ulaşabileceği uyarısında bulundu.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/bloomberg-analizi-savas-tirmanirsa-petrol-130-dolari-gorebilir-3799439",
+    "ts": 1798879259000,
+    "tags": []
+   },
+   {
+    "t": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı",
+    "tt": null,
+    "s": "Washington'ın İran'a yönelik yeni hava saldırıları başlatmasının ardından ABD ordusu, Hürmüz Boğazı'ndan geçmek isteyen gemilere sağladığı güvenlik desteğini askıya aldığını duyurdu.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438",
+    "ts": 1798878498000,
+    "tags": []
+   },
+   {
+    "t": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı",
+    "tt": null,
+    "s": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını bildirdi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/iran-korfez-deki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladi-3799435",
+    "ts": 1798875662000,
+    "tags": []
+   },
+   {
+    "t": "ABD, Orta Doğu'daki 7 ülkeye seyahat uyarısını en üst seviyeye çıkardı",
+    "tt": null,
+    "s": "ABD, İran'a yeniden saldırı başlatmasının ardından Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkararak bölgedeki diplomatlarına güvenli yerlerden ayrılmamaları talimatını verdi.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/abd-orta-dogu-daki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi-3799434",
+    "ts": 1798875109000,
+    "tags": []
+   },
+   {
+    "t": "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+    "tt": null,
+    "s": "ABD ordusu, İran'a başlattığı saldırıda Hürmüz Boğazı'ndaki trafiği tehdit etmek için İran Devrim Muhafızları'nın kullandığını öne sürdüğü bir adaya \"tüm bombaların anası\" olarak bilinen yaklaşık 10 tonluk GBU-43/B (MOAB) bombasının atıldığını açıkladı.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/abd-ordusu-iran-a-saldirida-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-3799433",
+    "ts": 1798874534000,
+    "tags": []
+   },
+   {
+    "t": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
+    "tt": null,
+    "s": "İran Atom Enerjisi Kurumu, ABD ve İsrail'in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini ve tesiste önceden alınan güvenlik tedbirleri doğrultusunda bölge halkı açısından radyasyon kaynaklı herhangi bir tehlikenin bulunmadığını açıkladı.",
+    "ss": null,
+    "u": "https://www.bloomberght.com/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-saldiriya-ugradi-3799432",
+    "ts": 1798874022000,
+    "tags": []
+   },
+   {
+    "t": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
+    "tt": null,
+    "s": "Endeks sağlayıcılarının şeffaflık uyarılarından mevzuat değişikliklerine, yatırım fonlarında ortaya çıkan ödeme krizinden yüz milyarlarca liralık tasfiye sürecine, kapanan aracı kurumlardan gündeme gelen yapısal reformlara kadar 2026 yılı, sermaye piyasaları sektöründe tarihi bir dönüm noktası olara",
+    "ss": null,
+    "u": "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431",
+    "ts": 1798873740000,
+    "tags": []
+   },
+   {
+    "t": "ABD ve İsrail, İran'a saldırdı",
+    "tt": null,
+    "s": "ABD basını, Başkan Donald Trump'ın İran'a karşı yeni ve büyük bir hava saldırısı emri verdiğini bildirdi. İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan kentlerinde patlama sesleri duyuldu. ABD Başkanı Trump, Tahran'ın bölgede enerji he",
+    "ss": null,
+    "u": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
+    "ts": 1798859900000,
+    "tags": []
+   },
    {
     "t": "Resmi Gazete'de bugün (02.01.2027)",
     "tt": null,
@@ -605,78 +692,6 @@
     "ss": null,
     "u": "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428",
     "ts": 1798827391000,
-    "tags": []
-   },
-   {
-    "t": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
-    "tt": null,
-    "s": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının beklenmediğini bildirdi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
-    "ts": 1798818439000,
-    "tags": []
-   },
-   {
-    "t": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
-    "tt": null,
-    "s": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
-    "ss": null,
-    "u": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
-    "ts": 1798811595000,
-    "tags": []
-   },
-   {
-    "t": "Bakan Şimşek 2027 önceliklerini sıraladı",
-    "tt": null,
-    "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"2027 yılında önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerimizin istihdamını artırmak, yatır",
-    "ss": null,
-    "u": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
-    "ts": 1798809158000,
-    "tags": []
-   },
-   {
-    "t": "BYD'den tarihi rekor",
-    "tt": null,
-    "s": "Çinli otomobil markası BYD, ülke dışına araç sevkiyatlarının tarihinde ilk kez 1,8 milyon adedi aştığını açıkladı.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/byd-den-tarihi-rekor-3799422",
-    "ts": 1798807273000,
-    "tags": []
-   },
-   {
-    "t": "Pekin'den ABD'nin Çin otomobillerini yasak kararına tedbir açıklaması",
-    "tt": null,
-    "s": "Pekin yönetimi, ABD'nin Çin menşeli otomobillerin 2042'ye kadar ithal edilmesini, ülkede üretilmesini ve satışa sunulmasını yasaklayan Bağlantılı Araçların Güvenliği Yasası'na karşı kararlı tedbirler alacağını bildirdi.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/pekin-den-abd-nin-cin-otomobillerini-yasak-yasasina-karsi-hamle-3799421",
-    "ts": 1798805023000,
-    "tags": []
-   },
-   {
-    "t": "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
-    "tt": null,
-    "s": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'ı kolayca ele geçirip yutabilmek için ülkeyi beş küçük devlete bölmeyi planladığını belirtti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
-    "ts": 1798800627000,
-    "tags": []
-   },
-   {
-    "t": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
-    "tt": null,
-    "s": "2026 Aralık ayında İstanbul'da perakende fiyat hareketlerinin göstergesi olan İTO İstanbul tüketici fiyat endeksi aylık artışı yüzde 1,73 olarak gerçekleşti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
-    "ts": 1798795797000,
-    "tags": []
-   },
-   {
-    "t": "ABD borsaları 2026'yı son dört yılın en zayıf artışlarıyla tamamladı",
-    "tt": null,
-    "s": "ABD'de pay piyasaları, yükselen enerji maliyetleri ve enflasyon baskılarının yanı sıra tarihi halka arzların damga vurduğu 2026 yılını yükselişle tamamlasa da endeksler son dört yılın en zayıf performansını kaydetti.",
-    "ss": null,
-    "u": "https://www.bloomberght.com/abd-borsalari-2026-yi-son-dort-yilin-en-zayif-artislariyla-tamamladi-3799418",
-    "ts": 1798792014000,
     "tags": []
    }
   ]
